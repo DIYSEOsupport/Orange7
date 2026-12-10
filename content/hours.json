@@ -1,0 +1,46 @@
+{
+  "days": [
+    {
+      "day": "Sunday",
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "day": "Monday",
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "day": "Tuesday",
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "day": "Wednesday",
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "day": "Thursday",
+      "closed": false,
+      "open": "11:00",
+      "close": "21:00"
+    },
+    {
+      "day": "Friday",
+      "closed": false,
+      "open": "11:00",
+      "close": "22:00"
+    },
+    {
+      "day": "Saturday",
+      "closed": false,
+      "open": "11:00",
+      "close": "22:00"
+    }
+  ]
+}

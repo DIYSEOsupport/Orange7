@@ -1,0 +1,21 @@
+{
+  "days_label": "Mon – Sun",
+  "start": "14:00",
+  "end": "18:00",
+  "deals": [
+    {
+      "amount": "$1",
+      "label": "off drafts"
+    },
+    {
+      "amount": "$1",
+      "label": "off wells"
+    },
+    {
+      "amount": "$3",
+      "label": "off buckets"
+    }
+  ],
+  "photo": "",
+  "photo_label": "promo-happy-hour-2-6pm.jpg"
+}

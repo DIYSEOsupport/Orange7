@@ -1,0 +1,615 @@
+{
+  "page": "Server Playbook",
+  "sections": [
+    {
+      "name": "Page title & Google description",
+      "items": [
+        {
+          "original": "Seven Grill — Server Playbook",
+          "text": "Seven Grill — Server Playbook"
+        }
+      ]
+    },
+    {
+      "name": "Print notes",
+      "items": [
+        {
+          "original": "Print on cardstock · Laminate · Post in kitchen and server station",
+          "text": "Print on cardstock · Laminate · Post in kitchen and server station"
+        },
+        {
+          "original": "⚠️ Fill in tonight's avg check goal before each shift · Post in kitchen + server station",
+          "text": "⚠️ Fill in tonight's avg check goal before each shift · Post in kitchen + server station"
+        }
+      ]
+    },
+    {
+      "name": "Top of sheet",
+      "items": [
+        {
+          "original": "Server Playbook",
+          "text": "Server Playbook"
+        },
+        {
+          "original": "TONIGHT'S GOAL",
+          "text": "TONIGHT'S GOAL"
+        },
+        {
+          "original": "$__ AVG CHECK",
+          "text": "$__ AVG CHECK"
+        }
+      ]
+    },
+    {
+      "name": "Column 1: First Greeting & Drink Upgrade",
+      "items": [
+        {
+          "original": "First Greeting",
+          "text": "First Greeting"
+        },
+        {
+          "original": "Set the tone immediately",
+          "text": "Set the tone immediately"
+        },
+        {
+          "original": "✓ Say This",
+          "text": "✓ Say This"
+        },
+        {
+          "original": "\"Hey welcome in! We've got",
+          "text": "\"Hey welcome in! We've got"
+        },
+        {
+          "original": "[game]",
+          "text": "[game]"
+        },
+        {
+          "original": "on all 10 screens. Can I",
+          "text": "on all 10 screens. Can I"
+        },
+        {
+          "original": "start you off with some drinks?",
+          "text": "start you off with some drinks?"
+        },
+        {
+          "original": "✗ Never Say",
+          "text": "✗ Never Say"
+        },
+        {
+          "original": "\"Can I start you off with some waters?\"",
+          "text": "\"Can I start you off with some waters?\""
+        },
+        {
+          "original": "💡 Why It Works",
+          "text": "💡 Why It Works"
+        },
+        {
+          "original": "Water first = low check. Drinks first = bar revenue. Lead with the bar every single time.",
+          "text": "Water first = low check. Drinks first = bar revenue. Lead with the bar every single time."
+        },
+        {
+          "original": "Drink Upgrade",
+          "text": "Drink Upgrade"
+        },
+        {
+          "original": "Move up the order",
+          "text": "Move up the order"
+        },
+        {
+          "original": "✓ Beer Upgrade",
+          "text": "✓ Beer Upgrade"
+        },
+        {
+          "original": "\"We've got",
+          "text": "\"We've got"
+        },
+        {
+          "original": "Goose Island IPA",
+          "text": "Goose Island IPA"
+        },
+        {
+          "original": "or",
+          "text": "or"
+        },
+        {
+          "original": "Scotty's Hazy",
+          "text": "Scotty's Hazy"
+        },
+        {
+          "original": "on tap — great if you want something craft. Same price range.\"",
+          "text": "on tap — great if you want something craft. Same price range.\""
+        },
+        {
+          "original": "✓ Margarita Call-Out",
+          "text": "✓ Margarita Call-Out"
+        },
+        {
+          "original": "\"Our margarita is made with",
+          "text": "\"Our margarita is made with"
+        },
+        {
+          "original": "Don Julio",
+          "text": "Don Julio"
+        },
+        {
+          "original": "— not well tequila. You'll taste the difference. $12.\"",
+          "text": "— not well tequila. You'll taste the difference. $12.\""
+        },
+        {
+          "original": "✓ Old Fashioned Call-Out",
+          "text": "✓ Old Fashioned Call-Out"
+        },
+        {
+          "original": "\"The Old Fashioned is",
+          "text": "\"The Old Fashioned is"
+        },
+        {
+          "original": "Maker's Mark",
+          "text": "Maker's Mark"
+        },
+        {
+          "original": ". Proper build, no shortcuts. $12.\"",
+          "text": ". Proper build, no shortcuts. $12.\""
+        }
+      ]
+    },
+    {
+      "name": "Column 2: Food Add-Ons & Second Round",
+      "items": [
+        {
+          "original": "Food Add-Ons",
+          "text": "Food Add-Ons"
+        },
+        {
+          "original": "Every order has an upgrade",
+          "text": "Every order has an upgrade"
+        },
+        {
+          "original": "✓ Burger Order",
+          "text": "✓ Burger Order"
+        },
+        {
+          "original": "\"Have you tried the",
+          "text": "\"Have you tried the"
+        },
+        {
+          "original": "Smash Burger",
+          "text": "Smash Burger"
+        },
+        {
+          "original": "? Two smashed patties, cheddar, bacon, caramelized onions & 1000 Island — that's our signature. Most people start there.\"",
+          "text": "? Two smashed patties, cheddar, bacon, caramelized onions & 1000 Island — that's our signature. Most people start there.\""
+        },
+        {
+          "original": "✓ Wings Order",
+          "text": "✓ Wings Order"
+        },
+        {
+          "original": "\"We've got",
+          "text": "\"We've got"
+        },
+        {
+          "original": "15 flavors",
+          "text": "15 flavors"
+        },
+        {
+          "original": "— want to split them? Half",
+          "text": "— want to split them? Half"
+        },
+        {
+          "original": "garlic parm",
+          "text": "garlic parm"
+        },
+        {
+          "original": ", half",
+          "text": ", half"
+        },
+        {
+          "original": "BBQ",
+          "text": "BBQ"
+        },
+        {
+          "original": "is the most popular combo.\"",
+          "text": "is the most popular combo.\""
+        },
+        {
+          "original": "✓ Starter Pitch (table of 3+)",
+          "text": "✓ Starter Pitch (table of 3+)"
+        },
+        {
+          "original": "\"Want to start with",
+          "text": "\"Want to start with"
+        },
+        {
+          "original": "Bang Bang Shrimp",
+          "text": "Bang Bang Shrimp"
+        },
+        {
+          "original": "or",
+          "text": "or"
+        },
+        {
+          "original": "Nachos",
+          "text": "Nachos"
+        },
+        {
+          "original": "for the table? Both come out fast.\"",
+          "text": "for the table? Both come out fast.\""
+        },
+        {
+          "original": "TOP ITEMS",
+          "text": "TOP ITEMS"
+        },
+        {
+          "original": "PRICE",
+          "text": "PRICE"
+        },
+        {
+          "original": "PUSH WHEN",
+          "text": "PUSH WHEN"
+        },
+        {
+          "original": "Smash Burger",
+          "text": "Smash Burger"
+        },
+        {
+          "original": "$16",
+          "text": "$16"
+        },
+        {
+          "original": "First-timers",
+          "text": "First-timers"
+        },
+        {
+          "original": "Bang Bang Shrimp",
+          "text": "Bang Bang Shrimp"
+        },
+        {
+          "original": "$14",
+          "text": "$14"
+        },
+        {
+          "original": "Any order",
+          "text": "Any order"
+        },
+        {
+          "original": "Nachos (loaded)",
+          "text": "Nachos (loaded)"
+        },
+        {
+          "original": "$16",
+          "text": "$16"
+        },
+        {
+          "original": "Groups 3+",
+          "text": "Groups 3+"
+        },
+        {
+          "original": "Pub Pretzels",
+          "text": "Pub Pretzels"
+        },
+        {
+          "original": "$14",
+          "text": "$14"
+        },
+        {
+          "original": "With beers",
+          "text": "With beers"
+        },
+        {
+          "original": "Don Julio Marg",
+          "text": "Don Julio Marg"
+        },
+        {
+          "original": "$12",
+          "text": "$12"
+        },
+        {
+          "original": "Undecided",
+          "text": "Undecided"
+        },
+        {
+          "original": "Maker's Old Fashioned",
+          "text": "Maker's Old Fashioned"
+        },
+        {
+          "original": "$12",
+          "text": "$12"
+        },
+        {
+          "original": "Whiskey drinkers",
+          "text": "Whiskey drinkers"
+        },
+        {
+          "original": "Rum Runner",
+          "text": "Rum Runner"
+        },
+        {
+          "original": "$12",
+          "text": "$12"
+        },
+        {
+          "original": "First visit/warm days",
+          "text": "First visit/warm days"
+        },
+        {
+          "original": "Premium side upgrade",
+          "text": "Premium side upgrade"
+        },
+        {
+          "original": "+$2",
+          "text": "+$2"
+        },
+        {
+          "original": "Every burger/handheld",
+          "text": "Every burger/handheld"
+        },
+        {
+          "original": "Second Round",
+          "text": "Second Round"
+        },
+        {
+          "original": "Most important moment",
+          "text": "Most important moment"
+        },
+        {
+          "original": "⏱ Timing Rule",
+          "text": "⏱ Timing Rule"
+        },
+        {
+          "original": "Offer when glass is",
+          "text": "Offer when glass is"
+        },
+        {
+          "original": "1/3 to 1/2 full.",
+          "text": "1/3 to 1/2 full."
+        },
+        {
+          "original": "NEVER wait until empty.",
+          "text": "NEVER wait until empty."
+        },
+        {
+          "original": "✓ Second Round Script",
+          "text": "✓ Second Round Script"
+        },
+        {
+          "original": "\"You guys good for another round? I'll grab those now",
+          "text": "\"You guys good for another round? I'll grab those now"
+        },
+        {
+          "original": "so you don't miss any of the game.",
+          "text": "so you don't miss any of the game."
+        }
+      ]
+    },
+    {
+      "name": "Column 3: Check Drop & Handling Pushback & Quick Reminders",
+      "items": [
+        {
+          "original": "Check Drop",
+          "text": "Check Drop"
+        },
+        {
+          "original": "One last swing + review ask",
+          "text": "One last swing + review ask"
+        },
+        {
+          "original": "✓ Last Round",
+          "text": "✓ Last Round"
+        },
+        {
+          "original": "\"Want one more before I close you out?",
+          "text": "\"Want one more before I close you out?"
+        },
+        {
+          "original": "Game's still going",
+          "text": "Game's still going"
+        },
+        {
+          "original": "— no rush at all.\"",
+          "text": "— no rush at all.\""
+        },
+        {
+          "original": "✓ Google Review Ask",
+          "text": "✓ Google Review Ask"
+        },
+        {
+          "original": "\"Thanks so much — we're a new spot and Google reviews",
+          "text": "\"Thanks so much — we're a new spot and Google reviews"
+        },
+        {
+          "original": "really help us out",
+          "text": "really help us out"
+        },
+        {
+          "original": ". If you had a good time, a quick review would mean a lot.\"",
+          "text": ". If you had a good time, a quick review would mean a lot.\""
+        },
+        {
+          "original": "Handling Pushback",
+          "text": "Handling Pushback"
+        },
+        {
+          "original": "Stay easy, stay warm",
+          "text": "Stay easy, stay warm"
+        },
+        {
+          "original": "\"I'm okay for now\"",
+          "text": "\"I'm okay for now\""
+        },
+        {
+          "original": "\"No problem — I'll check back in a bit.\" Return in 10 min.",
+          "text": "\"No problem — I'll check back in a bit.\" Return in 10 min."
+        },
+        {
+          "original": "\"What do you recommend?\"",
+          "text": "\"What do you recommend?\""
+        },
+        {
+          "original": "Have ONE answer ready. Never say \"everything is good.\" Say: \"Honestly the Smash Burger and a Don Julio marg — that's the move.\"",
+          "text": "Have ONE answer ready. Never say \"everything is good.\" Say: \"Honestly the Smash Burger and a Don Julio marg — that's the move.\""
+        },
+        {
+          "original": "\"What's your best deal?\"",
+          "text": "\"What's your best deal?\""
+        },
+        {
+          "original": "\"Happy hour every day 2–6 — $1 off drafts and wells, $3 off buckets. Tue–Thu we've got $9.99 specials, and during every game: 90¢ wings.\"",
+          "text": "\"Happy hour every day 2–6 — $1 off drafts and wells, $3 off buckets. Tue–Thu we've got $9.99 specials, and during every game: 90¢ wings.\""
+        },
+        {
+          "original": "🎯 Tonight's Focus",
+          "text": "🎯 Tonight's Focus"
+        },
+        {
+          "original": "Every extra drink per table =",
+          "text": "Every extra drink per table ="
+        },
+        {
+          "original": "+$10 avg check.",
+          "text": "+$10 avg check."
+        },
+        {
+          "original": "Over a full shift at 12 tables =",
+          "text": "Over a full shift at 12 tables ="
+        },
+        {
+          "original": "+$120 in revenue.",
+          "text": "+$120 in revenue."
+        },
+        {
+          "original": "Over 90 days =",
+          "text": "Over 90 days ="
+        },
+        {
+          "original": "serious money for the bar.",
+          "text": "serious money for the bar."
+        },
+        {
+          "original": "Quick Reminders",
+          "text": "Quick Reminders"
+        },
+        {
+          "original": "Every shift",
+          "text": "Every shift"
+        },
+        {
+          "original": "Daily checklist",
+          "text": "Daily checklist"
+        },
+        {
+          "original": "→ Mention happy hour (daily 2–6) early to every table",
+          "text": "→ Mention happy hour (daily 2–6) early to every table"
+        },
+        {
+          "original": "→ Game on? Push Game Day Specials (90¢ wings, buckets)",
+          "text": "→ Game on? Push Game Day Specials (90¢ wings, buckets)"
+        },
+        {
+          "original": "→ Nachos + pitchers for groups",
+          "text": "→ Nachos + pitchers for groups"
+        },
+        {
+          "original": "→ Private room seats ~10 — mention for events",
+          "text": "→ Private room seats ~10 — mention for events"
+        },
+        {
+          "original": "→ 10 screens — seat guests with game view",
+          "text": "→ 10 screens — seat guests with game view"
+        },
+        {
+          "original": "→ Kids menu $7 — always mention to families",
+          "text": "→ Kids menu $7 — always mention to families"
+        },
+        {
+          "original": "→ Google review card on every table",
+          "text": "→ Google review card on every table"
+        },
+        {
+          "original": "→ Ask for review at EVERY check drop",
+          "text": "→ Ask for review at EVERY check drop"
+        }
+      ]
+    },
+    {
+      "name": "Links strip",
+      "items": [
+        {
+          "original": "Website",
+          "text": "Website"
+        },
+        {
+          "original": "Specials",
+          "text": "Specials"
+        },
+        {
+          "original": "Menu",
+          "text": "Menu"
+        },
+        {
+          "original": "Game Schedule",
+          "text": "Game Schedule"
+        },
+        {
+          "original": "Facebook",
+          "text": "Facebook"
+        },
+        {
+          "original": "Directions",
+          "text": "Directions"
+        }
+      ]
+    },
+    {
+      "name": "Bottom of sheet",
+      "items": [
+        {
+          "original": "$35",
+          "text": "$35"
+        },
+        {
+          "original": "Off-peak target",
+          "text": "Off-peak target"
+        },
+        {
+          "original": "$42",
+          "text": "$42"
+        },
+        {
+          "original": "Weekday target",
+          "text": "Weekday target"
+        },
+        {
+          "original": "$52",
+          "text": "$52"
+        },
+        {
+          "original": "Game day target",
+          "text": "Game day target"
+        },
+        {
+          "original": "40%+",
+          "text": "40%+"
+        },
+        {
+          "original": "Bar vs food ratio",
+          "text": "Bar vs food ratio"
+        },
+        {
+          "original": "10",
+          "text": "10"
+        },
+        {
+          "original": "Screens · Every game",
+          "text": "Screens · Every game"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "original": "Every game",
+      "text": "Every game"
+    }
+  ]
+}

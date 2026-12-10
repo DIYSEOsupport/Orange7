@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Menu Manager | SEVEN GRILL SPORTS BAR</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        if (window.tailwind) tailwind.config = {
+            darkMode: 'class',
+            theme: { extend: {
+                colors: { brand: { black: '#0A0A0A', dark: '#121212', card: '#181818', orange: '#FF6B00', orangeHover: '#E05D00', red: '#CC1F2D', gold: '#FFB800' } },
+                fontFamily: { oswald: ['Oswald', 'sans-serif'], roboto: ['Roboto Condensed', 'sans-serif'] },
+                boxShadow: { 'glow-orange': '0 0 20px rgba(255, 107, 0, 0.4)' }
+            } }
+        };
+    </script>
+    <style>
+        body { background-color: #0A0A0A; color: #FFFFFF; font-family: 'Roboto Condensed', sans-serif; }
+        h1, h2, h3, .font-heading { font-family: 'Oswald', sans-serif; text-transform: uppercase; }
+        .skew-tag { transform: skewX(-12deg); }
+        .skew-tag-inner { display: inline-block; transform: skewX(12deg); }
+        .glass-card { background: rgba(20, 20, 20, 0.85); border: 1px solid rgba(255, 107, 0, 0.2); }
+        .field { width: 100%; background: #18181b; border: 1px solid #3f3f46; color: #fff; font-size: 14px; padding: 6px 8px; }
+        .field:focus { outline: none; border-color: #FF6B00; }
+        ::-webkit-scrollbar { width: 6px; } ::-webkit-scrollbar-thumb { background: #FF6B00; }
+    </style>
+</head>
+<body class="min-h-screen pb-24 text-gray-100">
+
+    <header class="sticky top-0 z-50 bg-black/95 border-b border-brand-orange/40">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center space-x-3">
+                <div class="bg-brand-orange text-black font-heading text-2xl font-extrabold px-3 py-1 skew-tag shadow-glow-orange">
+                    <span class="skew-tag-inner tracking-tighter">SEVEN GRILL</span>
+                </div>
+                <div>
+                    <div class="font-heading font-extrabold text-lg tracking-wider text-white leading-none">SPORTS BAR</div>
+                    <div class="text-xs text-brand-orange tracking-widest font-heading">MENU MANAGER</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-2">
+                <a href="../" target="_blank" rel="noopener" class="bg-zinc-800 hover:bg-zinc-700 text-xs text-gray-300 border border-zinc-600 px-3 py-2 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-eye text-brand-orange mr-1.5"></i>VIEW SITE</span></a>
+                <button id="saveBtn" onclick="saveMenu()" disabled class="bg-brand-orange hover:bg-brand-orangeHover disabled:opacity-40 text-black font-heading font-bold px-4 py-2 skew-tag shadow-glow-orange"><span class="skew-tag-inner"><i class="fa-solid fa-floppy-disk mr-1.5"></i>SAVE &amp; PUBLISH</span></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-4 py-6 space-y-6">
+
+        <div id="status" class="hidden p-3 text-sm border"></div>
+
+        <!-- Sign in -->
+        <section id="loginCard" class="glass-card p-5 space-y-3">
+            <h2 class="text-2xl font-bold">SIGN IN</h2>
+            <p class="text-sm text-gray-300">Paste the GitHub access key for this website. It is saved only in this browser, so you enter it once per device. See the steps at the bottom of this page if you need a new key.</p>
+            <input id="tokenInput" type="password" class="field" placeholder="github_pat_..." autocomplete="off">
+            <details class="text-xs text-gray-400">
+                <summary class="cursor-pointer">Advanced: website repository and branch</summary>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 mt-2">
+                    <label>Repository <input id="repoInput" class="field" value="DIYSEOsupport/Orange7"></label>
+                    <label>Branch <input id="branchInput" class="field" value="main"></label>
+                </div>
+            </details>
+            <button onclick="signIn()" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold px-5 py-2 skew-tag"><span class="skew-tag-inner">SIGN IN &amp; LOAD MENU</span></button>
+        </section>
+
+        <!-- Editor -->
+        <section id="editor" class="hidden space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="text-sm text-gray-400">Signed in. Edit below, then press <span class="text-brand-orange font-bold">SAVE &amp; PUBLISH</span>. The live site updates in about a minute.</div>
+                <button onclick="signOut()" class="text-xs text-gray-400 hover:text-white underline">Sign out on this device</button>
+            </div>
+            <div id="categoryList" class="space-y-6"></div>
+            <div class="glass-card p-4 flex flex-wrap items-center gap-2">
+                <input id="newCategoryInput" class="field max-w-xs" placeholder="New category name">
+                <button onclick="addCategory()" class="bg-zinc-800 hover:bg-zinc-700 border border-zinc-600 text-sm px-3 py-1.5 font-heading"><i class="fa-solid fa-plus text-brand-orange mr-1"></i>ADD CATEGORY</button>
+            </div>
+        </section>
+
+        <section class="glass-card p-5 text-sm text-gray-300 space-y-2">
+            <h3 class="text-lg font-bold text-white">GETTING AN ACCESS KEY (ONE TIME)</h3>
+            <ol class="list-decimal pl-5 space-y-1">
+                <li>Sign in to GitHub as the website owner and open <a class="text-brand-orange underline" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">New fine-grained token</a>.</li>
+                <li>Name it "Menu manager" and pick an expiration date.</li>
+                <li>Under Repository access choose "Only select repositories" and pick the website repository.</li>
+                <li>Under Repository permissions set <b>Contents</b> to <b>Read and write</b>.</li>
+                <li>Generate the token, copy it, and paste it in the sign-in box above.</li>
+            </ol>
+            <p class="text-xs text-gray-500">Anyone with this key can change the website, so only share it with managers. Delete it on GitHub to remove access.</p>
+        </section>
+    </main>
+
+    <script>
+        const MENU_PATH = 'data/menu.json';
+        let menu = null, fileSha = null, dirty = false;
+        const cfg = () => ({
+            token: localStorage.getItem('sevenMgrToken') || '',
+            repo: localStorage.getItem('sevenMgrRepo') || 'DIYSEOsupport/Orange7',
+            branch: localStorage.getItem('sevenMgrBranch') || 'main'
+        });
+
+        function showStatus(msg, kind) {
+            const el = document.getElementById('status');
+            el.className = 'p-3 text-sm border ' + (kind === 'error' ? 'border-brand-red bg-red-900/30 text-red-200' : kind === 'ok' ? 'border-green-600 bg-green-900/30 text-green-200' : 'border-brand-orange/50 bg-zinc-900 text-gray-200');
+            el.textContent = msg;
+        }
+
+        function api(path, opts = {}) {
+            const c = cfg();
+            return fetch('https://api.github.com/repos/' + c.repo + path, Object.assign({}, opts, {
+                headers: { 'Authorization': 'Bearer ' + c.token, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' }
+            }));
+        }
+
+        const toB64 = str => { const bytes = new TextEncoder().encode(str); let bin = ''; bytes.forEach(b => bin += String.fromCharCode(b)); return btoa(bin); };
+        const fromB64 = b64 => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), ch => ch.charCodeAt(0)));
+        const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+
+        function signIn() {
+            const t = document.getElementById('tokenInput').value.trim();
+            if (t) localStorage.setItem('sevenMgrToken', t);
+            localStorage.setItem('sevenMgrRepo', document.getElementById('repoInput').value.trim() || 'DIYSEOsupport/Orange7');
+            localStorage.setItem('sevenMgrBranch', document.getElementById('branchInput').value.trim() || 'main');
+            loadMenu();
+        }
+
+        function signOut() {
+            if (dirty && !confirm('You have unsaved changes. Sign out anyway?')) return;
+            localStorage.removeItem('sevenMgrToken');
+            location.reload();
+        }
+
+        async function loadMenu() {
+            if (!cfg().token) { showStatus('Paste your access key to sign in.', 'error'); return; }
+            showStatus('Loading the menu...');
+            try {
+                const r = await api('/contents/' + MENU_PATH + '?ref=' + encodeURIComponent(cfg().branch));
+                if (r.status === 401) throw new Error('That access key was not accepted. Check it and sign in again.');
+                if (r.status === 404) throw new Error('Could not find the menu file. Check the key has access to this website repository.');
+                if (!r.ok) throw new Error('GitHub answered ' + r.status + '.');
+                const j = await r.json();
+                fileSha = j.sha;
+                menu = JSON.parse(fromB64(j.content));
+                menu.categories = menu.categories || [];
+                menu.items = menu.items || [];
+                document.getElementById('loginCard').classList.add('hidden');
+                document.getElementById('editor').classList.remove('hidden');
+                document.getElementById('status').classList.add('hidden');
+                setDirty(false);
+                render();
+            } catch (e) {
+                showStatus(e.message, 'error');
+            }
+        }
+
+        function setDirty(v) {
+            dirty = v;
+            document.getElementById('saveBtn').disabled = !v;
+        }
+
+        function render() {
+            const wrap = document.getElementById('categoryList');
+            wrap.innerHTML = menu.categories.map((cat, ci) => {
+                const items = menu.items.map((it, idx) => ({ it, idx })).filter(x => x.it.category === cat);
+                return `
+                <div class="glass-card p-4 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800 pb-2">
+                        <h2 class="text-2xl font-extrabold text-white">${esc(cat)} <span class="text-brand-orange text-base">(${items.length})</span></h2>
+                        <div class="flex gap-1 text-xs">
+                            <button onclick="moveCategory(${ci},-1)" class="bg-zinc-800 border border-zinc-600 px-2 py-1" title="Move up"><i class="fa-solid fa-arrow-up"></i></button>
+                            <button onclick="moveCategory(${ci},1)" class="bg-zinc-800 border border-zinc-600 px-2 py-1" title="Move down"><i class="fa-solid fa-arrow-down"></i></button>
+                            <button onclick="removeCategory(${ci})" class="bg-zinc-800 border border-zinc-600 px-2 py-1 text-red-300" title="Delete category"><i class="fa-solid fa-trash"></i></button>
+                        </div>
+                    </div>
+                    ${items.map(({ it, idx }) => `
+                    <div class="border border-zinc-800 p-3 space-y-2">
+                        <div class="grid grid-cols-1 md:grid-cols-[1fr_120px] gap-2">
+                            <label class="text-xs text-gray-400">Name<input class="field font-heading" value="${esc(it.name)}" oninput="setField(${idx},'name',this.value)"></label>
+                            <label class="text-xs text-gray-400">Price ($)<input class="field" type="number" step="0.01" min="0" value="${Number(it.price).toFixed(2)}" oninput="setField(${idx},'price',this.value)"></label>
+                        </div>
+                        <label class="block text-xs text-gray-400">Description<textarea class="field" rows="2" oninput="setField(${idx},'description',this.value)">${esc(it.description)}</textarea></label>
+                        <div class="flex flex-wrap items-center gap-4 text-xs text-gray-300">
+                            <label><input type="checkbox" ${it.popular ? 'checked' : ''} onchange="setField(${idx},'popular',this.checked)"> Popular</label>
+                            <label><input type="checkbox" ${it.spicy ? 'checked' : ''} onchange="setField(${idx},'spicy',this.checked)"> Spicy</label>
+                            <label class="flex items-center gap-1 grow">Photo link <input class="field text-xs" value="${esc(it.image)}" oninput="setField(${idx},'image',this.value)"></label>
+                            <span class="flex gap-1">
+                                <button onclick="moveItem(${idx},-1)" class="bg-zinc-800 border border-zinc-600 px-2 py-1" title="Move up"><i class="fa-solid fa-arrow-up"></i></button>
+                                <button onclick="moveItem(${idx},1)" class="bg-zinc-800 border border-zinc-600 px-2 py-1" title="Move down"><i class="fa-solid fa-arrow-down"></i></button>
+                                <button onclick="removeItem(${idx})" class="bg-zinc-800 border border-zinc-600 px-2 py-1 text-red-300" title="Delete item"><i class="fa-solid fa-trash"></i></button>
+                            </span>
+                        </div>
+                    </div>`).join('')}
+                    <button onclick="addItem(${ci})" class="bg-zinc-800 hover:bg-zinc-700 border border-zinc-600 text-sm px-3 py-1.5 font-heading"><i class="fa-solid fa-plus text-brand-orange mr-1"></i>ADD ITEM</button>
+                </div>`;
+            }).join('');
+        }
+
+        function setField(idx, key, val) {
+            if (key === 'price') { const n = parseFloat(val); menu.items[idx].price = isNaN(n) ? 0 : n; }
+            else menu.items[idx][key] = val;
+            setDirty(true);
+        }
+
+        function moveItem(idx, dir) {
+            const cat = menu.items[idx].category;
+            let j = idx + dir;
+            while (j >= 0 && j < menu.items.length && menu.items[j].category !== cat) j += dir;
+            if (j < 0 || j >= menu.items.length) return;
+            [menu.items[idx], menu.items[j]] = [menu.items[j], menu.items[idx]];
+            setDirty(true); render();
+        }
+
+        function removeItem(idx) {
+            if (!confirm('Delete "' + menu.items[idx].name + '"?')) return;
+            menu.items.splice(idx, 1);
+            setDirty(true); render();
+        }
+
+        function addItem(ci) {
+            const cat = menu.categories[ci];
+            let last = -1;
+            menu.items.forEach((it, i) => { if (it.category === cat) last = i; });
+            const item = { id: 'item-' + Date.now().toString(36), category: cat, name: 'NEW ITEM', price: 0, description: '', spicy: false, popular: false, image: '' };
+            menu.items.splice(last + 1, 0, item);
+            setDirty(true); render();
+        }
+
+        function addCategory() {
+            const input = document.getElementById('newCategoryInput');
+            const name = input.value.trim().toUpperCase();
+            if (!name || menu.categories.includes(name)) return;
+            menu.categories.push(name);
+            input.value = '';
+            setDirty(true); render();
+        }
+
+        function moveCategory(ci, dir) {
+            const j = ci + dir;
+            if (j < 0 || j >= menu.categories.length) return;
+            [menu.categories[ci], menu.categories[j]] = [menu.categories[j], menu.categories[ci]];
+            setDirty(true); render();
+        }
+
+        function removeCategory(ci) {
+            const cat = menu.categories[ci];
+            const n = menu.items.filter(i => i.category === cat).length;
+            if (!confirm('Delete the ' + cat + ' category' + (n ? ' and its ' + n + ' items' : '') + '?')) return;
+            menu.categories.splice(ci, 1);
+            menu.items = menu.items.filter(i => i.category !== cat);
+            setDirty(true); render();
+        }
+
+        async function saveMenu() {
+            const btn = document.getElementById('saveBtn');
+            btn.disabled = true;
+            showStatus('Saving...');
+            try {
+                const body = { message: 'Update menu from manager page', content: toB64(JSON.stringify(menu, null, 2) + '\n'), sha: fileSha, branch: cfg().branch };
+                const r = await api('/contents/' + MENU_PATH, { method: 'PUT', body: JSON.stringify(body) });
+                if (r.status === 409) throw new Error('Someone else saved the menu since you opened it. Reload this page to get the latest version, then make your change again.');
+                if (r.status === 401 || r.status === 403) throw new Error('The access key cannot save. It needs Contents: Read and write on this website.');
+                if (!r.ok) throw new Error('Save failed. GitHub answered ' + r.status + '.');
+                const j = await r.json();
+                fileSha = j.content.sha;
+                setDirty(false);
+                showStatus('Saved. The live menu updates in about a minute.', 'ok');
+            } catch (e) {
+                btn.disabled = false;
+                showStatus(e.message, 'error');
+            }
+        }
+
+        window.addEventListener('beforeunload', e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+
+        document.getElementById('repoInput').value = cfg().repo;
+        document.getElementById('branchInput').value = cfg().branch;
+        if (cfg().token) loadMenu();
+    </script>
+</body>
+</html>

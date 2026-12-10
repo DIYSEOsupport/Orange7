@@ -320,6 +320,13 @@
             <div id="menuGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Menu items injected dynamically -->
             </div>
+
+            <!-- Printed Menu Photos -->
+            <div class="flex flex-wrap items-center gap-3 text-xs text-gray-400 font-roboto">
+                <span class="font-heading font-bold text-sm text-gray-300 tracking-wide">VIEW THE PRINTED MENU:</span>
+                <a href="menu/menu-starters-wings-nachos-salads.jpg" target="_blank" rel="noopener" class="px-3 py-1.5 font-heading font-bold skew-tag border bg-zinc-900 text-gray-300 border-zinc-800 hover:border-brand-orange hover:text-brand-orange transition-all"><span class="skew-tag-inner"><i class="fa-solid fa-image mr-1.5"></i>STARTERS, WINGS, NACHOS &amp; SALADS</span></a>
+                <a href="menu/menu-burgers-handhelds-sides-entrees.png" target="_blank" rel="noopener" class="px-3 py-1.5 font-heading font-bold skew-tag border bg-zinc-900 text-gray-300 border-zinc-800 hover:border-brand-orange hover:text-brand-orange transition-all"><span class="skew-tag-inner"><i class="fa-solid fa-image mr-1.5"></i>BURGERS, HANDHELDS, ENTREES &amp; SIDES</span></a>
+            </div>
         </section>
 
         <!-- MODULE 2: EVENTS & SCHEDULE MODULE -->
@@ -785,66 +792,316 @@
         let userPoints = 850;
         let cart = [];
 
-        // Menu Data Knowledge Base (Appetizers, Wings, Burgers, Handhelds, Salads)
-        let menuCategories = ['ALL', 'APPETIZERS', 'WINGS', 'BURGERS', 'HANDHELDS', 'SALADS', 'COLD DRAFTS'];
+        // Menu Data Knowledge Base (current printed menu: Starters, Wings, Nachos, Salads, Burgers, Handhelds, Entrees, Sides)
+        let menuCategories = ['ALL', 'STARTERS', 'WINGS', 'NACHOS', 'SALADS', 'BURGERS', 'HANDHELDS', 'ENTREES', 'SIDES', 'COLD DRAFTS'];
 
         let menuItems = [
             {
                 id: 'app-1',
-                category: 'APPETIZERS',
-                name: 'BANG BANG SHRIMP',
+                category: 'STARTERS',
+                name: "CALAMARI",
                 price: 14.00,
-                description: 'Crispy fried jumbo shrimp tossed in our house-made spicy sweet bang-bang sauce.',
+                description: "Drizzled in Thai chili, topped with peanuts.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-2',
+                category: 'STARTERS',
+                name: "CHIPS & SALSA",
+                price: 9.00,
+                description: "Add spinach dip +$2 or queso +$2.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-3',
+                category: 'STARTERS',
+                name: "MOZZARELLA STICKS",
+                price: 10.00,
+                description: "Served with marinara.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-4',
+                category: 'STARTERS',
+                name: "PUB PRETZELS",
+                price: 14.00,
+                description: "3 pretzels, served with beer cheese.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-5',
+                category: 'STARTERS',
+                name: "SOUTHWEST EGGROLLS",
+                price: 12.00,
+                description: "Served with Thai chili.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-6',
+                category: 'STARTERS',
+                name: "QUESADILLA",
+                price: 16.00,
+                description: "Chicken or BBQ pork, cheddar cheese & chipotle ranch.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-7',
+                category: 'STARTERS',
+                name: "BANG BANG SHRIMP",
+                price: 14.00,
+                description: "8 large shrimp tossed in bang bang sauce.",
                 spicy: true,
                 popular: true,
                 image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
             },
             {
-                id: 'app-2',
-                category: 'APPETIZERS',
-                name: 'LOADED TAILGATE NACHOS',
-                price: 16.00,
-                description: 'Fresh tortilla chips piled high with house smoked pulled pork, warm queso, jalapenos & pico.',
+                id: 'app-8',
+                category: 'STARTERS',
+                name: "COCONUT SHRIMP",
+                price: 15.00,
+                description: "8 large shrimp, served with piña colada sauce.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-9',
+                category: 'STARTERS',
+                name: "FRIED PICKLES",
+                price: 12.00,
+                description: "Pickle chips, served with ranch.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-10',
+                category: 'STARTERS',
+                name: "FRIED PICKLE BOMBS",
+                price: 15.00,
+                description: "Fried pickles stuffed with cream cheese.",
                 spicy: false,
                 popular: true,
-                image: 'https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=400&q=80'
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-11',
+                category: 'STARTERS',
+                name: "STREET CORN RIBS",
+                price: 12.00,
+                description: "6 corn ribs tossed in a Mexican-style crema.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-12',
+                category: 'STARTERS',
+                name: "FRIED CAULIFLOWER",
+                price: 12.00,
+                description: "15 pieces of cauliflower tossed in the sauce of your choice.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-13',
+                category: 'STARTERS',
+                name: "LOADED FRIES",
+                price: 10.00,
+                description: "Fries loaded with garlic aioli & parmesan. Add chili & queso +$2 or chicken bacon ranch +$3.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-14',
+                category: 'STARTERS',
+                name: "JALAPEÑO POPPERS",
+                price: 14.00,
+                description: "8 fried poppers, served with Thai chili.",
+                spicy: true,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-15',
+                category: 'STARTERS',
+                name: "ONION RINGS",
+                price: 12.00,
+                description: "Fried onion rings, served with petal sauce.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'app-16',
+                category: 'STARTERS',
+                name: "FRIED MUSHROOMS",
+                price: 12.00,
+                description: "Fried mushrooms, served with ranch.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80'
             },
             {
                 id: 'wing-1',
                 category: 'WINGS',
-                name: '10PC SMOKED & CRISP BONE-IN WINGS',
-                price: 16.50,
-                description: 'Hickory smoked then flash-fried. Sauces: Buffalo, BBQ, Garlic Parm, Mango Habanero, Hot Honey.',
-                spicy: true,
-                popular: true,
+                name: "6 WINGS",
+                price: 10.00,
+                description: "Naked, breaded or boneless. Flavors: mild, medium, hot, BBQ, teriyaki, Thai chili, garlic parm, spicy garlic, hot honey sriracha, blackened, lemon pepper, Cajun, Caribbean jerk, mesquite BBQ, Nashville hot.",
+                spicy: false,
+                popular: false,
                 image: 'https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=400&q=80'
             },
             {
                 id: 'wing-2',
                 category: 'WINGS',
-                name: 'BONELESS WING BUCKET (12PC)',
-                price: 14.00,
-                description: 'Hand-breaded tender chicken bites drenched in your favorite craft sauce.',
+                name: "10 WINGS",
+                price: 15.00,
+                description: "Naked, breaded or boneless. Flavors: mild, medium, hot, BBQ, teriyaki, Thai chili, garlic parm, spicy garlic, hot honey sriracha, blackened, lemon pepper, Cajun, Caribbean jerk, mesquite BBQ, Nashville hot.",
+                spicy: false,
+                popular: true,
+                image: 'https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'wing-3',
+                category: 'WINGS',
+                name: "20 WINGS",
+                price: 25.00,
+                description: "Naked, breaded or boneless. Flavors: mild, medium, hot, BBQ, teriyaki, Thai chili, garlic parm, spicy garlic, hot honey sriracha, blackened, lemon pepper, Cajun, Caribbean jerk, mesquite BBQ, Nashville hot.",
                 spicy: false,
                 popular: false,
-                image: 'https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=400&q=80'
+                image: 'https://images.unsplash.com/photo-1567620832903-9fc6debc209f?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'nacho-1',
+                category: 'NACHOS',
+                name: "NACHOS",
+                price: 16.00,
+                description: "Beef, chili, chicken or BBQ pork on tortilla chips or house chips. Topped with lettuce, tomatoes, onions, jalapeños and queso. Served with sour cream & salsa.",
+                spicy: false,
+                popular: true,
+                image: 'https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'sal-1',
+                category: 'SALADS',
+                name: "MIXED BERRY SALAD",
+                price: 12.00,
+                description: "Spinach, strawberries, blueberries, goat cheese, candied pecans, with raspberry vinaigrette. Add chicken +$4, shrimp +$4 or salmon +$6.",
+                spicy: false,
+                popular: true,
+                image: 'https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'sal-2',
+                category: 'SALADS',
+                name: "SOUTHWEST SALAD",
+                price: 12.00,
+                description: "Romaine, corn salsa, tortilla strips, pico de gallo, guacamole, with chipotle ranch. Add chicken +$4, shrimp +$4 or salmon +$6.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'sal-3',
+                category: 'SALADS',
+                name: "CAESAR SALAD",
+                price: 12.00,
+                description: "Romaine, parmesan, croutons, tossed in Caesar dressing. Add chicken +$4, shrimp +$4 or salmon +$6.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'sal-4',
+                category: 'SALADS',
+                name: "HOUSE SALAD",
+                price: 12.00,
+                description: "Spring mix, tomatoes, onions, cucumbers, cheese, croutons, with your choice of dressing: ranch, bleu cheese, honey mustard, raspberry vinaigrette or Italian. Add chicken +$4, shrimp +$4 or salmon +$6.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=400&q=80'
             },
             {
                 id: 'burg-1',
                 category: 'BURGERS',
-                name: 'TRIPLE OVERTIME SMASH BURGER',
+                name: "BUILD YOUR OWN BURGER",
                 price: 15.00,
-                description: 'Three seared beef smash patties, double American cheese, caramelized onions & Seven secret sauce.',
+                description: "½ lb burger topped with your choice of cheese, lettuce, tomato, onion, pickle. +$0.50 for additional toppings. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'burg-2',
+                category: 'BURGERS',
+                name: "BLACK & BLEU BURGER",
+                price: 16.00,
+                description: "½ lb blackened burger, topped with bleu cheese crumbles & caramelized onions. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'burg-3',
+                category: 'BURGERS',
+                name: "SEVEN GRILL SMASH BURGER",
+                price: 16.00,
+                description: "Two ¼ lb patties, topped with cheddar cheese, bacon, caramelized onions & 1000 Island dressing. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
                 spicy: false,
                 popular: true,
                 image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80'
             },
             {
-                id: 'burg-2',
+                id: 'burg-4',
                 category: 'BURGERS',
-                name: 'BBQ BACON SMOKEHOUSE BURGER',
+                name: "DIRTY SMASH BURGER",
                 price: 16.00,
-                description: 'Thick cut Angus beef, thick bacon, onion rings, cheddar cheese & hickory BBQ glaze.',
+                description: "Two ¼ lb patties, topped with pepper jack cheese, bacon & onion jam & chipotle ranch. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'burg-5',
+                category: 'BURGERS',
+                name: "MUSHROOM & SWISS BURGER",
+                price: 16.00,
+                description: "½ lb burger, topped with grilled mushrooms, caramelized onions, Swiss cheese & garlic aioli. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'burg-6',
+                category: 'BURGERS',
+                name: "BBQ BACON BURGER",
+                price: 17.00,
+                description: "½ lb burger, topped with cheddar cheese, bacon, fried onion strings & BBQ sauce. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'burg-7',
+                category: 'BURGERS',
+                name: "FIESTA BURGER",
+                price: 18.00,
+                description: "½ lb burger, topped with cheddar cheese, shredded lettuce, pico de gallo, guacamole, chipotle ranch & tortilla strips. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
                 spicy: false,
                 popular: false,
                 image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
@@ -852,22 +1109,202 @@
             {
                 id: 'hand-1',
                 category: 'HANDHELDS',
-                name: 'PHILLY CHEESESTEAK SLAMMER',
-                price: 15.50,
-                description: 'Shaved ribeye steak, melted white American, grilled peppers and onions on a toasted hoagie.',
+                name: "HOT HONEY CHICKEN SANDWICH",
+                price: 16.00,
+                description: "Fried chicken breast, tossed in hot honey sriracha sauce, topped with coleslaw. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: true,
+                popular: true,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-2',
+                category: 'HANDHELDS',
+                name: "CHICKEN SANDWICH",
+                price: 16.00,
+                description: "Blackened, grilled or fried chicken breast, topped with lettuce, tomato, onion & pickles. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-3',
+                category: 'HANDHELDS',
+                name: "CHICKEN CAESAR WRAP",
+                price: 16.00,
+                description: "Blackened, grilled or fried chicken with romaine, parmesan & Caesar dressing. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-4',
+                category: 'HANDHELDS',
+                name: "BUFFALO CHICKEN WRAP",
+                price: 16.00,
+                description: "Fried chicken, tossed in your choice of buffalo sauce, with lettuce, tomatoes, cheddar cheese & onions. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: true,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-5',
+                category: 'HANDHELDS',
+                name: "PHILLY CHEESESTEAK",
+                price: 16.00,
+                description: "Shaved steak, American cheese, sautéed onions, mushrooms & peppers. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
                 spicy: false,
                 popular: true,
                 image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
             },
             {
-                id: 'sal-1',
-                category: 'SALADS',
-                name: 'TAILGATE CAESAR SALAD',
-                price: 11.00,
-                description: 'Crisp romaine, garlic parmesan croutons, shaved parm & house Caesar dressing. Add chicken +$4.',
+                id: 'hand-6',
+                category: 'HANDHELDS',
+                name: "REUBEN",
+                price: 15.00,
+                description: "Thin-sliced corned beef, Swiss cheese, sauerkraut & 1000 Island, served on marble rye bread. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
                 spicy: false,
                 popular: false,
-                image: 'https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=400&q=80'
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-7',
+                category: 'HANDHELDS',
+                name: "BBQ PULLED PORK",
+                price: 15.00,
+                description: "BBQ pork topped with fried onion strings & BBQ sauce. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-8',
+                category: 'HANDHELDS',
+                name: "BLT",
+                price: 12.00,
+                description: "Bacon, lettuce, tomato & mayo, served on white toast. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-9',
+                category: 'HANDHELDS',
+                name: "CLUB",
+                price: 15.00,
+                description: "Ham, turkey, American cheese, lettuce, tomato, bacon & mayo, served on white toast. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-10',
+                category: 'HANDHELDS',
+                name: "CHICKEN CLUB",
+                price: 16.00,
+                description: "Grilled chicken breast with bacon, lettuce & tomato, topped with BBQ sauce, served on a bun. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-11',
+                category: 'HANDHELDS',
+                name: "ITALIAN WRAP",
+                price: 15.00,
+                description: "Ham, turkey, pepperoni, provolone cheese, spinach, tomato & Italian dressing. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1509722747041-616f39b57569?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'hand-12',
+                category: 'HANDHELDS',
+                name: "CHICKEN TENDERS",
+                price: 16.00,
+                description: "5 fried tenders with your choice of sauce. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'ent-1',
+                category: 'ENTREES',
+                name: "STEAK STREET TACOS",
+                price: 20.00,
+                description: "3 tacos with strip steak, topped with cotija cheese, onion, cilantro, corn salsa, salsa verde & Mexican-style crema. Served with chips & salsa.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'ent-2',
+                category: 'ENTREES',
+                name: "TUSCAN CHICKEN PASTA",
+                price: 22.00,
+                description: "Blackened chicken breast served over angel hair pasta with a creamy alfredo base, mixed with sun-dried tomatoes, bacon & spinach.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'ent-3',
+                category: 'ENTREES',
+                name: "BOURBON GLAZED SALMON",
+                price: 20.00,
+                description: "Glazed honey bourbon salmon, served with mashed potatoes & grilled broccoli.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'ent-4',
+                category: 'ENTREES',
+                name: "SMOTHERED CHICKEN",
+                price: 20.00,
+                description: "Blackened chicken breast, topped with sautéed mushrooms, peppers, onions, white cheddar cheese & gravy, served over mashed potatoes.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'ent-5',
+                category: 'ENTREES',
+                name: "LOADED MAC & CHEESE",
+                price: 18.00,
+                description: "Mac & cheese topped with 3 fried chicken strips tossed in hot honey garlic sauce, onions & bacon, or BBQ pulled pork topped with onion strings.",
+                spicy: false,
+                popular: true,
+                image: 'https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'ent-6',
+                category: 'ENTREES',
+                name: "LORI'S CHICKEN PARMESAN",
+                price: 20.00,
+                description: "Fried chicken breast, topped with marinara, parmesan & mozzarella cheese, served over angel hair pasta.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'side-1',
+                category: 'SIDES',
+                name: "REGULAR SIDE",
+                price: 4.00,
+                description: "French fries, house chips, coleslaw or broccoli.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
+            },
+            {
+                id: 'side-2',
+                category: 'SIDES',
+                name: "PREMIUM SIDE",
+                price: 6.00,
+                description: "Onion strings, sweet potato fries, mac & cheese, mashed potatoes, house salad or Caesar salad.",
+                spicy: false,
+                popular: false,
+                image: 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=400&q=80'
             },
             {
                 id: 'draft-1',

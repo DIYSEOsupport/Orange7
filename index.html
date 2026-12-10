@@ -990,7 +990,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + env(safe-
     [".ph"].forEach(function(s){[].slice.call(document.querySelectorAll(s)).forEach(function(el,i){el.style.setProperty("--rv-d",(i*0.1)+"s")})});
     $("agenda").style.setProperty("--rv-d",".1s");
     els.forEach(function(el){el.classList.add("rv-pre")});
-    var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("rv-in");e.target.classList.remove("rv-pre");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:0.08});
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("rv-in");e.target.classList.remove("rv-pre");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px",threshold:0});
     els.forEach(function(el){io.observe(el)});
     // safety: never leave anything hidden
     setTimeout(function(){document.querySelectorAll(".rv-pre").forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight){el.classList.add("rv-in");el.classList.remove("rv-pre")}})},2500);

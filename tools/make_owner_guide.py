@@ -47,8 +47,8 @@ html = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@600;700&display=swap">
 <style>
 /* Website colors: charcoal, red, bronze, cream (light theme of the site) */
-:root {{ --char:#3B3839; --char2:#454142; --red:#D62F3C; --red-hi:#E63946; --bronze:#8C5A2B; --bronze-hi:#C9915E;
-        --cream:#F7F1E3; --card:#FFFBF2; --line:#DDD2BC; --ink:#1C1C1C; --muted:#5F5557;
+:root {{ --char:#3B3839; --char2:#454142; --accent:#B04500; --accent-hi:#FF6B00; --gold:#8C5A2B; --gold-hi:#FFB800;
+        --cream:#F7F1E3; --card:#FFFBF2; --line:#DDD2BC; --ink:#1C1C1C; --muted:#5A544C;
         --display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif; --body:"Barlow",system-ui,sans-serif;
         --util:"Barlow Condensed","Arial Narrow",sans-serif; }}
 @page {{ size: Letter; margin: 0.65in 0.7in 1in; }}
@@ -59,7 +59,7 @@ body {{ font-family: var(--body); color: var(--ink); font-size: 10.8pt; line-hei
 /* Cover: light and simple: the owner's logo, the title, and the DIYSEO credit */
 .cover {{ page: cover; height: 10.99in; width: 8.5in; background: var(--cream); color: var(--char); display: flex; flex-direction: column;
           align-items: center; text-align: center; padding: 1.3in 0.8in 0.8in; break-after: page; position: relative; }}
-.cover::before, .cover::after {{ content: ""; position: absolute; left: 0; right: 0; height: 10px; background: var(--red-hi); }}
+.cover::before, .cover::after {{ content: ""; position: absolute; left: 0; right: 0; height: 10px; background: var(--accent-hi); }}
 .cover::before {{ top: 0; }} .cover::after {{ bottom: 0; }}
 .cover .mark {{ width: 1.9in; height: 1.9in; filter: drop-shadow(0 6px 12px rgba(0,0,0,.25)); }}
 .cover .word {{ width: 3.6in; height: auto; margin-top: .12in; filter: drop-shadow(0 4px 8px rgba(0,0,0,.2)); }}
@@ -73,38 +73,38 @@ body {{ font-family: var(--body); color: var(--ink); font-size: 10.8pt; line-hei
 .cover .by .contact {{ font-family: Inter, Helvetica, Arial, sans-serif; font-size: 11pt; color: #446386; font-weight: 600; }}
 .cover .by .contact i {{ font-style: normal; color: #dc763a; padding: 0 6px; }}
 
-.eyebrow {{ font-family: var(--util); text-transform: uppercase; letter-spacing: .16em; font-weight: 700; font-size: 10pt; color: var(--red); }}
+.eyebrow {{ font-family: var(--util); text-transform: uppercase; letter-spacing: .16em; font-weight: 700; font-size: 10pt; color: var(--accent); }}
 
 /* Intro page */
 .intro h1 {{ display: none; }}
 .intro > p:first-of-type {{ font-size: 12pt; line-height: 1.45; margin-top: 0; }}
 .intro-unused ol {{ columns: 2; column-gap: 28px; padding-left: 1.4em; font-family: var(--util); font-weight: 600; font-size: 11.5pt; text-transform: uppercase; letter-spacing: .04em; }}
 .intro ol li {{ margin: 3px 0; break-inside: avoid; }}
-.intro ol li::marker {{ color: var(--red); }}
+.intro ol li::marker {{ color: var(--accent); }}
 
 /* Table of contents */
 .toc {{ margin: 14px 0 4px; }}
-.toc ol {{ list-style: none; margin: 8px 0 0; padding: 0; border-top: 2px solid var(--bronze); }}
+.toc ol {{ list-style: none; margin: 8px 0 0; padding: 0; border-top: 2px solid var(--gold); }}
 .toc li {{ border-bottom: 1px solid var(--line); margin: 0; }}
 .toc a {{ display: flex; align-items: baseline; gap: 10px; padding: 3px 2px; border: 0; color: var(--ink); font-weight: 600; }}
-.toc-n {{ font-family: var(--display); font-weight: 900; color: var(--red); font-size: 13pt; width: 30px; }}
+.toc-n {{ font-family: var(--display); font-weight: 900; color: var(--accent); font-size: 13pt; width: 30px; }}
 .toc-t {{ font-family: var(--util); text-transform: uppercase; letter-spacing: .05em; font-size: 11.5pt; }}
 .toc-dots {{ flex: 1; border-bottom: 2px dotted var(--line); transform: translateY(-4px); }}
-.toc-p {{ font-family: var(--util); font-weight: 700; color: var(--bronze); font-size: 11.5pt; min-width: 22px; text-align: right; }}
+.toc-p {{ font-family: var(--util); font-weight: 700; color: var(--gold); font-size: 11.5pt; min-width: 22px; text-align: right; }}
 
 /* Section heads, like the site's: big number, uppercase display type, bronze rule */
 h2 {{ font-family: var(--display); font-weight: 900; text-transform: uppercase; font-size: 25pt; line-height: .95; letter-spacing: .01em;
-      margin: 0 0 10px; padding-bottom: 8px; border-bottom: 3px solid var(--bronze); display: flex; align-items: baseline; gap: 12px; break-after: avoid; break-before: page; }}
-h2 .sec-num {{ color: var(--red); font-size: 30pt; }}
-h3 {{ font-family: var(--util); text-transform: uppercase; letter-spacing: .1em; font-weight: 700; font-size: 12.5pt; color: var(--red);
+      margin: 0 0 10px; padding-bottom: 8px; border-bottom: 3px solid var(--gold); display: flex; align-items: baseline; gap: 12px; break-after: avoid; break-before: page; }}
+h2 .sec-num {{ color: var(--accent); font-size: 30pt; }}
+h3 {{ font-family: var(--util); text-transform: uppercase; letter-spacing: .1em; font-weight: 700; font-size: 12.5pt; color: var(--accent);
       margin: 18px 0 4px; break-after: avoid; }}
 h2 + *, h3 + * {{ break-before: avoid; }}
 p {{ margin: 6px 0; }}
-a {{ color: var(--red); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(214,47,60,.35); }}
+a {{ color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(176,69,0,.35); }}
 strong {{ font-weight: 700; }}
 li {{ margin: 3px 0; }}
-ul li::marker {{ color: var(--red); }}
-ol li::marker {{ color: var(--red); font-weight: 700; }}
+ul li::marker {{ color: var(--accent); }}
+ol li::marker {{ color: var(--accent); font-weight: 700; }}
 hr {{ border: 0; height: 0; margin: 10px 0; }}
 
 /* Tables like the site's hours table */
@@ -118,17 +118,17 @@ pre {{ background: var(--char); color: #f3ebdd; padding: 10px 12px; border-radiu
 pre code {{ background: none; color: inherit; padding: 0; }}
 
 /* Callouts like the site's Game Day box: cream card, red left edge */
-blockquote {{ margin: 12px 0; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--red-hi);
+blockquote {{ margin: 12px 0; padding: 10px 14px; background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--accent-hi);
               border-radius: 8px; break-inside: avoid; }}
 blockquote p {{ margin: 0; }}
-blockquote strong:first-child {{ font-family: var(--util); text-transform: uppercase; letter-spacing: .08em; color: var(--red); }}
+blockquote strong:first-child {{ font-family: var(--util); text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }}
 
 /* Running header on every page after the cover */
-.runhead {{ display: flex; align-items: center; gap: 10px; padding: 6px 14px; background: var(--char); border-bottom: 4px solid var(--red-hi);
+.runhead {{ display: flex; align-items: center; gap: 10px; padding: 6px 14px; background: var(--char); border-bottom: 4px solid var(--accent-hi);
             border-radius: 8px; margin-bottom: 12px; }}
 .runhead img:first-child {{ height: 52px; width: 52px; }}
 .runhead img:nth-child(2) {{ height: 56px; width: auto; }}
-.runhead span {{ margin-left: auto; color: var(--bronze-hi); font-family: var(--util); text-transform: uppercase; letter-spacing: .14em; font-weight: 700; font-size: 10pt; }}
+.runhead span {{ margin-left: auto; color: var(--gold-hi); font-family: var(--util); text-transform: uppercase; letter-spacing: .14em; font-weight: 700; font-size: 10pt; }}
 </style></head><body>
 
 <section class="cover">
@@ -166,7 +166,7 @@ body {{ background: var(--cream); font-size: 17px; }}
 .cover .by .row {{ flex-wrap: wrap; justify-content: center; }}
 .cover .by .row img {{ height: 120px; width: 120px; }}
 .cover .by .contact {{ font-size: 16px; }}
-.cover .start {{ margin-top: 26px; font-family: var(--util); text-transform: uppercase; letter-spacing: .14em; font-weight: 700; font-size: 14px; color: var(--red); border: 0; }}
+.cover .start {{ margin-top: 26px; font-family: var(--util); text-transform: uppercase; letter-spacing: .14em; font-weight: 700; font-size: 14px; color: var(--accent); border: 0; }}
 .dlink, .cover .by .contact a {{ color: #446386; border: 0; font-weight: 600; white-space: nowrap; }}
 a[href^="tel:"], a[href^="mailto:"] {{ white-space: nowrap; }}
 main {{ max-width: 860px; margin: 0 auto; padding: 32px 22px 24px; background: var(--card); }}
@@ -182,7 +182,7 @@ pre {{ font-size: 14px; }}
 .toc-dots, .toc-p {{ display: none; }}
 .toc a {{ padding: 8px 2px; }}
 .top {{ display: block; text-align: right; margin-top: 10px; font-family: var(--util); text-transform: uppercase; letter-spacing: .12em; font-size: 13px; border: 0; }}
-.site-foot {{ max-width: 860px; margin: 0 auto 40px; padding: 18px 22px; border-top: 3px solid var(--red-hi); background: var(--card);
+.site-foot {{ max-width: 860px; margin: 0 auto 40px; padding: 18px 22px; border-top: 3px solid var(--accent-hi); background: var(--card);
              display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: Inter, Helvetica, Arial, sans-serif; }}
 .site-foot .brand {{ display: flex; align-items: center; gap: 14px; }}
 .site-foot .brand img {{ width: 96px; height: 96px; }}
@@ -244,7 +244,7 @@ wide64 = base64.b64encode((ROOT / "assets" / "diyseo-logo-wide.png").read_bytes(
 footer = (
     '<div style="-webkit-print-color-adjust:exact;print-color-adjust:exact;width:100%;margin:0 0.7in;font-family:Inter,Helvetica,Arial,sans-serif;font-size:9.5px;color:#1c2d3d">'
     '<div style="text-align:center;color:#446386;font-weight:600;padding-bottom:4px"><span class="pageNumber"></span> / <span class="totalPages"></span></div>'
-    '<div style="padding-top:6px;border-top:2px solid #E63946;display:flex;align-items:center;gap:10px">'
+    '<div style="padding-top:6px;border-top:2px solid #FF6B00;display:flex;align-items:center;gap:10px">'
     f'<span style="flex:1;display:flex;align-items:center;gap:10px"><img src="data:image/png;base64,{wide64}" alt="DIYSEO" style="height:40px;width:auto">'
     + slogan_svg(40) + '</span>'
     '<span style="flex:1;text-align:right;line-height:1.4">'

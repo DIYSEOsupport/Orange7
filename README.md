@@ -2,6 +2,8 @@
 
 Website and marketing materials for **Seven Grill Sports Bar**, an independently owned sports bar and grill in Port Charlotte, FL.
 
+> **Orange design option.** This repo is the orange version of the December 2026 site (copied from Red7's `website-update-dec-2026` branch). Same pages, content and features; only the colors change: orange `#FF6B00` with gold `#FFB800` on charcoal in dark mode, and a darker burnt orange `#B04500` in light mode and on printed sheets so text stays readable on cream. The logo images are unchanged. The PDFs in `pdf/` were not regenerated and still show the red colors.
+
 ## Website
 
 | File | What it is |

@@ -1,0 +1,781 @@
+{
+  "categories": [
+    {
+      "id": "starters",
+      "name": "Starters",
+      "type": "standard",
+      "note": "",
+      "items": [
+        {
+          "name": "Calamari",
+          "price": 14,
+          "description": "Drizzled in Thai chili, topped with peanuts.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Chips & Salsa",
+          "price": 9,
+          "description": "",
+          "extras": "+$2 spinach dip · +$2 queso",
+          "favorite": false
+        },
+        {
+          "name": "Mozzarella Sticks",
+          "price": 10,
+          "description": "Served with marinara.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Pub Pretzels",
+          "price": 14,
+          "description": "3 pretzels, served with beer cheese.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Southwest Eggrolls",
+          "price": 12,
+          "description": "Served with Thai chili.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Quesadilla",
+          "price": 16,
+          "description": "Chicken or BBQ pork, cheddar cheese & chipotle ranch.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Bang Bang Shrimp",
+          "price": 14,
+          "description": "8 large shrimp tossed in bang bang sauce.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Coconut Shrimp",
+          "price": 15,
+          "description": "8 large shrimp, served with piña colada sauce.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Fried Pickles",
+          "price": 12,
+          "description": "Pickle chips, served with ranch.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Fried Pickle Bombs",
+          "price": 15,
+          "description": "Fried pickles stuffed with cream cheese.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Street Corn Ribs",
+          "price": 12,
+          "description": "6 corn ribs tossed in a Mexican-style crema.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Fried Cauliflower",
+          "price": 12,
+          "description": "15 pieces of cauliflower tossed in the sauce of your choice.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Loaded Fries",
+          "price": 10,
+          "description": "Fries loaded with garlic aioli & parmesan.",
+          "extras": "+$2 chili & queso · +$3 chicken bacon ranch",
+          "favorite": false
+        },
+        {
+          "name": "Jalapeño Poppers",
+          "price": 14,
+          "description": "8 fried poppers, served with Thai chili.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Onion Rings",
+          "price": 12,
+          "description": "Fried onion rings, served with petal sauce.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Fried Mushrooms",
+          "price": 12,
+          "description": "Fried mushrooms, served with ranch.",
+          "extras": "",
+          "favorite": false
+        }
+      ]
+    },
+    {
+      "id": "wings",
+      "name": "Wings",
+      "type": "wings",
+      "note": ""
+    },
+    {
+      "id": "nachos",
+      "name": "Nachos",
+      "type": "nachos",
+      "note": ""
+    },
+    {
+      "id": "salads",
+      "name": "Salads",
+      "type": "standard",
+      "note": "All salads $12. Add chicken +$4, shrimp +$4 or salmon +$6. Dressings: ranch, bleu cheese, honey mustard, raspberry vinaigrette, Italian.",
+      "items": [
+        {
+          "name": "Mixed Berry Salad",
+          "price": 12,
+          "description": "Spinach, strawberries, blueberries, goat cheese, candied pecans, with raspberry vinaigrette.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Southwest Salad",
+          "price": 12,
+          "description": "Romaine, corn salsa, tortilla strips, pico de gallo, guacamole, with chipotle ranch.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Caesar Salad",
+          "price": 12,
+          "description": "Romaine, parmesan, croutons, tossed in Caesar dressing.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "House Salad",
+          "price": 12,
+          "description": "Spring mix, tomatoes, onions, cucumbers, cheese, croutons, with your choice of dressing.",
+          "extras": "",
+          "favorite": false
+        }
+      ]
+    },
+    {
+      "id": "burgers",
+      "name": "Burgers",
+      "type": "standard",
+      "note": "Served with one side: fries, house chips, broccoli or coleslaw. +$2 to upgrade to a premium side.",
+      "items": [
+        {
+          "name": "Build Your Own Burger",
+          "price": 15,
+          "description": "½ lb burger topped with your choice of cheese, lettuce, tomato, onion, pickle.",
+          "extras": "+$0.50 for additional toppings",
+          "favorite": false
+        },
+        {
+          "name": "Black & Bleu Burger",
+          "price": 16,
+          "description": "½ lb blackened burger, topped with bleu cheese crumbles & caramelized onions.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Seven Grill Smash Burger",
+          "price": 16,
+          "description": "Two ¼ lb patties, topped with cheddar cheese, bacon, caramelized onions & 1000 Island dressing.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Dirty Smash Burger",
+          "price": 16,
+          "description": "Two ¼ lb patties, topped with pepper jack cheese, bacon & onion jam & chipotle ranch.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Mushroom & Swiss Burger",
+          "price": 16,
+          "description": "½ lb burger, topped with grilled mushrooms, caramelized onions, Swiss cheese & garlic aioli.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "BBQ Bacon Burger",
+          "price": 17,
+          "description": "½ lb burger, topped with cheddar cheese, bacon, fried onion strings & BBQ sauce.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Fiesta Burger",
+          "price": 18,
+          "description": "½ lb burger, topped with cheddar cheese, shredded lettuce, pico de gallo, guacamole, chipotle ranch & tortilla strips.",
+          "extras": "",
+          "favorite": false
+        }
+      ]
+    },
+    {
+      "id": "handhelds",
+      "name": "Handhelds",
+      "type": "standard",
+      "note": "Served with one side: fries, house chips, broccoli or coleslaw. +$2 to upgrade to a premium side.",
+      "items": [
+        {
+          "name": "Hot Honey Chicken Sandwich",
+          "price": 16,
+          "description": "Fried chicken breast, tossed in hot honey sriracha sauce, topped with coleslaw.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Chicken Sandwich",
+          "price": 16,
+          "description": "Blackened, grilled or fried chicken breast, topped with lettuce, tomato, onion & pickles.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Chicken Caesar Wrap",
+          "price": 16,
+          "description": "Blackened, grilled or fried chicken with romaine, parmesan & Caesar dressing.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Buffalo Chicken Wrap",
+          "price": 16,
+          "description": "Fried chicken, tossed in your choice of buffalo sauce, with lettuce, tomatoes, cheddar cheese & onions.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Philly Cheesesteak",
+          "price": 16,
+          "description": "Shaved steak, American cheese, sautéed onions, mushrooms & peppers.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Reuben",
+          "price": 15,
+          "description": "Thin-sliced corned beef, Swiss cheese, sauerkraut & 1000 Island, served on marble rye bread.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "BBQ Pulled Pork",
+          "price": 15,
+          "description": "BBQ pork topped with fried onion strings & BBQ sauce.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "BLT",
+          "price": 12,
+          "description": "Bacon, lettuce, tomato & mayo, served on white toast.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Club",
+          "price": 15,
+          "description": "Ham, turkey, American cheese, lettuce, tomato, bacon & mayo, served on white toast.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Chicken Club",
+          "price": 16,
+          "description": "Grilled chicken breast with bacon, lettuce & tomato, topped with BBQ sauce, served on a bun.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Italian Wrap",
+          "price": 15,
+          "description": "Ham, turkey, pepperoni, provolone cheese, spinach, tomato & Italian dressing.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Chicken Tenders",
+          "price": 16,
+          "description": "5 fried tenders with your choice of sauce.",
+          "extras": "",
+          "favorite": false
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "Sides",
+      "type": "sides",
+      "note": ""
+    },
+    {
+      "id": "entrees",
+      "name": "Entrées",
+      "type": "standard",
+      "note": "",
+      "items": [
+        {
+          "name": "Steak Street Tacos",
+          "price": 20,
+          "description": "3 tacos with strip steak, topped with cotija cheese, onion, cilantro, corn salsa, salsa verde & Mexican-style crema. Served with chips & salsa.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Tuscan Chicken Pasta",
+          "price": 22,
+          "description": "Blackened chicken breast over angel hair pasta with a creamy alfredo base, mixed with sun-dried tomatoes, bacon & spinach.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Bourbon Glazed Salmon",
+          "price": 20,
+          "description": "Glazed honey bourbon salmon, served with mashed potatoes & grilled broccoli.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Smothered Chicken",
+          "price": 20,
+          "description": "Blackened chicken breast, topped with sautéed mushrooms, peppers, onions, white cheddar cheese & gravy, served over mashed potatoes.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Loaded Mac & Cheese",
+          "price": 18,
+          "description": "Mac & cheese topped with 3 fried chicken strips tossed in hot honey garlic sauce, onions & bacon, or BBQ pulled pork topped with onion strings.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Lori's Chicken Parmesan",
+          "price": 20,
+          "description": "Fried chicken breast, topped with marinara, parmesan & mozzarella cheese, served over angel hair pasta.",
+          "extras": "",
+          "favorite": true
+        }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Kids",
+      "type": "standard",
+      "note": "Every kids meal is $7.",
+      "items": [
+        {
+          "name": "Chicken Tenders",
+          "price": null,
+          "description": "2 tenders with your choice of sauce.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Cheeseburger",
+          "price": null,
+          "description": "¼ lb patty with American cheese.",
+          "extras": "",
+          "favorite": true
+        },
+        {
+          "name": "Flatbread",
+          "price": null,
+          "description": "Marinara & mozzarella cheese.",
+          "extras": "+$1 pepperoni",
+          "favorite": false
+        },
+        {
+          "name": "Grilled Cheese",
+          "price": null,
+          "description": "White bread grilled with American cheese.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Cheese Quesadilla",
+          "price": null,
+          "description": "Grilled tortilla stuffed with cheddar cheese.",
+          "extras": "",
+          "favorite": false
+        },
+        {
+          "name": "Traditional or Boneless Wings",
+          "price": null,
+          "description": "5 wings tossed in your choice of sauce.",
+          "extras": "",
+          "favorite": false
+        }
+      ]
+    },
+    {
+      "id": "bar",
+      "name": "Bar",
+      "type": "bar",
+      "note": ""
+    }
+  ],
+  "wings": {
+    "sizes": [
+      {
+        "name": "6 Wings",
+        "price": 10,
+        "favorite": false
+      },
+      {
+        "name": "10 Wings",
+        "price": 15,
+        "favorite": false
+      },
+      {
+        "name": "20 Wings",
+        "price": 25,
+        "favorite": false
+      }
+    ],
+    "styles": [
+      "Breaded",
+      "Naked",
+      "Boneless"
+    ],
+    "flavors": [
+      {
+        "name": "Mild",
+        "favorite": false
+      },
+      {
+        "name": "Medium",
+        "favorite": false
+      },
+      {
+        "name": "Hot",
+        "favorite": false
+      },
+      {
+        "name": "BBQ",
+        "favorite": false
+      },
+      {
+        "name": "Teriyaki",
+        "favorite": false
+      },
+      {
+        "name": "Thai Chili",
+        "favorite": false
+      },
+      {
+        "name": "Garlic Parm",
+        "favorite": true
+      },
+      {
+        "name": "Spicy Garlic",
+        "favorite": false
+      },
+      {
+        "name": "Hot Honey Sriracha",
+        "favorite": true
+      },
+      {
+        "name": "Blackened",
+        "favorite": false
+      },
+      {
+        "name": "Lemon Pepper",
+        "favorite": false
+      },
+      {
+        "name": "Cajun",
+        "favorite": false
+      },
+      {
+        "name": "Caribbean Jerk",
+        "favorite": false
+      },
+      {
+        "name": "Mesquite BBQ",
+        "favorite": false
+      },
+      {
+        "name": "Nashville Hot",
+        "favorite": false
+      }
+    ]
+  },
+  "nachos": {
+    "price": 16,
+    "description": "Topped with lettuce, tomatoes, onions, jalapeños and queso. Served with sour cream & salsa.",
+    "proteins": [
+      {
+        "name": "Beef",
+        "favorite": true
+      },
+      {
+        "name": "Chili",
+        "favorite": false
+      },
+      {
+        "name": "Chicken",
+        "favorite": false
+      },
+      {
+        "name": "BBQ Pork",
+        "favorite": true
+      }
+    ],
+    "chips": [
+      "Tortilla Chips",
+      "House Chips"
+    ]
+  },
+  "sides": {
+    "regular_price": 4,
+    "regular": [
+      {
+        "name": "French Fries",
+        "favorite": false
+      },
+      {
+        "name": "House Chips",
+        "favorite": false
+      },
+      {
+        "name": "Coleslaw",
+        "favorite": false
+      },
+      {
+        "name": "Broccoli",
+        "favorite": false
+      }
+    ],
+    "premium_price": 6,
+    "premium": [
+      {
+        "name": "Onion Strings",
+        "favorite": false
+      },
+      {
+        "name": "Sweet Potato Fries",
+        "favorite": true
+      },
+      {
+        "name": "Mac & Cheese",
+        "favorite": true
+      },
+      {
+        "name": "Mashed Potatoes",
+        "favorite": false
+      },
+      {
+        "name": "House Salad",
+        "favorite": false
+      },
+      {
+        "name": "Caesar Salad",
+        "favorite": false
+      }
+    ]
+  },
+  "bar": {
+    "cocktails": [
+      {
+        "name": "Rum Runner",
+        "price": 12,
+        "description": "Bacardi, banana, blackberry, OJ, pineapple, grenadine, spiced rum floater.",
+        "extras": "",
+        "favorite": true
+      },
+      {
+        "name": "Bahama Mama",
+        "price": 10,
+        "description": "Malibu, banana, OJ, pineapple, cranberry.",
+        "extras": "",
+        "favorite": false
+      },
+      {
+        "name": "Margarita",
+        "price": 12,
+        "description": "Don Julio, triple sec, OJ, margarita mix.",
+        "extras": "",
+        "favorite": true
+      },
+      {
+        "name": "Bloody Mary",
+        "price": 12,
+        "description": "Absolut, Bloody Mary mix.",
+        "extras": "",
+        "favorite": false
+      },
+      {
+        "name": "Old Fashioned",
+        "price": 12,
+        "description": "Maker's Mark, simple syrup, bitters, muddled orange.",
+        "extras": "",
+        "favorite": false
+      },
+      {
+        "name": "Mule",
+        "price": 10,
+        "description": "Tito's, ginger beer.",
+        "extras": "",
+        "favorite": false
+      },
+      {
+        "name": "Paradise Punch",
+        "price": 10,
+        "description": "Absolut Mandrin, peach schnapps, OJ, pineapple, cranberry.",
+        "extras": "",
+        "favorite": false
+      },
+      {
+        "name": "Long Island",
+        "price": 12,
+        "description": "Vodka, gin, rum, tequila, triple sec, sour, Coke.",
+        "extras": "",
+        "favorite": false
+      }
+    ],
+    "beer": [
+      {
+        "group": "Draft",
+        "note": "",
+        "items": [
+          {
+            "name": "Michelob Ultra",
+            "price": 5
+          },
+          {
+            "name": "Bud Light",
+            "price": 5
+          },
+          {
+            "name": "Stella",
+            "price": 6
+          },
+          {
+            "name": "AmberBock",
+            "price": 6
+          },
+          {
+            "name": "Mango Cart",
+            "price": 6
+          },
+          {
+            "name": "Goose Island IPA",
+            "price": 7
+          },
+          {
+            "name": "Scotty's Hazy IPA",
+            "price": 7
+          },
+          {
+            "name": "Rollin Durby Red",
+            "price": 7
+          }
+        ]
+      },
+      {
+        "group": "Bottles",
+        "note": "",
+        "items": [
+          {
+            "name": "Budweiser",
+            "price": 4
+          },
+          {
+            "name": "Bud Light",
+            "price": 4
+          },
+          {
+            "name": "Michelob Ultra",
+            "price": 4
+          },
+          {
+            "name": "Miller Lite",
+            "price": 4
+          },
+          {
+            "name": "Coors Light",
+            "price": 5
+          },
+          {
+            "name": "Select 55",
+            "price": 4
+          },
+          {
+            "name": "Corona Light",
+            "price": 5
+          },
+          {
+            "name": "Corona Extra",
+            "price": 5
+          },
+          {
+            "name": "Kona Big Wave",
+            "price": 5
+          },
+          {
+            "name": "Yuengling",
+            "price": 5
+          },
+          {
+            "name": "Heineken",
+            "price": 5
+          }
+        ]
+      },
+      {
+        "group": "Cans",
+        "note": "",
+        "items": [
+          {
+            "name": "Coral Head",
+            "price": 7
+          },
+          {
+            "name": "Busch Light",
+            "price": 4
+          },
+          {
+            "name": "My Boy Blueberry",
+            "price": 7
+          },
+          {
+            "name": "3 Daughters Blonde",
+            "price": 7
+          },
+          {
+            "name": "NÜTRL",
+            "price": 6
+          },
+          {
+            "name": "Skimmers",
+            "price": 6
+          },
+          {
+            "name": "3 Daughters Cider",
+            "price": 6
+          },
+          {
+            "name": "Guinness",
+            "price": 7
+          }
+        ]
+      }
+    ]
+  }
+}

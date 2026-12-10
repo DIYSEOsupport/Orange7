@@ -1,0 +1,126 @@
+{
+  "page": "Header, footer & shared messages",
+  "sections": [
+    {
+      "name": "Header & navigation",
+      "items": [
+        {
+          "original": "Menu",
+          "text": "Menu"
+        },
+        {
+          "original": "Happy Hour",
+          "text": "Happy Hour"
+        },
+        {
+          "original": "Specials",
+          "text": "Specials"
+        },
+        {
+          "original": "Games",
+          "text": "Games"
+        },
+        {
+          "original": "Schedule",
+          "text": "Schedule"
+        },
+        {
+          "original": "Visit",
+          "text": "Visit"
+        },
+        {
+          "original": "Call Now",
+          "text": "Call Now"
+        },
+        {
+          "original": "Menu",
+          "text": "Menu"
+        },
+        {
+          "original": "Happy Hour",
+          "text": "Happy Hour"
+        },
+        {
+          "original": "Specials",
+          "text": "Specials"
+        },
+        {
+          "original": "Games",
+          "text": "Games"
+        },
+        {
+          "original": "Schedule",
+          "text": "Schedule"
+        },
+        {
+          "original": "Visit",
+          "text": "Visit"
+        },
+        {
+          "original": "Call 941-979-8657",
+          "text": "Call 941-979-8657"
+        }
+      ]
+    },
+    {
+      "name": "Footer",
+      "items": [
+        {
+          "original": "Facebook",
+          "text": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "Hidden labels (screen readers & image descriptions)",
+      "items": [
+        {
+          "original": "Seven Grill Sports Bar home",
+          "text": "Seven Grill Sports Bar home"
+        },
+        {
+          "original": "Main",
+          "text": "Main"
+        },
+        {
+          "original": "Today's special, Happy Hour and live scores",
+          "text": "Today's special, Happy Hour and live scores"
+        },
+        {
+          "original": "Back to top",
+          "text": "Back to top"
+        },
+        {
+          "original": "Seven Grill Sports Bar home",
+          "text": "Seven Grill Sports Bar home"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "original": "Final",
+      "text": "Final"
+    },
+    {
+      "original": "Live",
+      "text": "Live"
+    },
+    {
+      "original": "Today",
+      "text": "Today"
+    },
+    {
+      "original": "Happy Hour",
+      "text": "Happy Hour"
+    },
+    {
+      "original": "Switch to dark mode",
+      "text": "Switch to dark mode"
+    },
+    {
+      "original": "Switch to light mode",
+      "text": "Switch to light mode"
+    }
+  ]
+}

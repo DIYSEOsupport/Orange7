@@ -11,6 +11,8 @@ All planned marketing materials have been built. Owner handoff document delivere
 
 ## FULL FILE INVENTORY (23 files)
 
+> **Note (Dec 2026):** The folders below (`/social_drafts/`, `/content/`, `/business/`, `/research/`) and `SEVEN_GRILL_HANDOFF.md` are not in this repository. Only `seven_grill_brand_voice.md` and `seven_grill_menu_copy.md` are here.
+
 ### Root
 - `seven_grill_brand_voice.md` — master brand guide
 - `SEVEN_GRILL_HANDOFF.md` — owner handoff document
@@ -57,7 +59,7 @@ All planned marketing materials have been built. Owner handoff document delivere
 ---
 
 ## CONFIRMED FACTS
-- **Hours:** 11 AM – 9 PM, 7 days/week (Google Maps)
+- **Hours:** Sun–Thu 11 AM – 9 PM, Fri–Sat 11 AM – 10 PM (Facebook, confirmed Dec 2026)
 - **Bartender:** Paige (confirmed via personal review)
 - **Price range:** $10–20/person
 - **Capacity:** 130 seats + private room (~10)

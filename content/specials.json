@@ -1,0 +1,80 @@
+{
+  "weekly": [
+    {
+      "day": "Tuesday",
+      "name": "Nacho Tuesday",
+      "price": "$9.99 nachos",
+      "description": "Nachos on tortilla or house chips, topped with lettuce, tomatoes, onions, jalapeños and queso. Served with sour cream and salsa. All day.",
+      "calendar_title": "$9.99 Nachos",
+      "calendar_note": "All day",
+      "photo": "",
+      "photo_label": "promo-nachos-tuesday.jpg"
+    },
+    {
+      "day": "Wednesday",
+      "name": "Burger Wednesday",
+      "price": "$9.99 burgers",
+      "description": "Your favorite burgers, now extra special. All day.",
+      "calendar_title": "$9.99 Burgers",
+      "calendar_note": "All day",
+      "photo": "",
+      "photo_label": "promo-burger-days-wednesday.jpg"
+    },
+    {
+      "day": "Thursday",
+      "name": "Quesadilla Thursday",
+      "price": "$9.99 quesadilla",
+      "description": "Flour tortilla packed with cheddar cheese, fresh-cooked chicken and chipotle ranch. All day, dine-in only.",
+      "calendar_title": "$9.99 Quesadilla",
+      "calendar_note": "All day, dine-in only",
+      "photo": "",
+      "photo_label": "promo-quesadilla-day-thursday.jpg"
+    }
+  ],
+  "game_day": {
+    "title": "Game Day Specials",
+    "subtitle": "During every game",
+    "intro": "Cold drinks, great food, the game on the TVs. What more do you need?",
+    "calendar_days": [
+      "Saturday",
+      "Sunday"
+    ],
+    "calendar_line": "During every game: 90¢ wings, $18 appetizer sampler, $14 & $20 buckets.",
+    "photo": "",
+    "photo_label": "promo-football-specials.jpg",
+    "drinks": [
+      {
+        "name": "Buckets",
+        "price": "$14",
+        "description": "Budweiser, Bud Light & Michelob Ultra."
+      },
+      {
+        "name": "Buckets",
+        "price": "$20",
+        "description": "NÜTRL or Surfside."
+      }
+    ],
+    "food": [
+      {
+        "name": "Wings",
+        "price": "90¢",
+        "description": ""
+      },
+      {
+        "name": "Appetizer Sampler",
+        "price": "$18",
+        "description": "Mozzarella sticks, onion rings, fried mushrooms & jalapeño poppers. Served with marinara, chipotle ranch & ranch."
+      },
+      {
+        "name": "Spinach & Artichoke Dip",
+        "price": "$10",
+        "description": ""
+      },
+      {
+        "name": "Chili Cheese Fries",
+        "price": "$10",
+        "description": ""
+      }
+    ]
+  }
+}

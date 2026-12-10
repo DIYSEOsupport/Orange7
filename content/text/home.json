@@ -1,0 +1,415 @@
+{
+  "page": "Home page",
+  "sections": [
+    {
+      "name": "Top of page",
+      "items": [
+        {
+          "original": "Eat.",
+          "text": "Eat."
+        },
+        {
+          "original": "Drink.",
+          "text": "Drink."
+        },
+        {
+          "original": "Cheer.",
+          "text": "Cheer."
+        },
+        {
+          "original": "Repeat.",
+          "text": "Repeat."
+        },
+        {
+          "original": "Your go-to neighborhood sports bar! Tasty drinks, great food and even better company.",
+          "text": "Your go-to neighborhood sports bar! Tasty drinks, great food and even better company."
+        },
+        {
+          "original": "View Menu",
+          "text": "View Menu"
+        },
+        {
+          "original": "Upcoming Games",
+          "text": "Upcoming Games"
+        },
+        {
+          "original": "Location",
+          "text": "Location"
+        }
+      ]
+    },
+    {
+      "name": "Menu section",
+      "items": [
+        {
+          "original": "Kitchen open all day",
+          "text": "Kitchen open all day"
+        },
+        {
+          "original": "The Menu",
+          "text": "The Menu"
+        },
+        {
+          "original": "Burgers and handhelds come with one side: fries, house chips, broccoli or coleslaw. Upgrade to a premium side for +$2.",
+          "text": "Burgers and handhelds come with one side: fries, house chips, broccoli or coleslaw. Upgrade to a premium side for +$2."
+        },
+        {
+          "original": "Fan favorite.",
+          "text": "Fan favorite."
+        },
+        {
+          "original": "Our logo marks what regulars order most.",
+          "text": "Our logo marks what regulars order most."
+        }
+      ]
+    },
+    {
+      "name": "Specials section",
+      "items": [
+        {
+          "original": "Tuesday – Thursday & game days",
+          "text": "Tuesday – Thursday & game days"
+        },
+        {
+          "original": "Weekly Specials",
+          "text": "Weekly Specials"
+        }
+      ]
+    },
+    {
+      "name": "Games & Events calendar",
+      "items": [
+        {
+          "original": "On the big screens",
+          "text": "On the big screens"
+        },
+        {
+          "original": "Games & Events",
+          "text": "Games & Events"
+        },
+        {
+          "original": "Weekday specials, game days and events. Turn on",
+          "text": "Weekday specials, game days and events. Turn on"
+        },
+        {
+          "original": "Game Days",
+          "text": "Game Days"
+        },
+        {
+          "original": "to see every NFL, NBA & MLB game. Pick a day to see what's on.",
+          "text": "to see every NFL, NBA & MLB game. Pick a day to see what's on."
+        },
+        {
+          "original": "Specials",
+          "text": "Specials"
+        },
+        {
+          "original": "Game Days",
+          "text": "Game Days"
+        },
+        {
+          "original": "Specials",
+          "text": "Specials"
+        },
+        {
+          "original": "NFL",
+          "text": "NFL"
+        },
+        {
+          "original": "NBA",
+          "text": "NBA"
+        },
+        {
+          "original": "MLB",
+          "text": "MLB"
+        },
+        {
+          "original": "Specials and events. Switch to",
+          "text": "Specials and events. Switch to"
+        },
+        {
+          "original": "Game Days",
+          "text": "Game Days"
+        },
+        {
+          "original": "to add every NFL, NBA & MLB game. Want a game that's not on? Call 941-979-8657.",
+          "text": "to add every NFL, NBA & MLB game. Want a game that's not on? Call 941-979-8657."
+        },
+        {
+          "original": "See the full NFL, NBA & MLB schedule →",
+          "text": "See the full NFL, NBA & MLB schedule →"
+        },
+        {
+          "original": "TV on mute?",
+          "text": "TV on mute?"
+        },
+        {
+          "original": "Hear the game.",
+          "text": "Hear the game."
+        },
+        {
+          "original": "Download the free Tunity app, point your phone at any of our TVs, and listen through your headphones.",
+          "text": "Download the free Tunity app, point your phone at any of our TVs, and listen through your headphones."
+        }
+      ]
+    },
+    {
+      "name": "Happy Hour band",
+      "items": [
+        {
+          "original": "Happy Hour",
+          "text": "Happy Hour"
+        }
+      ]
+    },
+    {
+      "name": "Visit Us",
+      "items": [
+        {
+          "original": "Visit Us",
+          "text": "Visit Us"
+        },
+        {
+          "original": "Address",
+          "text": "Address"
+        },
+        {
+          "original": "Get Directions",
+          "text": "Get Directions"
+        },
+        {
+          "original": "Call us",
+          "text": "Call us"
+        },
+        {
+          "original": "Call",
+          "text": "Call"
+        },
+        {
+          "original": "Hours",
+          "text": "Hours"
+        }
+      ]
+    },
+    {
+      "name": "Paper menu",
+      "items": [
+        {
+          "original": "Download PDF",
+          "text": "Download PDF"
+        },
+        {
+          "original": "Print",
+          "text": "Print"
+        },
+        {
+          "original": "Close",
+          "text": "Close"
+        },
+        {
+          "original": "Website",
+          "text": "Website"
+        },
+        {
+          "original": "Game Schedule",
+          "text": "Game Schedule"
+        },
+        {
+          "original": "Specials",
+          "text": "Specials"
+        },
+        {
+          "original": "Call 941-979-8657",
+          "text": "Call 941-979-8657"
+        },
+        {
+          "original": "Directions",
+          "text": "Directions"
+        },
+        {
+          "original": "Facebook",
+          "text": "Facebook"
+        }
+      ]
+    },
+    {
+      "name": "Hidden labels (screen readers & image descriptions)",
+      "items": [
+        {
+          "original": "Eat. Drink. Cheer. Repeat.",
+          "text": "Eat. Drink. Cheer. Repeat."
+        },
+        {
+          "original": "Menu sections",
+          "text": "Menu sections"
+        },
+        {
+          "original": "Day of the week",
+          "text": "Day of the week"
+        },
+        {
+          "original": "Calendar view",
+          "text": "Calendar view"
+        },
+        {
+          "original": "Previous month",
+          "text": "Previous month"
+        },
+        {
+          "original": "Next month",
+          "text": "Next month"
+        },
+        {
+          "original": "Happy Hour",
+          "text": "Happy Hour"
+        },
+        {
+          "original": "Photos",
+          "text": "Photos"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "original": "Photo placeholder",
+      "text": "Photo placeholder"
+    },
+    {
+      "original": "Photo",
+      "text": "Photo"
+    },
+    {
+      "original": "All day",
+      "text": "All day"
+    },
+    {
+      "original": "Game Day Specials",
+      "text": "Game Day Specials"
+    },
+    {
+      "original": "Drink specials",
+      "text": "Drink specials"
+    },
+    {
+      "original": "Food specials",
+      "text": "Food specials"
+    },
+    {
+      "original": "Open now · until {time}",
+      "text": "Open now · until {time}"
+    },
+    {
+      "original": "Closed · opens today at {time}",
+      "text": "Closed · opens today at {time}"
+    },
+    {
+      "original": "Closed",
+      "text": "Closed"
+    },
+    {
+      "original": "Closed · opens {day} at {time}",
+      "text": "Closed · opens {day} at {time}"
+    },
+    {
+      "original": "tomorrow",
+      "text": "tomorrow"
+    },
+    {
+      "original": "Fan favorite",
+      "text": "Fan favorite"
+    },
+    {
+      "original": "Full Menu",
+      "text": "Full Menu"
+    },
+    {
+      "original": "View paper menu",
+      "text": "View paper menu"
+    },
+    {
+      "original": "Pick your style",
+      "text": "Pick your style"
+    },
+    {
+      "original": "Photo + beer",
+      "text": "Photo + beer"
+    },
+    {
+      "original": "Pick your flavor · {count} choices",
+      "text": "Pick your flavor · {count} choices"
+    },
+    {
+      "original": "Pick your protein",
+      "text": "Pick your protein"
+    },
+    {
+      "original": "Pick your chips",
+      "text": "Pick your chips"
+    },
+    {
+      "original": "Cocktails",
+      "text": "Cocktails"
+    },
+    {
+      "original": "Regular",
+      "text": "Regular"
+    },
+    {
+      "original": "Premium",
+      "text": "Premium"
+    },
+    {
+      "original": "Open {from} – {to}",
+      "text": "Open {from} – {to}"
+    },
+    {
+      "original": "Loading NFL, NBA & MLB games…",
+      "text": "Loading NFL, NBA & MLB games…"
+    },
+    {
+      "original": "Games couldn't load right now. See the",
+      "text": "Games couldn't load right now. See the"
+    },
+    {
+      "original": "Schedule",
+      "text": "Schedule"
+    },
+    {
+      "original": "page or call 941-979-8657.",
+      "text": "page or call 941-979-8657."
+    },
+    {
+      "original": "Turn on Specials or a league to see what's happening.",
+      "text": "Turn on Specials or a league to see what's happening."
+    },
+    {
+      "original": "No games or specials posted for this day.",
+      "text": "No games or specials posted for this day."
+    },
+    {
+      "original": "Close menu",
+      "text": "Close menu"
+    },
+    {
+      "original": "Open menu",
+      "text": "Open menu"
+    },
+    {
+      "original": "Live now",
+      "text": "Live now"
+    },
+    {
+      "original": "Happy Hour until {time}",
+      "text": "Happy Hour until {time}"
+    },
+    {
+      "original": "Today {time}",
+      "text": "Today {time}"
+    },
+    {
+      "original": "Our menu and specials didn't load. Please refresh the page, or call",
+      "text": "Our menu and specials didn't load. Please refresh the page, or call"
+    }
+  ]
+}

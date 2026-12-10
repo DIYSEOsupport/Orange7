@@ -1,0 +1,24 @@
+{
+  "hero": {
+    "photo": "",
+    "label": "Photo: the bar & TVs"
+  },
+  "gallery": [
+    {
+      "photo": "",
+      "label": "Photo: the bar & TVs"
+    },
+    {
+      "photo": "",
+      "label": "Photo: wings"
+    },
+    {
+      "photo": "",
+      "label": "Photo: smash burger"
+    }
+  ],
+  "wing_styles": {
+    "photo": "",
+    "label": "Photo + beer"
+  }
+}

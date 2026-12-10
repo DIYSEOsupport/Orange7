@@ -1,0 +1,98 @@
+{
+  "page": "Schedule page",
+  "sections": [
+    {
+      "name": "Page title & Google description",
+      "items": [
+        {
+          "original": "Game Schedule · Seven Grill Sports Bar",
+          "text": "Game Schedule · Seven Grill Sports Bar"
+        },
+        {
+          "original": "NFL, NBA and MLB games for today and the next 7 days at Seven Grill Sports Bar, Port Charlotte.",
+          "text": "NFL, NBA and MLB games for today and the next 7 days at Seven Grill Sports Bar, Port Charlotte."
+        },
+        {
+          "original": "Game Schedule · Seven Grill Sports Bar",
+          "text": "Game Schedule · Seven Grill Sports Bar"
+        }
+      ]
+    },
+    {
+      "name": "Schedule page",
+      "items": [
+        {
+          "original": "NFL · NBA · MLB on our TVs",
+          "text": "NFL · NBA · MLB on our TVs"
+        },
+        {
+          "original": "Game Schedule",
+          "text": "Game Schedule"
+        },
+        {
+          "original": "Today and the next 7 days. Times are Eastern. Want a game that's not listed?",
+          "text": "Today and the next 7 days. Times are Eastern. Want a game that's not listed?"
+        },
+        {
+          "original": "Call 941-979-8657",
+          "text": "Call 941-979-8657"
+        },
+        {
+          "original": "and we'll do our best to get it on.",
+          "text": "and we'll do our best to get it on."
+        },
+        {
+          "original": "See all specials →",
+          "text": "See all specials →"
+        },
+        {
+          "original": "Schedules, scores and TV channels come from ESPN and update on their own. Matchups and channels can change, so call ahead for big games.",
+          "text": "Schedules, scores and TV channels come from ESPN and update on their own. Matchups and channels can change, so call ahead for big games."
+        }
+      ]
+    },
+    {
+      "name": "Hidden labels (screen readers & image descriptions)",
+      "items": [
+        {
+          "original": "Pick a day",
+          "text": "Pick a day"
+        },
+        {
+          "original": "Pick a league",
+          "text": "Pick a league"
+        }
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "original": "Tomorrow",
+      "text": "Tomorrow"
+    },
+    {
+      "original": "All",
+      "text": "All"
+    },
+    {
+      "original": "TBD",
+      "text": "TBD"
+    },
+    {
+      "original": "Loading games for {day}…",
+      "text": "Loading games for {day}…"
+    },
+    {
+      "original": "We couldn't load the schedules right now. Please try again in a minute, or call 941-979-8657 to ask what's on.",
+      "text": "We couldn't load the schedules right now. Please try again in a minute, or call 941-979-8657 to ask what's on."
+    },
+    {
+      "original": "{league} schedule didn't load. Try again in a minute.",
+      "text": "{league} schedule didn't load. Try again in a minute."
+    },
+    {
+      "original": "No {league} games this day.",
+      "text": "No {league} games this day."
+    }
+  ]
+}

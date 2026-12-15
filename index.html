@@ -202,9 +202,7 @@
                 <button onclick="navigateTo('alerts')" id="nav-alerts" class="nav-tab px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
                     <span class="skew-tag-inner"><i class="fa-solid fa-bullhorn mr-1.5"></i>PROMO ALERTS</span>
                 </button>
-                <button onclick="openReservationModal()" class="px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto">
-                    <span class="skew-tag-inner"><i class="fa-solid fa-chair mr-1.5"></i>RESERVE TABLE</span>
-                </button>
+                <a href="tel:+19419798657" class="px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL TO RESERVE 941.979.8657</span></a>
             </div>
         </nav>
     </header>
@@ -350,9 +348,7 @@
                     </div>
 
                     <div class="pt-2 flex items-center justify-between">
-                        <button onclick="openReservationModal('Bucs vs Falcons Game Day')" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold text-sm px-5 py-2.5 skew-tag">
-                            <span class="skew-tag-inner"><i class="fa-solid fa-chair mr-2"></i>LOCK IN A TABLE</span>
-                        </button>
+                        <a href="tel:+19419798657" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold text-sm px-5 py-2.5 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL FOR A TABLE 941.979.8657</span></a>
                         <span class="text-xs text-gray-400 italic">No cover charge • First come / Reserved booths</span>
                     </div>
                 </div>
@@ -488,62 +484,7 @@
                 </div>
             </div>
 
-            <!-- Order Pickup Time Select -->
-            <div class="space-y-1">
-                <label class="block text-xs font-heading text-gray-400">PICKUP / TABLE TIME</label>
-                <select id="pickupTime" class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2">
-                    <option>ASAP (Approx 15-20 Mins)</option>
-                    <option>At Kickoff (30 Mins)</option>
-                    <option>Halftime Pickup</option>
-                </select>
-            </div>
-
-            <button onclick="checkoutOrder()" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-lg py-3 skew-tag shadow-glow-orange">
-                <span class="skew-tag-inner"><i class="fa-solid fa-check mr-2"></i>SUBMIT ORDER TO KITCHEN</span>
-            </button>
-        </div>
-    </div>
-
-    <!-- MODAL 2: TABLE RESERVATION MODAL -->
-    <div id="reservationModal" class="fixed inset-0 bg-black/90 z-50 hidden flex items-center justify-center p-4 backdrop-blur-md">
-        <div class="bg-zinc-950 border border-brand-red max-w-md w-full p-6 relative space-y-4">
-            <button onclick="closeReservationModal()" class="absolute right-4 top-4 text-gray-400 hover:text-white text-xl">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <h3 class="font-heading text-2xl font-extrabold text-white border-b border-zinc-800 pb-2">
-                RESERVE A <span class="text-brand-red">GAME DAY BOOTH</span>
-            </h3>
-
-            <form onsubmit="handleReservationSubmit(event)" class="space-y-3">
-                <div>
-                    <label class="block text-xs font-heading text-gray-400 mb-1">EVENT / MATCH</label>
-                    <input type="text" id="resEventInput" class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2" value="NFL Sunday Broadcast" readonly>
-                </div>
-                <div>
-                    <label class="block text-xs font-heading text-gray-400 mb-1">YOUR NAME</label>
-                    <input type="text" required placeholder="e.g. Coach Smith" class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2">
-                </div>
-                <div class="grid grid-cols-2 gap-2">
-                    <div>
-                        <label class="block text-xs font-heading text-gray-400 mb-1">PARTY SIZE</label>
-                        <select class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2">
-                            <option>2 Fans</option>
-                            <option selected>4 Fans (Standard Booth)</option>
-                            <option>6-8 Fans (High Top)</option>
-                            <option>10+ Tailgate Party</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-xs font-heading text-gray-400 mb-1">PHONE NUMBER</label>
-                        <input type="tel" required placeholder="Your phone number" class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2">
-                    </div>
-                </div>
-
-                <button type="submit" class="w-full bg-brand-red hover:bg-red-700 text-white font-heading font-extrabold text-lg py-3 skew-tag">
-                    <span class="skew-tag-inner"><i class="fa-solid fa-lock mr-2"></i>CONFIRM BOOTH LOCK</span>
-                </button>
-            </form>
+            <a href="tel:+19419798657" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-lg py-3 skew-tag shadow-glow-orange block text-center"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL TO ORDER 941.979.8657</span></a>
         </div>
     </div>
 
@@ -777,14 +718,6 @@
 
         function closeCartModal() {
             document.getElementById('cartModal').classList.add('hidden');
-        }
-
-        function checkoutOrder() {
-            if (cart.length === 0) return;
-            alert("🏈 ORDER TRANSMITTED TO SEVEN KITCHEN! Pickup time logged. Prepare for high energy!");
-            cart = [];
-            updateCartUI();
-            closeCartModal();
         }
 
         /* ==========================================================================
@@ -1022,23 +955,6 @@
             if (el) {
                 el.scrollIntoView({ behavior: 'smooth' });
             }
-        }
-
-        function openReservationModal(eventName) {
-            if (eventName) {
-                document.getElementById('resEventInput').value = eventName;
-            }
-            document.getElementById('reservationModal').classList.remove('hidden');
-        }
-
-        function closeReservationModal() {
-            document.getElementById('reservationModal').classList.add('hidden');
-        }
-
-        function handleReservationSubmit(e) {
-            e.preventDefault();
-            alert("🔥 GAME DAY BOOTH LOCKED IN! We will send a confirmation SMS.");
-            closeReservationModal();
         }
 
     </script>

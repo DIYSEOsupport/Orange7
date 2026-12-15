@@ -7,6 +7,7 @@
     
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>try { if (localStorage.getItem('orange7-theme') === 'light') document.documentElement.classList.replace('dark', 'light'); } catch (e) { /* storage blocked: stay dark */ }</script>
     
     <!-- Google Fonts: Oswald & Roboto Condensed -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -86,18 +87,19 @@
 
         /* Live Broadcast Ticker Animation */
         @keyframes ticker {
-            0% { transform: translate3d(0, 0, 0); }
-            100% { transform: translate3d(-50%, 0, 0); }
+            0% { transform: translate3d(100cqw, 0, 0); }
+            100% { transform: translate3d(-100%, 0, 0); }
         }
         .ticker-wrap {
             width: 100%;
             overflow: hidden;
             white-space: nowrap;
+            container-type: inline-size;
         }
         .ticker-move {
             display: inline-block;
             white-space: nowrap;
-            animation: ticker 25s linear infinite;
+            animation: ticker 14s linear infinite;
         }
 
         /* Canvas background overlay */
@@ -132,6 +134,17 @@
         .animate-glow {
             animation: pulseGlow 2s infinite ease-in-out;
         }
+
+        /* Light mode */
+        html.light body { background-color: #F6F3EE; color: #1A1A1A; }
+        html.light :is(.bg-black, [class*="bg-black/"], .bg-zinc-950, .bg-zinc-900, [class*="bg-zinc-900/"], .glass-card) { background-color: #FFFFFF; }
+        html.light .bg-zinc-800 { background-color: #E7E2DA; }
+        html.light #heroSection { background-image: none; background-color: #FFFFFF; }
+        html.light .text-white:not([class*="bg-"]):not(.ticker-move), html.light input { color: #141414; }
+        html.light :is(.text-gray-100, .text-gray-200, .text-gray-300, .text-gray-400) { color: #454545; }
+        html.light :is(.text-brand-orange, [class*="text-[#FFB800]"]) { color: #A84300; }
+        html.light [class*="border-zinc-"] { border-color: #D8D2C8; }
+        html.light #sizzleCanvas { display: none; }
     </style>
 </head>
 <body class="relative min-h-screen pb-24 md:pb-12 text-gray-100">
@@ -142,47 +155,52 @@
     <!-- TOP BROADCAST SCOREBUG / TICKER HEADER -->
     <header class="sticky top-0 z-50 bg-black/95 border-b border-brand-orange/40 shadow-lg backdrop-blur-md">
         <!-- Live Alert Ticker -->
-        <div class="bg-gradient-to-r from-brand-red via-brand-orange to-brand-red text-black font-bold text-xs uppercase tracking-wider py-1 border-b border-black/50 overflow-hidden relative z-10 flex items-center">
-            <div class="bg-black text-brand-orange px-3 py-0.5 font-heading text-sm skew-tag ml-2 flex items-center gap-1.5 z-20 shrink-0">
+        <div style="background:#000" class="font-bold text-base uppercase tracking-wider py-1.5 border-b-2 border-brand-orange overflow-hidden relative z-10 flex items-center">
+            <div class="bg-brand-orange text-black px-3 py-0.5 font-heading text-sm skew-tag ml-2 flex items-center gap-1.5 z-20 shrink-0">
                 <span class="w-2 h-2 rounded-full bg-brand-red animate-ping inline-block"></span>
                 <span class="skew-tag-inner font-extrabold tracking-widest">LIVE BROADCAST</span>
             </div>
             <div class="ticker-wrap pl-4">
                 <div class="ticker-move text-white font-medium tracking-wide" data-edit="ticker">
-                    10 HD SCREENS • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS • &nbsp;
+                    10 HD SCREENS • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS • &nbsp;
                 </div>
             </div>
         </div>
 
         <!-- Main Nav Header -->
-        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
             <!-- Brand Logo -->
-            <div class="flex items-center space-x-3 cursor-pointer" onclick="navigateTo('hero')">
-                <div class="bg-brand-orange text-black font-heading text-3xl font-extrabold px-3 py-1 skew-tag shadow-glow-orange flex items-center justify-center">
+            <div class="flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:gap-3 cursor-pointer" onclick="navigateTo('hero')">
+                <div class="bg-brand-orange text-black font-heading text-2xl sm:text-3xl font-extrabold px-2 sm:px-3 py-1 skew-tag whitespace-nowrap shadow-glow-orange flex items-center justify-center">
                     <span class="skew-tag-inner tracking-tighter">Seven GRILL</span>
                 </div>
                 <div>
                     <div class="font-heading font-extrabold text-xl tracking-wider text-white leading-none">
                         Sports Bar
                     </div>
-                    <div class="text-xs text-gray-400 tracking-widest font-roboto uppercase">
-                        PORT CHARLOTTE, FL
-                    </div>
                 </div>
             </div>
 
+            <button type="button" id="themeBtn" onclick="toggleTheme()" class="shrink-0 w-11 h-11 ml-auto border border-zinc-700 text-brand-orange text-lg" aria-label="Switch to light mode"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+            <address class="not-italic text-right text-[11px] sm:text-sm leading-tight text-white font-heading uppercase tracking-wide shrink-0">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=1100+El+Jobean+Rd+Unit+128+Port+Charlotte+FL+33948" target="_blank" rel="noopener" class="block underline underline-offset-2 hover:text-brand-orange ">1100 El Jobean Rd Unit 128<br>Port Charlotte, FL 33948</a>
+                <a href="tel:+19419798657" class="inline-block skew-tag bg-brand-orange text-black font-bold text-sm sm:text-base px-3 py-1 mt-1 shadow-glow-orange"><span class="inline-block skew-tag-inner">941.979.8657</span></a>
+            </address>
         </div>
 
         <!-- Navigation Tabs (Skewed) -->
         <nav class="bg-black/90 border-t border-zinc-800/80 px-2 overflow-x-auto scrollbar-none">
             <div class="max-w-7xl mx-auto flex space-x-1 sm:space-x-2 py-1.5">
-                <button onclick="navigateTo('menu')" id="nav-menu" class="nav-tab px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-orange text-black">
+                <button onclick="navigateTo('menu')" id="nav-menu" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-orange text-black">
                     <span class="skew-tag-inner"><i class="fa-solid fa-utensils mr-1.5"></i>MENU</span>
                 </button>
-                <button onclick="navigateTo('events')" id="nav-events" class="nav-tab px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
+                <button onclick="navigateTo('events')" id="nav-events" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
                     <span class="skew-tag-inner"><i class="fa-solid fa-trophy mr-1.5"></i>EVENTS & SCHEDULE</span>
                 </button>
-                <button type="button" onclick="navigateTo('menu')" class="px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-fire mr-2" aria-hidden="true"></i><span id="topDeal">HAPPY HOUR 2PM-6PM</span></span></button>
+                <button onclick="navigateTo('happy')" id="nav-happy" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
+                    <span class="skew-tag-inner"><i class="fa-solid fa-beer-mug-empty mr-1.5" aria-hidden="true"></i>HAPPY HOUR</span>
+                </button>
+                <button type="button" id="topDealBtn" hidden onclick="navigateTo('menu')" class="shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-fire mr-2" aria-hidden="true"></i><span id="topDeal"></span></span></button>
             </div>
         </nav>
     </header>
@@ -192,13 +210,9 @@
 
         <!-- HERO BANNER -->
         <section id="heroSection" class="relative overflow-hidden rounded-none border border-brand-orange/40 bg-gradient-to-br from-zinc-950 via-zinc-900 to-black p-6 md:p-10 shadow-2xl">
-            <div class="absolute -right-12 -bottom-12 opacity-15 pointer-events-none text-brand-orange">
-                <i class="fa-solid fa-football text-[260px]"></i>
-            </div>
-
             <div class="relative z-10 max-w-3xl space-y-4">
                 <div class="inline-flex items-center gap-2 bg-brand-orange/20 border border-brand-orange text-brand-orange text-xs px-3 py-1 font-heading uppercase tracking-widest skew-tag">
-                    <span class="skew-tag-inner font-bold"><i class="fa-solid fa-fire mr-1"></i> <span data-edit="heroTag">HIGH ENERGY SPORTS & BBQ</span></span>
+                    <span class="skew-tag-inner font-bold"><i class="fa-solid fa-fire mr-1"></i> <span data-edit="heroTag">YOUR NEIGHBORHOOD SPORTS BAR</span></span>
                 </div>
                 
                 <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-none">
@@ -222,13 +236,16 @@
                     <div class="text-xs text-gray-400 font-heading">SCREENS ON</div>
                     <div class="text-2xl font-heading font-bold text-white" data-edit="statScreens">10 HD 4K TVS</div>
                 </div>
-                <div class="bg-black/60 p-3 border-l-2 border-brand-orange">
-                    <div class="text-xs text-gray-400 font-heading">HAPPY HOUR</div>
-                    <div class="text-2xl font-heading font-bold text-brand-orange" data-edit="statHappyHour">2PM - 6PM DAILY</div>
-                </div>
+                <button type="button" onclick="navigateTo('happy')" class="text-left bg-black/60 p-3 border-l-2 border-brand-orange hover:bg-zinc-900">
+                    <span class="block text-xs text-gray-400 font-heading">HAPPY HOUR <i class="fa-solid fa-chevron-right text-brand-orange" aria-hidden="true"></i></span>
+                    <span class="block text-2xl font-heading font-bold text-brand-orange" data-edit="statHappyHour">2PM - 6PM DAILY</span>
+                </button>
                 <div class="col-span-2 sm:col-span-1 bg-black/60 p-3 border-l-2 border-brand-orange">
                     <div class="text-xs text-gray-400 font-heading">LOCATION</div>
-                    <div class="text-sm font-heading font-bold text-white">1100 EL JOBEAN RD UNIT 128</div>
+                    <div class="text-sm font-heading font-bold text-white">
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=1100+El+Jobean+Rd+Unit+128+Port+Charlotte+FL+33948" target="_blank" rel="noopener" class="block underline underline-offset-2 hover:text-brand-orange uppercase">1100 El Jobean Rd Unit 128<br>Port Charlotte, FL 33948</a>
+                        <a href="tel:+19419798657" class="block underline underline-offset-2 text-brand-orange font-bold py-1 uppercase">941.979.8657</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -240,13 +257,6 @@
                     <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
                         THE SEVEN <span class="text-brand-orange">POWER MENU</span>
                     </h2>
-                </div>
-
-                <!-- Search -->
-                <div class="relative md:min-w-[260px]">
-                    <label for="menuSearchInput" class="sr-only">Search the menu</label>
-                    <input type="search" id="menuSearchInput" oninput="renderMenuItems()" placeholder="Search wings, burgers, drinks..." class="w-full bg-zinc-900 border border-zinc-700 text-white text-base px-3 py-3 pl-10 focus:outline-none focus:border-brand-orange">
-                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-4 text-gray-500 text-sm" aria-hidden="true"></i>
                 </div>
             </div>
 
@@ -261,23 +271,12 @@
 
             <div class="flex flex-col sm:flex-row gap-3">
                 <a href="tel:+19419798657" class="flex-1 min-h-[48px] flex items-center justify-center bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-lg px-4 skew-tag shadow-glow-orange"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2" aria-hidden="true"></i>CALL TO ORDER 941.979.8657</span></a>
-                <button type="button" onclick="document.getElementById('printedMenu').showModal()" class="flex-1 min-h-[48px] flex items-center justify-center bg-zinc-900 border border-zinc-700 text-gray-200 hover:border-brand-orange hover:text-brand-orange font-heading font-bold text-lg px-4 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-image mr-2" aria-hidden="true"></i>VIEW THE PRINTED MENU</span></button>
+                <a href="menu/seven-grill-menu.pdf" target="_blank" rel="noopener" class="flex-1 min-h-[48px] flex items-center justify-center bg-zinc-900 border border-zinc-700 text-gray-200 hover:border-brand-orange hover:text-brand-orange font-heading font-bold text-lg px-4 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-file-pdf mr-2" aria-hidden="true"></i>PRINTED MENU (PDF)</span></a>
             </div>
-
-            <dialog id="printedMenu" class="bg-zinc-950 border border-brand-orange p-0 w-[min(100%-1rem,900px)] max-h-[90vh] backdrop:bg-black/90">
-                <div class="sticky top-0 flex justify-between items-center bg-zinc-950 border-b border-zinc-800 p-3">
-                    <span class="font-heading font-bold text-white">PRINTED MENU</span>
-                    <button type="button" onclick="this.closest('dialog').close()" class="min-w-[44px] min-h-[44px] text-gray-300 hover:text-white text-xl" aria-label="Close printed menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
-                </div>
-                <div class="p-3 space-y-3">
-                    <img src="menu/menu-starters-wings-nachos-salads.jpg" alt="Printed menu side 1: starters, wings, nachos and salads" class="w-full h-auto" loading="lazy">
-                    <img src="menu/menu-burgers-handhelds-sides-entrees.png" alt="Printed menu side 2: burgers, handhelds, entrees and sides" class="w-full h-auto" loading="lazy">
-                </div>
-            </dialog>
         </section>
 
         <!-- MODULE 2: EVENTS & SCHEDULE MODULE -->
-        <section id="eventsModule" class="space-y-6 pt-6">
+        <section id="eventsModule" class="space-y-6 pt-6" hidden>
             <div class="border-b border-zinc-800 pb-4 flex flex-col md:flex-row md:items-end justify-between gap-4">
                 <div>
                     <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
@@ -291,16 +290,20 @@
             <div>
                 <!-- Upcoming Schedule List -->
                 <div class="glass-card p-5 space-y-4">
-                    <h4 class="font-heading text-xl font-bold text-white border-b border-zinc-800 pb-2 flex items-center justify-between">
-                        <span>THIS WEEK'S LINEUP</span>
-                        <i class="fa-solid fa-calendar-days text-brand-orange"></i>
-                    </h4>
-
-                    <div id="eventsList" class="space-y-3">
-                        <!-- Events JS rendered -->
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-zinc-800 pb-2">
+                        <h3 id="calTitle" class="font-heading text-xl font-bold text-white">NEXT 7 DAYS</h3>
+                        <button type="button" id="calToggle" onclick="toggleMonth()" aria-expanded="false" class="min-h-[44px] px-4 border border-brand-orange text-brand-orange font-heading font-bold">SHOW FULL MONTH</button>
                     </div>
+                    <div id="eventsExtra" class="empty:hidden space-y-2"></div>
+                    <div id="calendar"></div>
                 </div>
             </div>
+        </section>
+
+        <section id="happyModule" class="space-y-4 pt-6" hidden>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">HAPPY <span class="text-brand-orange">HOUR</span></h2>
+            <p id="happyText" class="border-l-4 border-brand-orange bg-zinc-900/80 p-4 text-lg text-gray-200 font-roboto">HAPPY HOUR Monday-Sunday 2PM-6PM: $1 off drafts, $1 off wells, $3 off buckets</p>
+            <img src="images/happy-hour.jpg" alt="Happy hour Monday to Sunday, 2PM to 6PM: $1 off drafts, $1 off wells, $3 off buckets" loading="lazy" class="w-full max-w-md mx-auto border border-zinc-800">
         </section>
 
     </main>
@@ -348,6 +351,7 @@
                 .catch(err => { console.error('Could not load menu', err); });
         }
 
+        const FAV_PHOTOS = { 'nacho-1': 'images/fav-nachos.jpg', 'burg-3': 'images/fav-burger.jpg' };
         const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
         const setText = (key, val) => { const el = document.querySelector(`[data-edit="${key}"]`); if (el && val) el.textContent = val; };
         const et = (iso, opts) => new Date(iso).toLocaleString('en-US', { timeZone: 'America/New_York', ...opts }).toUpperCase();
@@ -358,7 +362,8 @@
                 .then(d => {
                     Object.entries(d.text || {}).forEach(([k, v]) => setText(k, v));
                     if (Array.isArray(d.events)) eventsList = d.events;
-                    renderTodaySpecial(d.specials || {}, d.happyHour);
+                    specialsByDay = d.specials || {};
+                    renderTodaySpecial(specialsByDay, d.happyHour);
                     return fetch('data/games.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []);
                 })
                 .then(useGames)
@@ -369,20 +374,20 @@
         function useGames(games) {
             const cutoff = Date.now() - 5 * 3600e3;
             const upcoming = (games || []).filter(g => Date.parse(g.date) > cutoff);
-            if (!upcoming.length) return;
             const isFootball = g => ['NFL', 'NCAAF'].includes(g.league);
-            // Manager rows stay pinned on top; then up to 2 games a day, football picked first
-            const perDay = {};
-            const picked = [...upcoming].sort((a, b) => isFootball(b) - isFootball(a))
-                .filter(g => { const d = et(g.date, { month: 'numeric', day: 'numeric' }); perDay[d] = (perDay[d] || 0) + 1; return perDay[d] <= 2; })
-                .sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
-            eventsList = eventsList.concat(picked.map(g => ({
-                day: `${et(g.date, { weekday: 'short' })} ${et(g.date, { month: 'numeric', day: 'numeric' })}`,
-                title: g.short,
-                league: g.league,
-                time: et(g.date, { hour: 'numeric', minute: '2-digit' })
-            })));
+            // Up to 2 games a day, football picked first
+            const byDay = {};
+            [...upcoming].sort((a, b) => isFootball(b) - isFootball(a)).forEach(g => {
+                const list = byDay[dayKey(new Date(g.date))] ||= [];
+                if (list.length < 2) list.push(g);
+            });
+            Object.values(byDay).forEach(l => l.sort((a, b) => Date.parse(a.date) - Date.parse(b.date)));
+            gamesByDay = byDay;
         }
+
+        let gamesByDay = {};
+        let specialsByDay = {};
+        const dayKey = d => d.toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
 
         // Events List (fallback when data/site.json can't load)
         let eventsList = [
@@ -396,19 +401,24 @@
 
         window.onload = function() {
             initCanvasEmbers();
+            showTheme();
             // Menu tabs stick just under the sticky header, whose height changes with screen width
             const stickTabs = () => document.getElementById('categoryContainer').style.top = document.querySelector('header').offsetHeight + 'px';
             stickTabs(); window.addEventListener('resize', stickTabs);
             loadMenuData().then(() => { renderCategoryTabs(); renderMenuItems(); });
-            loadSiteData().then(renderEventsList);
+            loadSiteData().then(renderCalendar);
             startCountdownTimer();
         };
 
         // Today's special by weekday (Eastern time), happy hour line under it
         function renderTodaySpecial(specials, happyHour) {
             const day = new Date().toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long' });
+            if (happyHour) document.getElementById('happyText').textContent = happyHour;
             const s = specials[day];
-            if (s) document.getElementById('topDeal').textContent = `TODAY: ${s.title} ${s.price}`.toUpperCase();
+            if (s) {
+                document.getElementById('topDeal').textContent = `TODAY: ${s.title} ${s.price}`.toUpperCase();
+                document.getElementById('topDealBtn').hidden = false;
+            }
             document.getElementById('todaySpecial').innerHTML = `
                 <div class="font-heading font-bold text-sm tracking-widest text-brand-orange">TODAY'S SPECIAL</div>
                 ${s ? `<div class="flex items-baseline justify-between gap-3">
@@ -416,7 +426,13 @@
                     <span class="font-heading font-extrabold text-2xl text-[#FFB800] whitespace-nowrap">${esc(s.price)}</span>
                 </div>
                 <p class="text-base text-gray-300 font-roboto">${esc(s.desc)}</p>` : ''}
-                ${happyHour ? `<p class="text-base text-gray-200 font-roboto">${esc(happyHour)}</p>` : ''}`;
+                ${happyHour ? `<p class="text-base text-gray-200 font-roboto">${esc(happyHour)}</p>` : ''}
+                <div class="grid grid-cols-3 gap-2 max-w-xl pt-2">${Object.entries(specials).filter(([, v]) => v.image).map(([d, v]) => `
+                    <a href="${esc(v.image)}" target="_blank" rel="noopener" class="block text-center">
+                        <img src="${esc(v.image)}" alt="${esc(`${d}: ${v.title} ${v.price}`)}" loading="lazy" class="w-full aspect-square object-contain bg-black border border-zinc-800">
+                        <span class="block text-xs font-heading font-bold text-brand-orange mt-1">${esc(d.toUpperCase())}</span>
+                    </a>`).join('')}
+                </div>`;
         }
 
         function renderCategoryTabs() {
@@ -429,23 +445,26 @@
 
         function setCategory(tab) {
             activeTab = tab;
-            document.getElementById('menuSearchInput').value = '';
             renderCategoryTabs();
             renderMenuItems();
         }
 
-        // Text rows grouped by category; while searching, every tab is searched
+        // Text rows grouped by category
         function renderMenuItems() {
             const grid = document.getElementById('menuGrid');
-            const q = document.getElementById('menuSearchInput').value.trim().toLowerCase();
-            const cats = q ? menuTabs.flatMap(([, c]) => c) : ((menuTabs.find(([t]) => t === activeTab) || [])[1] || []);
+            const cats = (menuTabs.find(([t]) => t === activeTab) || [])[1] || [];
             const html = cats.map(cat => {
-                const rows = menuItems.filter(i => i.category === cat && (!q || `${i.name} ${i.description}`.toLowerCase().includes(q)));
+                const rows = menuItems.filter(i => i.category === cat);
+                let pics = 0;
                 if (!rows.length) return '';
                 return `<div>
                     <h3 class="font-heading font-extrabold text-xl text-brand-orange tracking-wide border-b border-zinc-800 pb-1 mb-2">${esc(cat)}</h3>
-                    <ul class="lg:columns-2 lg:gap-x-12">${rows.map(item => `
-                        <li class="py-3 border-b border-zinc-800/70 break-inside-avoid ${item.soldOut ? 'opacity-60' : ''}">
+                    <ul class="lg:columns-2 lg:gap-x-6">${rows.map(item => `
+                        <li class="mb-3 p-3 border border-zinc-800 bg-zinc-900/60 break-inside-avoid ${item.popular ? 'flex gap-3 border-l-4 border-l-brand-orange' : ''} ${item.popular && pics++ % 2 ? 'flex-row-reverse' : ''} ${item.soldOut ? 'opacity-60' : ''}">
+                            ${!item.popular ? '' : FAV_PHOTOS[item.id]
+                                ? `<img src="${FAV_PHOTOS[item.id]}" alt="" width="96" height="96" loading="lazy" class="w-24 h-24 object-cover shrink-0">`
+                                : `<div aria-hidden="true" class="w-24 h-24 shrink-0 flex flex-col items-center justify-center gap-1 border border-dashed border-zinc-700 text-center text-[10px] text-gray-400 font-heading"><i class="fa-solid fa-camera text-lg text-brand-orange"></i>PHOTO COMING SOON</div>`}
+                            <div class="flex-1 min-w-0">
                             <div class="flex items-baseline justify-between gap-3">
                                 <span class="font-heading font-bold text-lg text-white">${esc(item.name)}
                                     ${item.popular ? `<span class="ml-1 align-middle bg-brand-orange text-black text-xs px-1.5 py-0.5">POPULAR</span>` : ''}
@@ -455,39 +474,98 @@
                                 <span class="font-heading font-bold text-lg text-brand-orange whitespace-nowrap">$${Number(item.price).toFixed(2)}</span>
                             </div>
                             ${item.description ? `<p class="text-base md:text-sm text-gray-300 font-roboto leading-snug">${esc(item.description)}</p>` : ''}
+                            </div>
                         </li>`).join('')}
                     </ul>
                 </div>`;
             }).join('');
-            grid.innerHTML = html || `<div class="text-center py-12 text-gray-400 font-heading text-lg">NOTHING ON THE MENU MATCHES THAT</div>`;
+            grid.innerHTML = html || `<div class="text-center py-12 text-gray-400 font-heading text-lg">NOTHING HERE RIGHT NOW</div>`;
         }
 
         /* ==========================================================================
            EVENTS LOGIC
            ========================================================================== */
 
-        // Plain color tags, no league logos (trademarks)
-        const LEAGUE_TAG = {
-            'NFL': 'bg-[#013369] text-white',
-            'NBA': 'bg-[#C9082A] text-white',
-            'NHL': 'bg-[#A2AAAD] text-black',
-            'MLB': 'bg-[#1D4ED8] text-white',
-            'NCAAF': 'bg-[#2E7D32] text-white'
+        // Sport icons in brand colors (college is gold), no league names or logos
+        const LEAGUE_ICON = {
+            'NFL': ['fa-football', 'text-brand-orange'],
+            'NCAAF': ['fa-football', 'text-[#FFB800]'],
+            'NBA': ['fa-basketball', 'text-brand-orange'],
+            'MLB': ['fa-baseball', 'text-brand-orange'],
+            'NHL': ['sticks', 'text-brand-orange']
         };
 
-        function renderEventsList() {
-            const container = document.getElementById('eventsList');
-            container.innerHTML = eventsList.map(ev => `
-                <div class="bg-black/80 border-l-2 border-brand-orange p-3 flex items-center justify-between text-xs">
-                    <div>
-                        <span class="bg-brand-orange text-black font-heading font-bold px-1.5 py-0.5 text-[10px] mr-2">${esc(ev.day)}</span>
-                        <span class="font-heading font-bold text-white text-sm">${esc(ev.title)}</span>
-                        ${ev.league ? `<span class="inline-block mt-1 px-1.5 py-0.5 text-xs font-heading font-bold tracking-wider ${LEAGUE_TAG[ev.league] || 'bg-zinc-700 text-white'}">${esc(ev.league)}</span>` : `<div class="text-gray-400 font-roboto">${esc(ev.desc)}</div>`}
-                    </div>
-                    <div class="font-mono text-brand-orange font-bold">${esc(ev.time)}</div>
-                </div>
-            `).join('');
+        // Font Awesome's free set has no hockey sticks, so they are drawn here
+        const sportIcon = (name, cls) => name === 'sticks'
+            ? `<svg class="${cls}" width="1.2em" height="1.2em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3l11 17h6M20 3L9 20H3"/></svg>`
+            : `<i class="fa-solid ${name} ${cls}" aria-hidden="true"></i>`;
+
+        // Calendar: the next 7 days written out, or 31 days as a grid (tap a day for details)
+        const DAY_MS = 86400e3;
+        const WEEKDAYS = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+        let monthOpen = false;
+        let pickedDay = 0;
+
+        // The i-th day from today in Port Charlotte time, held at noon UTC so it can't slip a date
+        const calDay = i => new Date(Date.parse(dayKey(new Date()) + 'T12:00:00Z') + i * DAY_MS);
+        const fmt = (d, opts) => d.toLocaleDateString('en-US', { timeZone: 'UTC', ...opts }).toUpperCase();
+
+        function dayItems(d) {
+            const name = WEEKDAYS[d.getUTCDay()];
+            const weekly = eventsList.filter(e => String(e.day).slice(0, 3).toUpperCase() === name)
+                .map(e => ({ tag: 'EVENT', color: 'bg-brand-orange text-black', title: e.title, desc: e.desc, time: e.time }));
+            const s = specialsByDay[d.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long' })];
+            const food = s ? [{ tag: 'FOOD', color: 'bg-brand-red text-white', title: s.title, desc: s.price, time: '' }] : [];
+            const games = (gamesByDay[d.toISOString().slice(0, 10)] || [])
+                .map(g => ({ tag: g.league, icon: LEAGUE_ICON[g.league] || ['fa-trophy', 'text-brand-orange'], title: g.short, desc: '', time: et(g.date, { hour: 'numeric', minute: '2-digit' }) }));
+            return [...weekly, ...food, ...games];
         }
+
+        const itemRow = x => `<li class="flex items-start justify-between gap-2">
+            <div>${x.icon
+                ? `<span role="img" aria-label="${esc(x.tag)}" title="${esc(x.tag)}" class="inline-flex items-center justify-center w-7 h-7 mr-2 rounded-full border border-current bg-black ${x.icon[1]}">${sportIcon(x.icon[0], 'text-sm')}</span>`
+                : `<span class="inline-block mr-2 px-1.5 py-0.5 text-xs font-heading font-bold ${x.color}">${esc(x.tag)}</span>`}<span class="font-heading font-bold text-white">${esc(x.title)}</span>
+            ${x.desc ? `<div class="text-sm text-gray-400 font-roboto">${esc(x.desc)}</div>` : ''}</div>
+            <div class="font-mono text-sm text-brand-orange font-bold whitespace-nowrap">${esc(x.time)}</div></li>`;
+
+        const dayBox = (d, i) => {
+            const items = dayItems(d);
+            return `<div class="bg-black/80 border-l-2 border-brand-orange p-3 space-y-2">
+                <div class="font-heading font-extrabold text-brand-orange">${i === 0 ? 'TODAY, ' : ''}${fmt(d, { weekday: 'short', month: 'short', day: 'numeric' })}</div>
+                ${items.length ? `<ul class="space-y-2">${items.map(itemRow).join('')}</ul>` : '<div class="text-sm text-gray-400">Nothing scheduled yet</div>'}
+            </div>`;
+        };
+
+        function renderCalendar() {
+            // Events whose day is not a weekday name (a date, say) are listed above the calendar
+            document.getElementById('eventsExtra').innerHTML = eventsList
+                .filter(e => !WEEKDAYS.includes(String(e.day).slice(0, 3).toUpperCase()))
+                .map(e => `<ul>${itemRow({ tag: e.day, color: 'bg-brand-orange text-black', title: e.title, desc: e.desc, time: e.time })}</ul>`).join('');
+            document.getElementById('calTitle').textContent = monthOpen ? 'NEXT 31 DAYS' : 'NEXT 7 DAYS';
+            const toggle = document.getElementById('calToggle');
+            toggle.textContent = monthOpen ? 'SHOW 7 DAYS' : 'SHOW FULL MONTH';
+            toggle.setAttribute('aria-expanded', monthOpen);
+            const box = document.getElementById('calendar');
+            if (!monthOpen) {
+                box.innerHTML = `<div class="grid gap-3 md:grid-cols-2">${[0, 1, 2, 3, 4, 5, 6].map(i => dayBox(calDay(i), i)).join('')}</div>`;
+                return;
+            }
+            const cells = Array.from({ length: calDay(0).getUTCDay() }, () => '<div></div>');
+            for (let i = 0; i < 31; i++) {
+                const d = calDay(i);
+                const items = dayItems(d);
+                cells.push(`<button type="button" onclick="pickDay(${i})" aria-pressed="${i === pickedDay}" aria-label="${fmt(d, { weekday: 'long', month: 'long', day: 'numeric' })}, ${items.length} listed"
+                    class="min-h-[56px] p-1 flex flex-col items-center gap-1 border ${i === pickedDay ? 'border-brand-orange' : 'border-zinc-800'} bg-black/80">
+                    <span class="font-heading font-bold text-white">${i === 0 || d.getUTCDate() === 1 ? fmt(d, { month: 'short', day: 'numeric' }) : d.getUTCDate()}</span>
+                    <span class="flex flex-wrap justify-center gap-0.5">${items.map(x => x.icon ? `${sportIcon(x.icon[0], `text-[10px] ${x.icon[1]}`)}` : `<span class="w-2 h-2 rounded-full ${x.color}"></span>`).join('')}</span>
+                </button>`);
+            }
+            box.innerHTML = `<div class="grid grid-cols-7 gap-1 text-center text-xs text-gray-400 font-heading mb-1">${WEEKDAYS.map(w => `<div>${w}</div>`).join('')}</div>
+                <div class="grid grid-cols-7 gap-1 mb-3">${cells.join('')}</div>${dayBox(calDay(pickedDay), pickedDay)}`;
+        }
+
+        function toggleMonth() { monthOpen = !monthOpen; pickedDay = 0; renderCalendar(); }
+        function pickDay(i) { pickedDay = i; renderCalendar(); }
 
         function startCountdownTimer() {
             let totalSeconds = 180000; // ~2 days 2 hours
@@ -565,7 +643,29 @@
         }
 
         /* Nav Helpers */
+        function showTheme() {
+            const light = document.documentElement.classList.contains('light');
+            const btn = document.getElementById('themeBtn');
+            btn.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
+            btn.firstElementChild.className = 'fa-solid ' + (light ? 'fa-moon' : 'fa-sun');
+        }
+        function toggleTheme() {
+            const root = document.documentElement;
+            const light = !root.classList.contains('light');
+            root.classList.toggle('light', light);
+            root.classList.toggle('dark', !light);
+            try { localStorage.setItem('orange7-theme', light ? 'light' : 'dark'); } catch (e) { /* not remembered */ }
+            showTheme();
+        }
+
+        // MENU and EVENTS are separate views: only the chosen one shows
         function navigateTo(sectionId) {
+            if (sectionId !== 'hero') ['menu', 'events', 'happy'].forEach(v => {
+                document.getElementById(v + 'Module').hidden = v !== sectionId;
+                const on = v === sectionId, tab = document.getElementById('nav-' + v);
+                ['bg-brand-orange', 'text-black'].forEach(c => tab.classList.toggle(c, on));
+                ['bg-zinc-800', 'text-gray-300', 'hover:text-white', 'hover:bg-zinc-700'].forEach(c => tab.classList.toggle(c, !on));
+            });
             const el = document.getElementById(sectionId + 'Module') || document.getElementById(sectionId + 'Section');
             if (el) {
                 el.scrollIntoView({ behavior: 'smooth' });

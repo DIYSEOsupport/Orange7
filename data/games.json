@@ -1,19 +1,5 @@
 [
  {
-  "id": "401910106",
-  "league": "NBA",
-  "date": "2026-12-15T00:00Z",
-  "short": "PHI @ ORL",
-  "title": "Philadelphia 76ers at Orlando Magic"
- },
- {
-  "id": "401910108",
-  "league": "NBA",
-  "date": "2026-12-15T01:00Z",
-  "short": "MIA @ CHI",
-  "title": "Miami Heat at Chicago Bulls"
- },
- {
   "id": "401892935",
   "league": "NHL",
   "date": "2026-12-16T00:00Z",
@@ -117,5 +103,313 @@
   "date": "2026-12-22T00:30Z",
   "short": "CHI @ MIA",
   "title": "Chicago Bulls at Miami Heat"
+ },
+ {
+  "id": "401892983",
+  "league": "NHL",
+  "date": "2026-12-23T00:00Z",
+  "short": "STL @ TB",
+  "title": "St. Louis Blues at Tampa Bay Lightning"
+ },
+ {
+  "id": "401910173",
+  "league": "NBA",
+  "date": "2026-12-24T00:00Z",
+  "short": "CHA @ ORL",
+  "title": "Charlotte Hornets at Orlando Magic"
+ },
+ {
+  "id": "401910177",
+  "league": "NBA",
+  "date": "2026-12-24T00:30Z",
+  "short": "CHI @ MIA",
+  "title": "Chicago Bulls at Miami Heat"
+ },
+ {
+  "id": "401909098",
+  "league": "NBA",
+  "date": "2026-12-25T19:30Z",
+  "short": "MIA @ BOS",
+  "title": "Miami Heat at Boston Celtics"
+ },
+ {
+  "id": "401892994",
+  "league": "NHL",
+  "date": "2026-12-26T23:00Z",
+  "short": "TB @ FLA",
+  "title": "Tampa Bay Lightning at Florida Panthers"
+ },
+ {
+  "id": "401910191",
+  "league": "NBA",
+  "date": "2026-12-27T00:00Z",
+  "short": "TOR @ ORL",
+  "title": "Toronto Raptors at Orlando Magic"
+ },
+ {
+  "id": "401874422",
+  "league": "NCAAF",
+  "date": "2026-12-27T00:30Z",
+  "short": "MINN VS UCF",
+  "title": "Minnesota Golden Gophers at UCF Knights"
+ },
+ {
+  "id": "401873146",
+  "league": "NFL",
+  "date": "2026-12-27T18:00Z",
+  "short": "TB @ ATL",
+  "title": "Tampa Bay Buccaneers at Atlanta Falcons"
+ },
+ {
+  "id": "401873150",
+  "league": "NFL",
+  "date": "2026-12-27T18:00Z",
+  "short": "LAC @ MIA",
+  "title": "Los Angeles Chargers at Miami Dolphins"
+ },
+ {
+  "id": "401910197",
+  "league": "NBA",
+  "date": "2026-12-27T23:00Z",
+  "short": "CHA @ MIA",
+  "title": "Charlotte Hornets at Miami Heat"
+ },
+ {
+  "id": "401910199",
+  "league": "NBA",
+  "date": "2026-12-27T23:00Z",
+  "short": "MIL @ ORL",
+  "title": "Milwaukee Bucks at Orlando Magic"
+ },
+ {
+  "id": "401893016",
+  "league": "NHL",
+  "date": "2026-12-29T00:00Z",
+  "short": "TB @ CAR",
+  "title": "Tampa Bay Lightning at Carolina Hurricanes"
+ },
+ {
+  "id": "401910212",
+  "league": "NBA",
+  "date": "2026-12-30T00:00Z",
+  "short": "ORL @ CHA",
+  "title": "Orlando Magic at Charlotte Hornets"
+ },
+ {
+  "id": "401893021",
+  "league": "NHL",
+  "date": "2026-12-30T00:00Z",
+  "short": "NSH @ TB",
+  "title": "Nashville Predators at Tampa Bay Lightning"
+ },
+ {
+  "id": "401910214",
+  "league": "NBA",
+  "date": "2026-12-30T01:00Z",
+  "short": "MIA @ DAL",
+  "title": "Miami Heat at Dallas Mavericks"
+ },
+ {
+  "id": "401874429",
+  "league": "NCAAF",
+  "date": "2026-12-31T17:00Z",
+  "short": "FLA VS NEB",
+  "title": "Florida Gators at Nebraska Cornhuskers"
+ },
+ {
+  "id": "401893037",
+  "league": "NHL",
+  "date": "2026-12-31T19:00Z",
+  "short": "MTL @ TB",
+  "title": "Montreal Canadiens at Tampa Bay Lightning"
+ },
+ {
+  "id": "401910229",
+  "league": "NBA",
+  "date": "2026-12-31T20:00Z",
+  "short": "ORL @ IND",
+  "title": "Orlando Magic at Indiana Pacers"
+ },
+ {
+  "id": "401910233",
+  "league": "NBA",
+  "date": "2027-01-01T01:00Z",
+  "short": "MIA @ OKC",
+  "title": "Miami Heat at Oklahoma City Thunder"
+ },
+ {
+  "id": "401910236",
+  "league": "NBA",
+  "date": "2027-01-02T00:30Z",
+  "short": "ORL @ DET",
+  "title": "Orlando Magic at Detroit Pistons"
+ },
+ {
+  "id": "401910244",
+  "league": "NBA",
+  "date": "2027-01-03T00:00Z",
+  "short": "MIA @ NO",
+  "title": "Miami Heat at New Orleans Pelicans"
+ },
+ {
+  "id": "401893049",
+  "league": "NHL",
+  "date": "2027-01-03T00:00Z",
+  "short": "BUF @ TB",
+  "title": "Buffalo Sabres at Tampa Bay Lightning"
+ },
+ {
+  "id": "401873159",
+  "league": "NFL",
+  "date": "2027-01-03T05:00Z",
+  "short": "LAR @ TB",
+  "title": "Los Angeles Rams at Tampa Bay Buccaneers"
+ },
+ {
+  "id": "401873161",
+  "league": "NFL",
+  "date": "2027-01-03T18:00Z",
+  "short": "BUF @ MIA",
+  "title": "Buffalo Bills at Miami Dolphins"
+ },
+ {
+  "id": "401910253",
+  "league": "NBA",
+  "date": "2027-01-03T23:00Z",
+  "short": "MEM @ ORL",
+  "title": "Memphis Grizzlies at Orlando Magic"
+ },
+ {
+  "id": "401910267",
+  "league": "NBA",
+  "date": "2027-01-06T00:00Z",
+  "short": "LAC @ ORL",
+  "title": "LA Clippers at Orlando Magic"
+ },
+ {
+  "id": "401910269",
+  "league": "NBA",
+  "date": "2027-01-06T00:30Z",
+  "short": "MEM @ MIA",
+  "title": "Memphis Grizzlies at Miami Heat"
+ },
+ {
+  "id": "401893080",
+  "league": "NHL",
+  "date": "2027-01-06T02:40Z",
+  "short": "TB @ SEA",
+  "title": "Tampa Bay Lightning at Seattle Kraken"
+ },
+ {
+  "id": "401910281",
+  "league": "NBA",
+  "date": "2027-01-08T00:00Z",
+  "short": "CLE @ ORL",
+  "title": "Cleveland Cavaliers at Orlando Magic"
+ },
+ {
+  "id": "401910283",
+  "league": "NBA",
+  "date": "2027-01-08T00:30Z",
+  "short": "MIA @ BKN",
+  "title": "Miami Heat at Brooklyn Nets"
+ },
+ {
+  "id": "401893094",
+  "league": "NHL",
+  "date": "2027-01-08T02:00Z",
+  "short": "TB @ VAN",
+  "title": "Tampa Bay Lightning at Vancouver Canucks"
+ },
+ {
+  "id": "401910291",
+  "league": "NBA",
+  "date": "2027-01-09T00:00Z",
+  "short": "MIA @ PHI",
+  "title": "Miami Heat at Philadelphia 76ers"
+ },
+ {
+  "id": "401910294",
+  "league": "NBA",
+  "date": "2027-01-09T01:00Z",
+  "short": "ORL @ NO",
+  "title": "Orlando Magic at New Orleans Pelicans"
+ },
+ {
+  "id": "401893102",
+  "league": "NHL",
+  "date": "2027-01-09T20:30Z",
+  "short": "TB @ CGY",
+  "title": "Tampa Bay Lightning at Calgary Flames"
+ },
+ {
+  "id": "401873186",
+  "league": "NFL",
+  "date": "2027-01-10T05:00Z",
+  "short": "TB @ NO",
+  "title": "Tampa Bay Buccaneers at New Orleans Saints"
+ },
+ {
+  "id": "401873180",
+  "league": "NFL",
+  "date": "2027-01-10T05:00Z",
+  "short": "MIA @ NE",
+  "title": "Miami Dolphins at New England Patriots"
+ },
+ {
+  "id": "401910307",
+  "league": "NBA",
+  "date": "2027-01-10T23:00Z",
+  "short": "NO @ MIA",
+  "title": "New Orleans Pelicans at Miami Heat"
+ },
+ {
+  "id": "401910308",
+  "league": "NBA",
+  "date": "2027-01-10T23:00Z",
+  "short": "OKC @ ORL",
+  "title": "Oklahoma City Thunder at Orlando Magic"
+ },
+ {
+  "id": "401893118",
+  "league": "NHL",
+  "date": "2027-01-12T01:30Z",
+  "short": "TB @ EDM",
+  "title": "Tampa Bay Lightning at Edmonton Oilers"
+ },
+ {
+  "id": "401910319",
+  "league": "NBA",
+  "date": "2027-01-13T00:30Z",
+  "short": "BKN @ MIA",
+  "title": "Brooklyn Nets at Miami Heat"
+ },
+ {
+  "id": "401910325",
+  "league": "NBA",
+  "date": "2027-01-13T03:00Z",
+  "short": "ORL @ POR",
+  "title": "Orlando Magic at Portland Trail Blazers"
+ },
+ {
+  "id": "401893139",
+  "league": "NHL",
+  "date": "2027-01-15T00:00Z",
+  "short": "VGK @ TB",
+  "title": "Vegas Golden Knights at Tampa Bay Lightning"
+ },
+ {
+  "id": "401910337",
+  "league": "NBA",
+  "date": "2027-01-15T00:30Z",
+  "short": "MIA @ NY",
+  "title": "Miami Heat at New York Knicks"
+ },
+ {
+  "id": "401910341",
+  "league": "NBA",
+  "date": "2027-01-15T03:00Z",
+  "short": "ORL @ LAL",
+  "title": "Orlando Magic at Los Angeles Lakers"
  }
 ]

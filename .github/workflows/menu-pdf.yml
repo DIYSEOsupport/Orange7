@@ -1,0 +1,22 @@
+name: Menu PDF
+on:
+  push:
+    branches: [main]
+    paths: [data/menu.json, data/site.json, tools/make_menu_pdf.py]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: menu-pdf
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/make_menu_pdf.py
+      - name: Commit the new PDF
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git add menu/seven-grill-menu.pdf
+          git commit -m "Auto: update menu PDF" || exit 0
+          git pull --rebase && git push

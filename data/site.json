@@ -1,7 +1,7 @@
 {
   "text": {
-    "ticker": "10 HD SCREENS • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS •",
-    "heroTag": "HIGH ENERGY SPORTS & BBQ",
+    "ticker": "10 HD SCREENS • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS •",
+    "heroTag": "YOUR NEIGHBORHOOD SPORTS BAR",
     "heroLine2": "EAT. DRINK. CHEER. REPEAT.",
     "heroBlurb": "10 Giant HD Screens. Wings. Cold Draft Beer. Come as you are and stay for the game.",
     "statScreens": "10 HD 4K TVS",
@@ -9,12 +9,12 @@
   },
   "happyHour": "HAPPY HOUR Monday-Sunday 2PM-6PM: $1 off drafts, $1 off wells, $3 off buckets",
   "specials": {
-    "Tuesday": { "title": "Delicious Nachos", "price": "$9.99", "desc": "All day Tuesdays." },
-    "Wednesday": { "title": "Special Burger Days", "price": "Only $9.99", "desc": "All day Wednesdays." },
-    "Thursday": { "title": "Quesadilla Day!", "price": "$9.99", "desc": "Flour Tortilla packed with cheddar cheese, fresh cooked chicken and chipotle ranch. Available for dine in only. Thursdays all day." }
+    "Tuesday": { "image": "images/special-tuesday.jpg", "title": "Delicious Nachos", "price": "$9.99", "desc": "All day Tuesdays." },
+    "Wednesday": { "image": "images/special-wednesday.jpg", "title": "Special Burger Days", "price": "Only $9.99", "desc": "All day Wednesdays." },
+    "Thursday": { "image": "images/special-thursday.jpg", "title": "Quesadilla Day!", "price": "$9.99", "desc": "Flour Tortilla packed with cheddar cheese, fresh cooked chicken and chipotle ranch. Available for dine in only. Thursdays all day." }
   },
   "games": {
-    "days": 7,
+    "days": 31,
     "leagues": [
       { "name": "NFL", "path": "football/nfl", "on": true, "teams": ["tb", "mia"] },
       { "name": "NBA", "path": "basketball/nba", "on": true, "teams": ["mia", "orl"] },

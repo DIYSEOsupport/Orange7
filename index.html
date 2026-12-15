@@ -2,7 +2,7 @@
 <html lang="en" class="dark">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Seven GRILL Sports Bar | Port Charlotte, FL</title>
     
     <!-- Tailwind CSS CDN -->
@@ -149,7 +149,7 @@
             </div>
             <div class="ticker-wrap pl-4">
                 <div class="ticker-move text-white font-medium tracking-wide" data-edit="ticker">
-                    🔥 10 HD SCREENS WITH FULL AUDIO • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS • &nbsp;
+                    🔥 10 HD SCREENS • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS • &nbsp;
                 </div>
             </div>
         </div>
@@ -182,7 +182,7 @@
                 <button onclick="navigateTo('events')" id="nav-events" class="nav-tab px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
                     <span class="skew-tag-inner"><i class="fa-solid fa-trophy mr-1.5"></i>EVENTS & SCHEDULE</span>
                 </button>
-                <a href="tel:+19419798657" class="px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL TO RESERVE 941.979.8657</span></a>
+                <button type="button" onclick="navigateTo('menu')" class="px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-fire mr-2" aria-hidden="true"></i><span id="topDeal">HAPPY HOUR 2PM-6PM</span></span></button>
             </div>
         </nav>
     </header>
@@ -290,40 +290,7 @@
             </div>
 
             <!-- Events List Grid -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                <!-- Main Featured Broadcast -->
-                <div class="lg:col-span-2 glass-card p-6 border-l-4 border-brand-orange relative overflow-hidden space-y-4">
-                    <div class="flex items-center justify-between">
-                        <span class="bg-brand-red text-white text-xs font-heading font-bold px-3 py-1 tracking-widest skew-tag">
-                            <span class="skew-tag-inner">MAIN EVENT BROADCAST</span>
-                        </span>
-                        <span class="text-gray-400 text-xs font-roboto"><i class="fa-solid fa-clock mr-1 text-brand-orange"></i> <span data-edit="mainEventWhen">THIS SATURDAY @ 8:00 PM</span></span>
-                    </div>
-
-                    <h3 class="text-3xl font-extrabold text-white tracking-wide">
-                        <span data-edit="mainEventTitle">Tampa Bay Bucs vs. Atlanta Falcons</span> <br>
-                        <span data-edit="mainEventSubtitle" class="text-brand-orange font-normal text-xl">SUNDAY FOOTBALL TAKEOVER</span>
-                    </h3>
-
-                    <p class="text-gray-300 text-sm leading-relaxed" data-edit="mainEventBlurb">
-                        Catch all the action with stadium audio turned UP! Football specials include 90¢ wings and $14 buckets.
-                    </p>
-
-                    <div class="grid grid-cols-2 gap-2 pt-2">
-                        <div class="bg-black/60 p-2.5 text-center border border-zinc-800">
-                            <div class="text-[10px] text-gray-400">AUDIO</div>
-                            <div class="text-xs font-heading font-bold text-white">STADIUM STEREO SOUND</div>
-                        </div>
-                        <div class="bg-black/60 p-2.5 text-center border border-zinc-800">
-                            <div class="text-[10px] text-gray-400">FEATURED SPECIAL</div>
-                            <div class="text-xs font-heading font-bold text-brand-orange" data-edit="mainEventSpecial">90¢ WINGS</div>
-                        </div>
-                    </div>
-
-                    <div class="pt-2 flex items-center justify-between">
-                        <a href="tel:+19419798657" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold text-sm px-5 py-2.5 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL FOR A TABLE 941.979.8657</span></a>                    </div>
-                </div>
-
+            <div>
                 <!-- Upcoming Schedule List -->
                 <div class="glass-card p-5 space-y-4">
                     <h4 class="font-heading text-xl font-bold text-white border-b border-zinc-800 pb-2 flex items-center justify-between">
@@ -391,11 +358,6 @@
             const upcoming = (games || []).filter(g => Date.parse(g.date) > cutoff);
             if (!upcoming.length) return;
             const isFootball = g => ['NFL', 'NCAAF'].includes(g.league);
-            // Main box matches the football specials text
-            const next = upcoming.find(isFootball) || upcoming[0];
-            setText('mainEventWhen', `${et(next.date, { weekday: 'short', month: 'short', day: 'numeric' })} @ ${et(next.date, { hour: 'numeric', minute: '2-digit' })}`);
-            setText('mainEventTitle', next.title);
-            setText('mainEventSubtitle', next.league);
             // Manager rows stay pinned on top; then up to 2 games a day, football picked first
             const perDay = {};
             const picked = [...upcoming].sort((a, b) => isFootball(b) - isFootball(a))
@@ -421,6 +383,9 @@
 
         window.onload = function() {
             initCanvasEmbers();
+            // Menu tabs stick just under the sticky header, whose height changes with screen width
+            const stickTabs = () => document.getElementById('categoryContainer').style.top = document.querySelector('header').offsetHeight + 'px';
+            stickTabs(); window.addEventListener('resize', stickTabs);
             loadMenuData().then(() => { renderCategoryTabs(); renderMenuItems(); });
             loadSiteData().then(renderEventsList);
             startCountdownTimer();
@@ -430,6 +395,7 @@
         function renderTodaySpecial(specials, happyHour) {
             const day = new Date().toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long' });
             const s = specials[day];
+            if (s) document.getElementById('topDeal').textContent = `TODAY: ${s.title} ${s.price}`.toUpperCase();
             document.getElementById('todaySpecial').innerHTML = `
                 <div class="font-heading font-bold text-sm tracking-widest text-brand-orange">TODAY'S SPECIAL</div>
                 ${s ? `<div class="flex items-baseline justify-between gap-3">
@@ -465,8 +431,8 @@
                 if (!rows.length) return '';
                 return `<div>
                     <h3 class="font-heading font-extrabold text-xl text-brand-orange tracking-wide border-b border-zinc-800 pb-1 mb-2">${esc(cat)}</h3>
-                    <ul class="divide-y divide-zinc-800/70">${rows.map(item => `
-                        <li class="py-3 ${item.soldOut ? 'opacity-60' : ''}">
+                    <ul class="lg:columns-2 lg:gap-x-12">${rows.map(item => `
+                        <li class="py-3 border-b border-zinc-800/70 break-inside-avoid ${item.soldOut ? 'opacity-60' : ''}">
                             <div class="flex items-baseline justify-between gap-3">
                                 <span class="font-heading font-bold text-lg text-white">${esc(item.name)}
                                     ${item.popular ? `<span class="ml-1 align-middle bg-brand-orange text-black text-xs px-1.5 py-0.5">POPULAR</span>` : ''}

@@ -1,18 +1,13 @@
 {
   "text": {
-    "ticker": "🔥 10 HD SCREENS WITH FULL AUDIO • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS •",
+    "ticker": "🔥 10 HD SCREENS • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS •",
     "heroTag": "HIGH ENERGY SPORTS & BBQ",
     "heroLine1": "PORT CHARLOTTE'S",
     "heroLine2": "HARDCORE GAME DAY",
     "heroLine3": "HEADQUARTERS",
     "heroBlurb": "10 Giant HD Screens. Wings. Cold Draft Beer. Pure aggressive sports energy with no shortcuts.",
     "statScreens": "10 HD 4K TVS",
-    "statHappyHour": "2PM - 6PM DAILY",
-    "mainEventWhen": "THIS SATURDAY @ 8:00 PM",
-    "mainEventTitle": "Tampa Bay Bucs vs. Atlanta Falcons",
-    "mainEventSubtitle": "SUNDAY FOOTBALL TAKEOVER",
-    "mainEventBlurb": "Catch all the action with stadium audio turned UP! Football specials include 90¢ wings and $14 buckets.",
-    "mainEventSpecial": "90¢ WINGS"
+    "statHappyHour": "2PM - 6PM DAILY"
   },
   "happyHour": "HAPPY HOUR Monday-Sunday 2PM-6PM: $1 off drafts, $1 off wells, $3 off buckets",
   "specials": {

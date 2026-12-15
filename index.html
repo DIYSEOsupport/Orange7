@@ -162,7 +162,7 @@
             </div>
             <div class="ticker-wrap pl-4">
                 <div class="ticker-move text-white font-medium tracking-wide" data-edit="ticker">
-                    10 HD SCREENS • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS • &nbsp;
+                    10 LARGE-SCREEN TVS • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS • &nbsp;
                 </div>
             </div>
         </div>
@@ -183,24 +183,27 @@
 
             <button type="button" id="themeBtn" onclick="toggleTheme()" class="shrink-0 w-11 h-11 ml-auto border border-zinc-700 text-brand-orange text-lg" aria-label="Switch to light mode"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
             <address class="not-italic text-right text-[11px] sm:text-sm leading-tight text-white font-heading uppercase tracking-wide shrink-0">
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=1100+El+Jobean+Rd+Unit+128+Port+Charlotte+FL+33948" target="_blank" rel="noopener" class="block underline underline-offset-2 hover:text-brand-orange ">1100 El Jobean Rd Unit 128<br>Port Charlotte, FL 33948</a>
-                <a href="tel:+19419798657" class="inline-block skew-tag bg-brand-orange text-black font-bold text-sm sm:text-base px-3 py-1 mt-1 shadow-glow-orange"><span class="inline-block skew-tag-inner">941.979.8657</span></a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=1100+El+Jobean+Rd+Unit+128+Port+Charlotte+FL+33948" target="_blank" rel="noopener" class="block py-2 min-h-[44px] underline underline-offset-2 hover:text-brand-orange ">1100 El Jobean Rd Unit 128<br>Port Charlotte, FL 33948</a>
+                <a href="tel:+19419798657" class="inline-flex items-center min-h-[44px] skew-tag bg-brand-orange text-black font-bold text-sm sm:text-base px-3 shadow-glow-orange"><span class="inline-block skew-tag-inner">941.979.8657</span></a>
             </address>
         </div>
 
         <!-- Navigation Tabs (Skewed) -->
         <nav class="bg-black/90 border-t border-zinc-800/80 px-2 overflow-x-auto scrollbar-none">
-            <div class="max-w-7xl mx-auto flex space-x-1 sm:space-x-2 py-1.5">
-                <button onclick="navigateTo('menu')" id="nav-menu" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-orange text-black">
+            <div class="max-w-7xl mx-auto flex flex-wrap gap-1 sm:gap-2 py-1.5">
+                <button onclick="navigateTo('menu')" id="nav-menu" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-orange text-black">
                     <span class="skew-tag-inner"><i class="fa-solid fa-utensils mr-1.5"></i>MENU</span>
                 </button>
-                <button onclick="navigateTo('events')" id="nav-events" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
+                <button onclick="navigateTo('events')" id="nav-events" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
                     <span class="skew-tag-inner"><i class="fa-solid fa-trophy mr-1.5"></i>EVENTS & SCHEDULE</span>
                 </button>
-                <button onclick="navigateTo('happy')" id="nav-happy" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
+                <button onclick="navigateTo('happy')" id="nav-happy" class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
                     <span class="skew-tag-inner"><i class="fa-solid fa-beer-mug-empty mr-1.5" aria-hidden="true"></i>HAPPY HOUR</span>
                 </button>
-                <button type="button" id="topDealBtn" hidden onclick="navigateTo('menu')" class="shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-fire mr-2" aria-hidden="true"></i><span id="topDeal"></span></span></button>
+                <button onclick="navigateTo('photos')" id="nav-photos" hidden class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
+                    <span class="skew-tag-inner"><i class="fa-solid fa-camera mr-1.5" aria-hidden="true"></i>PHOTOS</span>
+                </button>
+                <button type="button" id="topDealBtn" hidden onclick="navigateTo('menu')" class="max-sm:hidden shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-fire mr-2" aria-hidden="true"></i><span id="topDeal"></span></span></button>
             </div>
         </nav>
     </header>
@@ -220,32 +223,13 @@
                 </h1>
 
                 <p class="text-gray-300 text-lg md:text-xl font-light max-w-2xl" data-edit="heroBlurb">
-                    10 Giant HD Screens. Wings. Cold Draft Beer. Come as you are and stay for the game.
+                    10 Large-Screen TVs. Wings. Cold Draft Beer. Come as you are and stay for the game.
                 </p>
 
                 <div class="pt-2 flex flex-wrap gap-3">
                     <button onclick="navigateTo('menu')" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-lg px-6 py-3 skew-tag shadow-glow-orange transition-all flex items-center gap-2">
                         <span class="skew-tag-inner"><i class="fa-solid fa-fire-burner mr-2"></i>EXPLORE THE MENU</span>
                     </button>
-                </div>
-            </div>
-
-            <!-- Quick Game Day Stats Scoreboard -->
-            <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 gap-3 pt-6 border-t border-zinc-800">
-                <div class="bg-black/60 p-3 border-l-2 border-brand-orange">
-                    <div class="text-xs text-gray-400 font-heading">SCREENS ON</div>
-                    <div class="text-2xl font-heading font-bold text-white" data-edit="statScreens">10 HD 4K TVS</div>
-                </div>
-                <button type="button" onclick="navigateTo('happy')" class="text-left bg-black/60 p-3 border-l-2 border-brand-orange hover:bg-zinc-900">
-                    <span class="block text-xs text-gray-400 font-heading">HAPPY HOUR <i class="fa-solid fa-chevron-right text-brand-orange" aria-hidden="true"></i></span>
-                    <span class="block text-2xl font-heading font-bold text-brand-orange" data-edit="statHappyHour">2PM - 6PM DAILY</span>
-                </button>
-                <div class="col-span-2 sm:col-span-1 bg-black/60 p-3 border-l-2 border-brand-orange">
-                    <div class="text-xs text-gray-400 font-heading">LOCATION</div>
-                    <div class="text-sm font-heading font-bold text-white">
-                        <a href="https://www.google.com/maps/search/?api=1&amp;query=1100+El+Jobean+Rd+Unit+128+Port+Charlotte+FL+33948" target="_blank" rel="noopener" class="block underline underline-offset-2 hover:text-brand-orange uppercase">1100 El Jobean Rd Unit 128<br>Port Charlotte, FL 33948</a>
-                        <a href="tel:+19419798657" class="block underline underline-offset-2 text-brand-orange font-bold py-1 uppercase">941.979.8657</a>
-                    </div>
                 </div>
             </div>
         </section>
@@ -306,6 +290,12 @@
             <img src="images/happy-hour.jpg" alt="Happy hour Monday to Sunday, 2PM to 6PM: $1 off drafts, $1 off wells, $3 off buckets" loading="lazy" class="w-full max-w-md mx-auto border border-zinc-800">
         </section>
 
+        <!-- Photo gallery: data/site.json "gallery", set on the manager page; the tab shows only when there are photos -->
+        <section id="photosModule" class="space-y-4 pt-6" hidden>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">PHOTO <span class="text-brand-orange">GALLERY</span></h2>
+            <div id="galleryGrid" class="grid grid-cols-2 md:grid-cols-3 gap-2"></div>
+        </section>
+
     </main>
 
     <script>
@@ -325,9 +315,27 @@
             .then(r => r.json()).catch(() => ({}))
             .then(d => {
                 const bar = document.createElement('div');
-                bar.className = 'fixed bottom-0 inset-x-0 z-[60] bg-brand-gold text-black text-center font-bold p-3';
-                bar.textContent = d.site ? 'PREVIEW: not published yet' : 'Preview expired. This is the live site.';
+                if (!d.site) {
+                    bar.className = 'fixed bottom-0 inset-x-0 z-[60] bg-brand-gold text-black text-center font-bold p-3';
+                    bar.textContent = 'Preview expired. This is the live site.';
+                    document.body.appendChild(bar);
+                    return d;
+                }
+                // a preview must never pass for the live site: page in black and white, PREVIEW tiled over it, striped edge and top bar
+                const stripes = 'repeating-linear-gradient(45deg,#FFB800 0 16px,#000 16px 32px)';
+                bar.className = 'fixed top-0 inset-x-0 z-[61] h-12 flex items-center justify-center';
+                bar.style.background = stripes;
+                bar.innerHTML = '<span class="bg-black text-brand-gold font-black tracking-widest px-4 py-1 text-lg">PREVIEW: NOT LIVE YET</span>';
                 document.body.appendChild(bar);
+                document.body.style.paddingTop = '3rem';
+                document.querySelector('header').style.top = '3rem';
+                const mark = document.createElement('div');
+                mark.className = 'fixed inset-0 z-[60] pointer-events-none';
+                mark.setAttribute('aria-hidden', 'true');
+                mark.style.cssText = 'backdrop-filter:grayscale(1);-webkit-backdrop-filter:grayscale(1);border:12px solid;border-image:' + stripes + ' 12;'
+                    + "background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='220'%3E%3Ctext x='160' y='120' text-anchor='middle' transform='rotate(-30 160 110)' font-family='Arial,sans-serif' font-size='56' font-weight='900' fill='%23FFB800' fill-opacity='0.35'%3EPREVIEW%3C/text%3E%3C/svg%3E\")";
+                document.body.appendChild(mark);
+                document.title = 'PREVIEW - ' + document.title;
                 return d;
             });
 
@@ -351,7 +359,8 @@
                 .catch(err => { console.error('Could not load menu', err); });
         }
 
-        const FAV_PHOTOS = { 'nacho-1': 'images/fav-nachos.jpg', 'burg-3': 'images/fav-burger.jpg' };
+        // A dish photo is its menu.json "image"; the placehold.co address means none yet. Only POPULAR dishes show one; the manager page changes them.
+        const photoOf = item => item.image && !item.image.includes('placehold.co') ? item.image : '';
         const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
         const setText = (key, val) => { const el = document.querySelector(`[data-edit="${key}"]`); if (el && val) el.textContent = val; };
         const et = (iso, opts) => new Date(iso).toLocaleString('en-US', { timeZone: 'America/New_York', ...opts }).toUpperCase();
@@ -364,6 +373,9 @@
                     if (Array.isArray(d.events)) eventsList = d.events;
                     specialsByDay = d.specials || {};
                     renderTodaySpecial(specialsByDay, d.happyHour);
+                    const gallery = Array.isArray(d.gallery) ? d.gallery : [];
+                    document.getElementById('galleryGrid').innerHTML = gallery.map((src, i) => `<img src="${esc(src)}" alt="Seven GRILL Sports Bar photo ${i + 1}" loading="lazy" class="w-full aspect-square object-cover border border-zinc-800">`).join('');
+                    document.getElementById('nav-photos').hidden = !gallery.length;
                     return fetch('data/games.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []);
                 })
                 .then(useGames)
@@ -461,8 +473,8 @@
                     <h3 class="font-heading font-extrabold text-xl text-brand-orange tracking-wide border-b border-zinc-800 pb-1 mb-2">${esc(cat)}</h3>
                     <ul class="lg:columns-2 lg:gap-x-6">${rows.map(item => `
                         <li class="mb-3 p-3 border border-zinc-800 bg-zinc-900/60 break-inside-avoid ${item.popular ? 'flex gap-3 border-l-4 border-l-brand-orange' : ''} ${item.popular && pics++ % 2 ? 'flex-row-reverse' : ''} ${item.soldOut ? 'opacity-60' : ''}">
-                            ${!item.popular ? '' : FAV_PHOTOS[item.id]
-                                ? `<img src="${FAV_PHOTOS[item.id]}" alt="" width="96" height="96" loading="lazy" class="w-24 h-24 object-cover shrink-0">`
+                            ${!item.popular ? '' : photoOf(item)
+                                ? `<img src="${esc(photoOf(item))}" alt="" width="96" height="96" loading="lazy" class="w-24 h-24 object-cover shrink-0">`
                                 : `<div aria-hidden="true" class="w-24 h-24 shrink-0 flex flex-col items-center justify-center gap-1 border border-dashed border-zinc-700 text-center text-[10px] text-gray-400 font-heading"><i class="fa-solid fa-camera text-lg text-brand-orange"></i>PHOTO COMING SOON</div>`}
                             <div class="flex-1 min-w-0">
                             <div class="flex items-baseline justify-between gap-3">
@@ -471,7 +483,7 @@
                                     ${item.spicy ? `<span class="ml-1 align-middle bg-brand-red text-white text-xs px-1.5 py-0.5">SPICY</span>` : ''}
                                     ${item.soldOut ? `<span class="ml-1 align-middle bg-zinc-700 text-white text-xs px-1.5 py-0.5">SOLD OUT</span>` : ''}
                                 </span>
-                                <span class="font-heading font-bold text-lg text-brand-orange whitespace-nowrap">$${Number(item.price).toFixed(2)}</span>
+                                ${item.price != null && item.price !== '' ? `<span class="font-heading font-bold text-lg text-brand-orange whitespace-nowrap">${Number(item.price)}</span>` : ''}
                             </div>
                             ${item.description ? `<p class="text-base md:text-sm text-gray-300 font-roboto leading-snug">${esc(item.description)}</p>` : ''}
                             </div>
@@ -660,7 +672,7 @@
 
         // MENU and EVENTS are separate views: only the chosen one shows
         function navigateTo(sectionId) {
-            if (sectionId !== 'hero') ['menu', 'events', 'happy'].forEach(v => {
+            if (sectionId !== 'hero') ['menu', 'events', 'happy', 'photos'].forEach(v => {
                 document.getElementById(v + 'Module').hidden = v !== sectionId;
                 const on = v === sectionId, tab = document.getElementById('nav-' + v);
                 ['bg-brand-orange', 'text-black'].forEach(c => tab.classList.toggle(c, on));

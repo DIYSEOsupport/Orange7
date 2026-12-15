@@ -28,7 +28,7 @@
       "category": "STARTERS",
       "name": "CHIPS & SALSA",
       "price": 9,
-      "description": "Add spinach dip +$2 or queso +$2.",
+      "description": "+2 spinach dip, +2 queso.",
       "spicy": false,
       "popular": false,
       "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
@@ -128,7 +128,7 @@
       "category": "STARTERS",
       "name": "FRIED CAULIFLOWER",
       "price": 12,
-      "description": "15 pieces of cauliflower tossed in the sauce of your choice.",
+      "description": "15 pieces of cauliflower tossed in sauce of your choice.",
       "spicy": false,
       "popular": false,
       "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
@@ -138,7 +138,7 @@
       "category": "STARTERS",
       "name": "LOADED FRIES",
       "price": 10,
-      "description": "Fries loaded with garlic aioli & parmesan. Add chili & queso +$2 or chicken bacon ranch +$3.",
+      "description": "Fries loaded with garlic aioli & parmesan. +2 chili & queso, +3 chicken bacon ranch.",
       "spicy": false,
       "popular": false,
       "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
@@ -211,7 +211,7 @@
       "description": "Beef, chili, chicken or BBQ pork on tortilla chips or house chips. Topped with lettuce, tomatoes, onions, jalapeños and queso. Served with sour cream & salsa.",
       "spicy": false,
       "popular": true,
-      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+      "image": "images/fav-nachos.jpg"
     },
     {
       "id": "sal-1",
@@ -281,7 +281,7 @@
       "description": "Two ¼ lb patties, topped with cheddar cheese, bacon, caramelized onions & 1000 Island dressing. Served with one side: fries, house chips, broccoli or coleslaw (+$2 premium side).",
       "spicy": false,
       "popular": true,
-      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+      "image": "images/fav-burger.jpg"
     },
     {
       "id": "burg-4",
@@ -606,72 +606,80 @@
     {
       "id": "cock-1",
       "category": "COCKTAILS",
-      "name": "RUM RUNNER",
-      "price": 12,
-      "description": "Bacardi, banana, blackberry, OJ, pineapple, grenadine, spiced rum floater.",
+      "name": "SEVEN GRILL MARGARITA",
+      "description": "Don Julio Tequila, Triple Sec, Margarita Mix, splash of OJ",
       "spicy": false,
       "popular": false
     },
     {
       "id": "cock-2",
       "category": "COCKTAILS",
-      "name": "BAHAMA MAMA",
-      "price": 10,
-      "description": "Malibu, banana, OJ, pineapple, cranberry.",
+      "name": "SEVEN GRILL BLOODY MARY",
+      "description": "Tito's Vodka with Bloody Mary Mix",
       "spicy": false,
       "popular": false
     },
     {
       "id": "cock-3",
       "category": "COCKTAILS",
-      "name": "MARGARITA",
-      "price": 12,
-      "description": "Don Julio, triple sec, OJ, margarita mix.",
+      "name": "MULE",
+      "description": "Tito's Vodka & Ginger Beer",
       "spicy": false,
       "popular": false
     },
     {
       "id": "cock-4",
       "category": "COCKTAILS",
-      "name": "BLOODY MARY",
-      "price": 12,
-      "description": "Absolut, Bloody Mary mix.",
+      "name": "RUM RUNNER",
+      "description": "Bacardi Superior Rum, Banana Liqueur, Blackberry Liqueur, OJ, Pineapple Juice, Grenadine, Topped with Myers",
       "spicy": false,
       "popular": false
     },
     {
       "id": "cock-5",
       "category": "COCKTAILS",
-      "name": "OLD FASHIONED",
-      "price": 12,
-      "description": "Makers Mark, simple syrup, bitters, muddled orange.",
+      "name": "BAHAMA MAMA",
+      "description": "Malibu Coconut Rum, Banana Liqueur, OJ, Pineapple Juice with Cranberry Juice",
       "spicy": false,
       "popular": false
     },
     {
       "id": "cock-6",
       "category": "COCKTAILS",
-      "name": "MULE",
-      "price": 10,
-      "description": "Titos, ginger beer.",
+      "name": "PAIN KILLER",
+      "description": "Bacardi Spiced Rum, Pineapple Juice, Piña Colada Mix, Topped with Nutmeg",
       "spicy": false,
       "popular": false
     },
     {
       "id": "cock-7",
       "category": "COCKTAILS",
-      "name": "PARADISE PUNCH",
-      "price": 10,
-      "description": "Absolut Mandrin, peach schnapps, OJ, pineapple, cranberry.",
+      "name": "PALOMA",
+      "description": "Casamigos Silver Tequila, Triple Sec, Grapefruit Juice with Splash of Club Soda",
       "spicy": false,
       "popular": false
     },
     {
       "id": "cock-8",
       "category": "COCKTAILS",
-      "name": "LONG ISLAND",
-      "price": 12,
-      "description": "Vodka, gin, rum, tequila, triple sec, sour, Coke.",
+      "name": "PARADISE PUNCH",
+      "description": "Absolut Mandrin Vodka, Peach Schnapps, OJ, Pineapple Juice with Cranberry Juice",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-9",
+      "category": "COCKTAILS",
+      "name": "LEMON DROP MARTINI",
+      "description": "Absolut Citron Vodka, Triple Sec, Simple Syrup with a Squeezed Lemon, Topped with Sugared Rim",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-10",
+      "category": "COCKTAILS",
+      "name": "OLD FASHIONED",
+      "description": "Knob Creek Bourbon, Bitters, Simple Syrup with Muddled Orange",
       "spicy": false,
       "popular": false
     },

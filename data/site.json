@@ -1,14 +1,15 @@
 {
   "text": {
-    "ticker": "10 HD SCREENS • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS •",
+    "ticker": "10 LARGE-SCREEN TVS • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS •",
     "heroTag": "YOUR NEIGHBORHOOD SPORTS BAR",
     "heroLine2": "EAT. DRINK. CHEER. REPEAT.",
-    "heroBlurb": "10 Giant HD Screens. Wings. Cold Draft Beer. Come as you are and stay for the game.",
-    "statScreens": "10 HD 4K TVS",
+    "heroBlurb": "10 Large-Screen TVs. Wings. Cold Draft Beer. Come as you are and stay for the game.",
+    "statScreens": "10 LARGE-SCREEN TVS",
     "statHappyHour": "2PM - 6PM DAILY"
   },
   "happyHour": "HAPPY HOUR Monday-Sunday 2PM-6PM: $1 off drafts, $1 off wells, $3 off buckets",
   "specials": {
+    "Monday": { "image": "images/special-monday.jpg", "title": "Chicken Wings", "price": "$0.75", "desc": "All day every Monday." },
     "Tuesday": { "image": "images/special-tuesday.jpg", "title": "Delicious Nachos", "price": "$9.99", "desc": "All day Tuesdays." },
     "Wednesday": { "image": "images/special-wednesday.jpg", "title": "Special Burger Days", "price": "Only $9.99", "desc": "All day Wednesdays." },
     "Thursday": { "image": "images/special-thursday.jpg", "title": "Quesadilla Day!", "price": "$9.99", "desc": "Flour Tortilla packed with cheddar cheese, fresh cooked chicken and chipotle ranch. Available for dine in only. Thursdays all day." }

@@ -8,7 +8,10 @@
     "HANDHELDS",
     "ENTREES",
     "SIDES",
-    "COLD DRAFTS"
+    "COCKTAILS",
+    "DRAFT",
+    "BOTTLE",
+    "CANS"
   ],
   "items": [
     {
@@ -522,14 +525,329 @@
       "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
     },
     {
+      "id": "cock-1",
+      "category": "COCKTAILS",
+      "name": "RUM RUNNER",
+      "price": 12,
+      "description": "Bacardi, banana, blackberry, OJ, pineapple, grenadine, spiced rum floater.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-2",
+      "category": "COCKTAILS",
+      "name": "BAHAMA MAMA",
+      "price": 10,
+      "description": "Malibu, banana, OJ, pineapple, cranberry.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-3",
+      "category": "COCKTAILS",
+      "name": "MARGARITA",
+      "price": 12,
+      "description": "Don Julio, triple sec, OJ, margarita mix.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-4",
+      "category": "COCKTAILS",
+      "name": "BLOODY MARY",
+      "price": 12,
+      "description": "Absolut, Bloody Mary mix.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-5",
+      "category": "COCKTAILS",
+      "name": "OLD FASHIONED",
+      "price": 12,
+      "description": "Makers Mark, simple syrup, bitters, muddled orange.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-6",
+      "category": "COCKTAILS",
+      "name": "MULE",
+      "price": 10,
+      "description": "Titos, ginger beer.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-7",
+      "category": "COCKTAILS",
+      "name": "PARADISE PUNCH",
+      "price": 10,
+      "description": "Absolut Mandrin, peach schnapps, OJ, pineapple, cranberry.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "cock-8",
+      "category": "COCKTAILS",
+      "name": "LONG ISLAND",
+      "price": 12,
+      "description": "Vodka, gin, rum, tequila, triple sec, sour, Coke.",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-2",
+      "category": "DRAFT",
+      "name": "MICHELOB ULTRA",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-3",
+      "category": "DRAFT",
+      "name": "BUDLIGHT",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-4",
+      "category": "DRAFT",
+      "name": "STELLA",
+      "price": 6,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-5",
+      "category": "DRAFT",
+      "name": "AMBERBOCK",
+      "price": 6,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-6",
+      "category": "DRAFT",
+      "name": "MANGO CART",
+      "price": 6,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-7",
+      "category": "DRAFT",
+      "name": "GOOSE ISLAND IPA",
+      "price": 7,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-8",
+      "category": "DRAFT",
+      "name": "SCOTTYS HAZY IPA",
+      "price": 7,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "draft-9",
+      "category": "DRAFT",
+      "name": "ROLLIN DURBY RED",
+      "price": 7,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
       "id": "draft-1",
-      "category": "COLD DRAFTS",
+      "category": "DRAFT",
       "name": "ICE COLD DOMESTIC PITCHER (64OZ)",
       "price": 12,
       "description": "Poured at sub-zero temp. Choice of Miller Lite, Yuengling, or Bud Light.",
       "spicy": false,
       "popular": true,
       "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "bottle-1",
+      "category": "BOTTLE",
+      "name": "BUDWEISER",
+      "price": 4,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-2",
+      "category": "BOTTLE",
+      "name": "BUD LIGHT",
+      "price": 4,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-3",
+      "category": "BOTTLE",
+      "name": "MICHELOB ULTRA",
+      "price": 4,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-4",
+      "category": "BOTTLE",
+      "name": "MILLER LITE",
+      "price": 4,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-5",
+      "category": "BOTTLE",
+      "name": "COORS LIGHT",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-6",
+      "category": "BOTTLE",
+      "name": "SELECT 55",
+      "price": 4,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-7",
+      "category": "BOTTLE",
+      "name": "CORONA LIGHT",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-8",
+      "category": "BOTTLE",
+      "name": "CORONA EXTRA",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-9",
+      "category": "BOTTLE",
+      "name": "KONA BIG WAVE",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-10",
+      "category": "BOTTLE",
+      "name": "YUENGLING",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "bottle-11",
+      "category": "BOTTLE",
+      "name": "HEINEKEN",
+      "price": 5,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-1",
+      "category": "CANS",
+      "name": "CORAL HEAD",
+      "price": 7,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-2",
+      "category": "CANS",
+      "name": "BUSCH LIGHT",
+      "price": 4,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-3",
+      "category": "CANS",
+      "name": "MY BOY BLUEBERRY",
+      "price": 7,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-4",
+      "category": "CANS",
+      "name": "3 DAUGHTERS BLONDE",
+      "price": 7,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-5",
+      "category": "CANS",
+      "name": "NUTRLS",
+      "price": 6,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-6",
+      "category": "CANS",
+      "name": "SKIMMERS",
+      "price": 6,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-7",
+      "category": "CANS",
+      "name": "3 DAUGHTERS CIDER",
+      "price": 6,
+      "description": "",
+      "spicy": false,
+      "popular": false
+    },
+    {
+      "id": "can-8",
+      "category": "CANS",
+      "name": "GUINNESS",
+      "price": 7,
+      "description": "",
+      "spicy": false,
+      "popular": false
     }
   ]
 }

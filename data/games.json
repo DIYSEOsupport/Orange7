@@ -1,0 +1,121 @@
+[
+ {
+  "id": "401910106",
+  "league": "NBA",
+  "date": "2026-12-15T00:00Z",
+  "short": "PHI @ ORL",
+  "title": "Philadelphia 76ers at Orlando Magic"
+ },
+ {
+  "id": "401910108",
+  "league": "NBA",
+  "date": "2026-12-15T01:00Z",
+  "short": "MIA @ CHI",
+  "title": "Miami Heat at Chicago Bulls"
+ },
+ {
+  "id": "401892935",
+  "league": "NHL",
+  "date": "2026-12-16T00:00Z",
+  "short": "TB @ PIT",
+  "title": "Tampa Bay Lightning at Pittsburgh Penguins"
+ },
+ {
+  "id": "401910121",
+  "league": "NBA",
+  "date": "2026-12-17T00:00Z",
+  "short": "CLE @ ORL",
+  "title": "Cleveland Cavaliers at Orlando Magic"
+ },
+ {
+  "id": "401910125",
+  "league": "NBA",
+  "date": "2026-12-17T01:00Z",
+  "short": "MIA @ MEM",
+  "title": "Miami Heat at Memphis Grizzlies"
+ },
+ {
+  "id": "401892947",
+  "league": "NHL",
+  "date": "2026-12-18T00:00Z",
+  "short": "CGY @ TB",
+  "title": "Calgary Flames at Tampa Bay Lightning"
+ },
+ {
+  "id": "401910137",
+  "league": "NBA",
+  "date": "2026-12-19T00:30Z",
+  "short": "ORL @ BKN",
+  "title": "Orlando Magic at Brooklyn Nets"
+ },
+ {
+  "id": "401910134",
+  "league": "NBA",
+  "date": "2026-12-19T01:00Z",
+  "short": "LAC @ MIA",
+  "title": "LA Clippers at Miami Heat"
+ },
+ {
+  "id": "401910146",
+  "league": "NBA",
+  "date": "2026-12-20T00:00Z",
+  "short": "ORL @ ATL",
+  "title": "Orlando Magic at Atlanta Hawks"
+ },
+ {
+  "id": "401892964",
+  "league": "NHL",
+  "date": "2026-12-20T00:00Z",
+  "short": "TB @ TOR",
+  "title": "Tampa Bay Lightning at Toronto Maple Leafs"
+ },
+ {
+  "id": "401874298",
+  "league": "NCAAF",
+  "date": "2026-12-20T00:30Z",
+  "short": "TTU @ MIA",
+  "title": "Texas Tech Red Raiders at Miami Hurricanes"
+ },
+ {
+  "id": "401873134",
+  "league": "NFL",
+  "date": "2026-12-20T18:00Z",
+  "short": "NO @ TB",
+  "title": "New Orleans Saints at Tampa Bay Buccaneers"
+ },
+ {
+  "id": "401873133",
+  "league": "NFL",
+  "date": "2026-12-20T18:00Z",
+  "short": "MIA @ GB",
+  "title": "Miami Dolphins at Green Bay Packers"
+ },
+ {
+  "id": "401892971",
+  "league": "NHL",
+  "date": "2026-12-20T22:00Z",
+  "short": "TB @ DET",
+  "title": "Tampa Bay Lightning at Detroit Red Wings"
+ },
+ {
+  "id": "401910153",
+  "league": "NBA",
+  "date": "2026-12-20T23:00Z",
+  "short": "SAC @ MIA",
+  "title": "Sacramento Kings at Miami Heat"
+ },
+ {
+  "id": "401910161",
+  "league": "NBA",
+  "date": "2026-12-22T00:00Z",
+  "short": "SAC @ ORL",
+  "title": "Sacramento Kings at Orlando Magic"
+ },
+ {
+  "id": "401910163",
+  "league": "NBA",
+  "date": "2026-12-22T00:30Z",
+  "short": "CHI @ MIA",
+  "title": "Chicago Bulls at Miami Heat"
+ }
+]

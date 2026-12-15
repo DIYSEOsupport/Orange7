@@ -1,0 +1,37 @@
+{
+  "text": {
+    "ticker": "🔥 10 HD SCREENS WITH FULL AUDIO • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS •",
+    "heroTag": "HIGH ENERGY SPORTS & BBQ",
+    "heroLine1": "PORT CHARLOTTE'S",
+    "heroLine2": "HARDCORE GAME DAY",
+    "heroLine3": "HEADQUARTERS",
+    "heroBlurb": "10 Giant HD Screens. Wings. Cold Draft Beer. Pure aggressive sports energy with no shortcuts.",
+    "statScreens": "10 HD 4K TVS",
+    "statHappyHour": "2PM - 6PM DAILY",
+    "mainEventWhen": "THIS SATURDAY @ 8:00 PM",
+    "mainEventTitle": "Tampa Bay Bucs vs. Atlanta Falcons",
+    "mainEventSubtitle": "SUNDAY FOOTBALL TAKEOVER",
+    "mainEventBlurb": "Catch all the action with stadium audio turned UP! Football specials include 90¢ wings and $14 buckets.",
+    "mainEventSpecial": "90¢ WINGS"
+  },
+  "happyHour": "HAPPY HOUR Monday-Sunday 2PM-6PM: $1 off drafts, $1 off wells, $3 off buckets",
+  "specials": {
+    "Tuesday": { "title": "Delicious Nachos", "price": "$9.99", "desc": "All day Tuesdays." },
+    "Wednesday": { "title": "Special Burger Days", "price": "Only $9.99", "desc": "All day Wednesdays." },
+    "Thursday": { "title": "Quesadilla Day!", "price": "$9.99", "desc": "Flour Tortilla packed with cheddar cheese, fresh cooked chicken and chipotle ranch. Available for dine in only. Thursdays all day." }
+  },
+  "games": {
+    "days": 7,
+    "leagues": [
+      { "name": "NFL", "path": "football/nfl", "on": true, "teams": ["tb", "mia"] },
+      { "name": "NBA", "path": "basketball/nba", "on": true, "teams": ["mia", "orl"] },
+      { "name": "MLB", "path": "baseball/mlb", "on": true, "teams": ["tb"] },
+      { "name": "NHL", "path": "hockey/nhl", "on": true, "teams": ["tb"] },
+      { "name": "NCAAF", "path": "football/college-football", "on": true, "teams": ["fla", "fsu", "ucf", "mia"] }
+    ]
+  },
+  "events": [
+    { "day": "SAT", "title": "COLLEGE FOOTBALL DAY", "desc": "90¢ Wings & $14 Buckets", "time": "ALL DAY" },
+    { "day": "SUN", "title": "NFL SUNDAY TICKET", "desc": "", "time": "1:00 PM" }
+  ]
+}

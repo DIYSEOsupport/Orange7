@@ -148,7 +148,7 @@
                 <span class="skew-tag-inner font-extrabold tracking-widest">LIVE BROADCAST</span>
             </div>
             <div class="ticker-wrap pl-4">
-                <div class="ticker-move text-white font-medium tracking-wide">
+                <div class="ticker-move text-white font-medium tracking-wide" data-edit="ticker">
                     🔥 10 HD SCREENS WITH FULL AUDIO • HAPPY HOUR $1 OFF DRAFTS 2PM-6PM • HOME OF THE SEVEN GRILL SMASH BURGER & WINGS • &nbsp;
                 </div>
             </div>
@@ -171,36 +171,16 @@
                 </div>
             </div>
 
-            <!-- Sound & Sizzle Toggle Button -->
-            <div class="flex items-center space-x-3">
-                <button id="sizzleAudioBtn" onclick="toggleSizzleAudio()" class="hidden md:flex items-center gap-2 bg-brand-dark hover:bg-black border border-brand-orange/50 text-brand-orange px-3 py-1.5 rounded-none skew-tag transition-all text-sm font-heading">
-                    <span class="skew-tag-inner flex items-center gap-2">
-                        <i id="audioIcon" class="fa-solid fa-volume-xmark text-brand-orange"></i>
-                        <span id="audioText">GRILL SIZZLE [OFF]</span>
-                    </span>
-                </button>
-
-                <!-- Cart Icon Button -->
-                <button onclick="openCartModal()" class="relative bg-brand-orange hover:bg-brand-orangeHover text-black p-2 px-3 font-heading text-lg font-bold skew-tag shadow-glow-orange transition-all">
-                    <div class="skew-tag-inner flex items-center gap-1">
-                        <i class="fa-solid fa-beer-mug-empty text-xl"></i>
-                        <span id="cartCount" class="bg-black text-brand-orange text-xs px-1.5 py-0.5 font-bold rounded-full ml-1">0</span>
-                    </div>
-                </button>
-            </div>
         </div>
 
         <!-- Navigation Tabs (Skewed) -->
         <nav class="bg-black/90 border-t border-zinc-800/80 px-2 overflow-x-auto scrollbar-none">
             <div class="max-w-7xl mx-auto flex space-x-1 sm:space-x-2 py-1.5">
                 <button onclick="navigateTo('menu')" id="nav-menu" class="nav-tab px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-orange text-black">
-                    <span class="skew-tag-inner"><i class="fa-solid fa-utensils mr-1.5"></i>GAME DAY MENU</span>
+                    <span class="skew-tag-inner"><i class="fa-solid fa-utensils mr-1.5"></i>MENU</span>
                 </button>
                 <button onclick="navigateTo('events')" id="nav-events" class="nav-tab px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
                     <span class="skew-tag-inner"><i class="fa-solid fa-trophy mr-1.5"></i>EVENTS & SCHEDULE</span>
-                </button>
-                <button onclick="navigateTo('alerts')" id="nav-alerts" class="nav-tab px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
-                    <span class="skew-tag-inner"><i class="fa-solid fa-bullhorn mr-1.5"></i>PROMO ALERTS</span>
                 </button>
                 <a href="tel:+19419798657" class="px-4 py-1.5 text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL TO RESERVE 941.979.8657</span></a>
             </div>
@@ -218,25 +198,22 @@
 
             <div class="relative z-10 max-w-3xl space-y-4">
                 <div class="inline-flex items-center gap-2 bg-brand-orange/20 border border-brand-orange text-brand-orange text-xs px-3 py-1 font-heading uppercase tracking-widest skew-tag">
-                    <span class="skew-tag-inner font-bold"><i class="fa-solid fa-fire mr-1"></i> HIGH ENERGY SPORTS & BBQ</span>
+                    <span class="skew-tag-inner font-bold"><i class="fa-solid fa-fire mr-1"></i> <span data-edit="heroTag">HIGH ENERGY SPORTS & BBQ</span></span>
                 </div>
                 
                 <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-none">
-                    PORT CHARLOTTE'S <br>
-                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange via-amber-400 to-brand-orange animate-glow">HARDCORE GAME DAY</span> <br>
-                    HEADQUARTERS
+                    <span data-edit="heroLine1">PORT CHARLOTTE'S</span> <br>
+                    <span data-edit="heroLine2" class="text-transparent bg-clip-text bg-gradient-to-r from-brand-orange via-amber-400 to-brand-orange animate-glow">HARDCORE GAME DAY</span> <br>
+                    <span data-edit="heroLine3">HEADQUARTERS</span>
                 </h1>
 
-                <p class="text-gray-300 text-lg md:text-xl font-light max-w-2xl">
+                <p class="text-gray-300 text-lg md:text-xl font-light max-w-2xl" data-edit="heroBlurb">
                     10 Giant HD Screens. Wings. Cold Draft Beer. Pure aggressive sports energy with no shortcuts.
                 </p>
 
                 <div class="pt-2 flex flex-wrap gap-3">
                     <button onclick="navigateTo('menu')" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-lg px-6 py-3 skew-tag shadow-glow-orange transition-all flex items-center gap-2">
                         <span class="skew-tag-inner"><i class="fa-solid fa-fire-burner mr-2"></i>EXPLORE THE MENU</span>
-                    </button>
-                    <button onclick="toggleSizzleAudio()" class="md:hidden bg-zinc-800 border border-brand-orange/50 text-brand-orange font-heading text-lg px-4 py-3 skew-tag">
-                        <span class="skew-tag-inner"><i class="fa-solid fa-volume-high mr-2"></i>BBQ SOUND FX</span>
                     </button>
                 </div>
             </div>
@@ -245,11 +222,11 @@
             <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 gap-3 pt-6 border-t border-zinc-800">
                 <div class="bg-black/60 p-3 border-l-2 border-brand-orange">
                     <div class="text-xs text-gray-400 font-heading">SCREENS ON</div>
-                    <div class="text-2xl font-heading font-bold text-white">10 HD 4K TVS</div>
+                    <div class="text-2xl font-heading font-bold text-white" data-edit="statScreens">10 HD 4K TVS</div>
                 </div>
                 <div class="bg-black/60 p-3 border-l-2 border-brand-orange">
                     <div class="text-xs text-gray-400 font-heading">HAPPY HOUR</div>
-                    <div class="text-2xl font-heading font-bold text-brand-orange">2PM - 6PM DAILY</div>
+                    <div class="text-2xl font-heading font-bold text-brand-orange" data-edit="statHappyHour">2PM - 6PM DAILY</div>
                 </div>
                 <div class="col-span-2 sm:col-span-1 bg-black/60 p-3 border-l-2 border-brand-orange">
                     <div class="text-xs text-gray-400 font-heading">LOCATION</div>
@@ -262,53 +239,49 @@
         <section id="menuModule" class="space-y-6">
             <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-zinc-800 pb-4">
                 <div>
-                    <div class="text-brand-orange font-heading font-bold text-sm tracking-widest uppercase flex items-center gap-2">
-                        <span class="w-2 h-2 bg-brand-orange inline-block"></span>
-                        TASK 1: INSTANT MENU SYSTEM
-                    </div>
                     <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
                         THE SEVEN <span class="text-brand-orange">POWER MENU</span>
                     </h2>
                 </div>
 
-                <!-- Search & Filters -->
-                <div class="flex flex-wrap items-center gap-2">
-                    <div class="relative min-w-[200px]">
-                        <input type="text" id="menuSearchInput" oninput="filterMenu()" placeholder="Search wings, burgers..." class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm px-3 py-2 pl-9 focus:outline-none focus:border-brand-orange">
-                        <i class="fa-solid fa-magnifying-glass absolute left-3 top-2.5 text-gray-500 text-sm"></i>
-                    </div>
-                    <button onclick="filterSpicyOnly()" id="spicyBtn" class="bg-zinc-900 border border-zinc-700 text-gray-300 hover:text-white px-3 py-2 text-xs font-heading flex items-center gap-1">
-                        <i class="fa-solid fa-pepper-hot text-brand-red"></i> SPICY ONLY
-                    </button>
+                <!-- Search -->
+                <div class="relative md:min-w-[260px]">
+                    <label for="menuSearchInput" class="sr-only">Search the menu</label>
+                    <input type="search" id="menuSearchInput" oninput="renderMenuItems()" placeholder="Search wings, burgers, drinks..." class="w-full bg-zinc-900 border border-zinc-700 text-white text-base px-3 py-3 pl-10 focus:outline-none focus:border-brand-orange">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3 top-4 text-gray-500 text-sm" aria-hidden="true"></i>
                 </div>
             </div>
 
-            <!-- Category Pills -->
-            <div id="categoryContainer" class="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
-                <!-- Injected via JS -->
+            <!-- Today's special + happy hour (data/site.json) -->
+            <div id="todaySpecial" class="empty:hidden border-l-4 border-brand-orange bg-zinc-900/80 p-4 space-y-2"></div>
+
+            <!-- Category tabs -->
+            <div id="categoryContainer" role="tablist" aria-label="Menu sections" class="sticky top-0 z-20 bg-black/95 flex items-center gap-2 overflow-x-auto py-2 scrollbar-none"></div>
+
+            <!-- Menu rows -->
+            <div id="menuGrid" class="space-y-8"></div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+                <a href="tel:+19419798657" class="flex-1 min-h-[48px] flex items-center justify-center bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-lg px-4 skew-tag shadow-glow-orange"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2" aria-hidden="true"></i>CALL TO ORDER 941.979.8657</span></a>
+                <button type="button" onclick="document.getElementById('printedMenu').showModal()" class="flex-1 min-h-[48px] flex items-center justify-center bg-zinc-900 border border-zinc-700 text-gray-200 hover:border-brand-orange hover:text-brand-orange font-heading font-bold text-lg px-4 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-image mr-2" aria-hidden="true"></i>VIEW THE PRINTED MENU</span></button>
             </div>
 
-            <!-- Menu Grid -->
-            <div id="menuGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Menu items injected dynamically -->
-            </div>
-
-            <!-- Printed Menu Photos -->
-            <div class="flex flex-wrap items-center gap-3 text-xs text-gray-400 font-roboto">
-                <span class="font-heading font-bold text-sm text-gray-300 tracking-wide">VIEW THE PRINTED MENU:</span>
-                <a href="menu/menu-starters-wings-nachos-salads.jpg" target="_blank" rel="noopener" class="px-3 py-1.5 font-heading font-bold skew-tag border bg-zinc-900 text-gray-300 border-zinc-800 hover:border-brand-orange hover:text-brand-orange transition-all"><span class="skew-tag-inner"><i class="fa-solid fa-image mr-1.5"></i>STARTERS, WINGS, NACHOS &amp; SALADS</span></a>
-                <a href="menu/menu-burgers-handhelds-sides-entrees.png" target="_blank" rel="noopener" class="px-3 py-1.5 font-heading font-bold skew-tag border bg-zinc-900 text-gray-300 border-zinc-800 hover:border-brand-orange hover:text-brand-orange transition-all"><span class="skew-tag-inner"><i class="fa-solid fa-image mr-1.5"></i>BURGERS, HANDHELDS, ENTREES &amp; SIDES</span></a>
-            </div>
+            <dialog id="printedMenu" class="bg-zinc-950 border border-brand-orange p-0 w-[min(100%-1rem,900px)] max-h-[90vh] backdrop:bg-black/90">
+                <div class="sticky top-0 flex justify-between items-center bg-zinc-950 border-b border-zinc-800 p-3">
+                    <span class="font-heading font-bold text-white">PRINTED MENU</span>
+                    <button type="button" onclick="this.closest('dialog').close()" class="min-w-[44px] min-h-[44px] text-gray-300 hover:text-white text-xl" aria-label="Close printed menu"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+                </div>
+                <div class="p-3 space-y-3">
+                    <img src="menu/menu-starters-wings-nachos-salads.jpg" alt="Printed menu side 1: starters, wings, nachos and salads" class="w-full h-auto" loading="lazy">
+                    <img src="menu/menu-burgers-handhelds-sides-entrees.png" alt="Printed menu side 2: burgers, handhelds, entrees and sides" class="w-full h-auto" loading="lazy">
+                </div>
+            </dialog>
         </section>
 
         <!-- MODULE 2: EVENTS & SCHEDULE MODULE -->
         <section id="eventsModule" class="space-y-6 pt-6">
             <div class="border-b border-zinc-800 pb-4 flex flex-col md:flex-row md:items-end justify-between gap-4">
                 <div>
-                    <div class="text-brand-orange font-heading font-bold text-sm tracking-widest uppercase flex items-center gap-2">
-                        <span class="w-2 h-2 bg-brand-orange inline-block"></span>
-                        TASK 2: EVENTS & GAME DAY HUB
-                    </div>
                     <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
                         LIVE SPORTS <span class="text-brand-orange">& GAME DAY SCHEDULE</span>
                     </h2>
@@ -324,16 +297,16 @@
                         <span class="bg-brand-red text-white text-xs font-heading font-bold px-3 py-1 tracking-widest skew-tag">
                             <span class="skew-tag-inner">MAIN EVENT BROADCAST</span>
                         </span>
-                        <span class="text-gray-400 text-xs font-roboto"><i class="fa-solid fa-clock mr-1 text-brand-orange"></i> THIS SATURDAY @ 8:00 PM</span>
+                        <span class="text-gray-400 text-xs font-roboto"><i class="fa-solid fa-clock mr-1 text-brand-orange"></i> <span data-edit="mainEventWhen">THIS SATURDAY @ 8:00 PM</span></span>
                     </div>
 
                     <h3 class="text-3xl font-extrabold text-white tracking-wide">
-                         Tampa Bay Bucs vs. Atlanta Falcons <br>
-                        <span class="text-brand-orange font-normal text-xl">SUNDAY FOOTBALL TAKEOVER</span>
+                        <span data-edit="mainEventTitle">Tampa Bay Bucs vs. Atlanta Falcons</span> <br>
+                        <span data-edit="mainEventSubtitle" class="text-brand-orange font-normal text-xl">SUNDAY FOOTBALL TAKEOVER</span>
                     </h3>
 
-                    <p class="text-gray-300 text-sm leading-relaxed">
-                        Catch all the action with stadium audio turned UP! Specials include 90¢ wings during every game and $14 buckets.
+                    <p class="text-gray-300 text-sm leading-relaxed" data-edit="mainEventBlurb">
+                        Catch all the action with stadium audio turned UP! Football specials include 90¢ wings and $14 buckets.
                     </p>
 
                     <div class="grid grid-cols-2 gap-2 pt-2">
@@ -343,14 +316,12 @@
                         </div>
                         <div class="bg-black/60 p-2.5 text-center border border-zinc-800">
                             <div class="text-[10px] text-gray-400">FEATURED SPECIAL</div>
-                            <div class="text-xs font-heading font-bold text-brand-orange">90¢ WINGS</div>
+                            <div class="text-xs font-heading font-bold text-brand-orange" data-edit="mainEventSpecial">90¢ WINGS</div>
                         </div>
                     </div>
 
                     <div class="pt-2 flex items-center justify-between">
-                        <a href="tel:+19419798657" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold text-sm px-5 py-2.5 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL FOR A TABLE 941.979.8657</span></a>
-                        <span class="text-xs text-gray-400 italic">No cover charge • First come / Reserved booths</span>
-                    </div>
+                        <a href="tel:+19419798657" class="bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold text-sm px-5 py-2.5 skew-tag"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL FOR A TABLE 941.979.8657</span></a>                    </div>
                 </div>
 
                 <!-- Upcoming Schedule List -->
@@ -367,171 +338,82 @@
             </div>
         </section>
 
-        <!-- MODULE 4: PROMO ALERTS SYSTEM -->
-        <section id="alertsModule" class="space-y-6 pt-6">
-            <div class="border-b border-zinc-800 pb-4">
-                <div class="text-brand-orange font-heading font-bold text-sm tracking-widest uppercase flex items-center gap-2">
-                    <span class="w-2 h-2 bg-brand-orange inline-block"></span>
-                    TASK 3: BROADCAST PROMO ALERTS & COPY VAULT
-                </div>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">
-                    HIGH-OCTANE <span class="text-brand-orange">PROMO ALERTS ENGINE</span>
-                </h2>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                <!-- Alert Broadcast Simulator -->
-                <div class="glass-card p-6 space-y-4 border-l-4 border-brand-orange">
-                    <h3 class="font-heading text-2xl font-bold text-white flex items-center justify-between">
-                        <span>SIMULATE LIVE PUSH</span>
-                        <i class="fa-solid fa-tower-cell text-brand-orange"></i>
-                    </h3>
-
-                    <p class="text-xs text-gray-300">
-                        Test how our aggressive, sports-broadcast voice alerts render on customer mobile screens in real-time.
-                    </p>
-
-                    <div class="space-y-3">
-                        <div>
-                            <label class="block text-xs font-heading text-gray-400 mb-1">SELECT PROMO CAMPAIGN TYPE</label>
-                            <select id="promoPresetSelect" onchange="loadPresetPromo()" class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2 focus:outline-none focus:border-brand-orange">
-                                <option value="nfl">🏈 NFL Sunday Game Day Blast</option>
-                                <option value="happyhour">🍺 Heavy Hitter Happy Hour Rush</option>
-                            </select>
-                        </div>
-
-                        <div>
-                            <label class="block text-xs font-heading text-gray-400 mb-1">ALERT HEADLINE</label>
-                            <input type="text" id="alertHeadlineInput" class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2 focus:outline-none focus:border-brand-orange" value="⚡ ALL-IN SATURDAY: 90¢ WINGS AT KICKOFF!">
-                        </div>
-
-                        <div>
-                            <label class="block text-xs font-heading text-gray-400 mb-1">ALERT BODY COPY</label>
-                            <textarea id="alertBodyInput" rows="3" class="w-full bg-zinc-900 border border-zinc-700 text-white text-sm p-2 focus:outline-none focus:border-brand-orange">10 HD Screens. Cold Pitchers. Wings.</textarea>
-                        </div>
-
-                        <button onclick="triggerSimulatedPushAlert()" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-base py-3 skew-tag shadow-glow-orange">
-                            <span class="skew-tag-inner"><i class="fa-solid fa-paper-plane mr-2"></i>BROADCAST LIVE ALERT BANNER</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- High-Energy Promotional Copy Vault -->
-                <div class="lg:col-span-2 glass-card p-6 space-y-4">
-                    <h3 class="font-heading text-2xl font-bold text-white border-b border-zinc-800 pb-2">
-                        BRAND PROMOTIONAL COPY <span class="text-brand-orange">LIBRARY</span>
-                    </h3>
-
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                        <!-- Copy Box 1 -->
-                        <div class="bg-black/80 border border-zinc-800 p-4 space-y-2 relative group">
-                            <div class="flex items-center justify-between">
-                                <span class="bg-brand-red text-white text-[10px] font-heading font-bold px-2 py-0.5">SMS CAMPAIGN</span>
-                                <button onclick="copyPromoText(this)" class="text-xs text-brand-orange hover:underline font-heading"><i class="fa-solid fa-copy mr-1"></i>COPY</button>
-                            </div>
-                            <div class="font-heading text-lg font-bold text-white">🏈 GAME DAY TOUCHDOWN BLAST</div>
-                            <p class="text-xs text-gray-300 font-mono leading-relaxed bg-zinc-900 p-2 border border-zinc-800">
-                                "NO CHEAP SEATS HERE! Catch every Bucs & Fins drive on 10 HD 4K screens at SEVEN. 90¢ wings during every game and $14 buckets. 1100 El Jobean Rd Unit 128."
-                            </p>
-                        </div>
-
-                        <!-- Copy Box 4 -->
-                        <div class="bg-black/80 border border-zinc-800 p-4 space-y-2 relative group">
-                            <div class="flex items-center justify-between">
-                                <span class="bg-green-600 text-white text-[10px] font-heading font-bold px-2 py-0.5">HAPPY HOUR</span>
-                                <button onclick="copyPromoText(this)" class="text-xs text-brand-orange hover:underline font-heading"><i class="fa-solid fa-copy mr-1"></i>COPY</button>
-                            </div>
-                            <div class="font-heading text-lg font-bold text-white">🍺 DAILY POWER HOUR (2-6PM)</div>
-                            <p class="text-xs text-gray-300 font-mono leading-relaxed bg-zinc-900 p-2 border border-zinc-800">
-                                "CLOCK OUT & SMASH IN. $1 off drafts, $1 off wells, $3 off buckets, and $8 Bang Bang Shrimp appetizers every day from 2 to 6 PM. Port Charlotte's hardest working happy hour."
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
-
-    <!-- MODAL 1: SHOPPING CART MODAL -->
-    <div id="cartModal" class="fixed inset-0 bg-black/90 z-50 hidden flex items-center justify-center p-4 backdrop-blur-md">
-        <div class="bg-zinc-950 border border-brand-orange max-w-lg w-full p-6 relative space-y-4 shadow-glow-orange max-h-[90vh] overflow-y-auto">
-            <button onclick="closeCartModal()" class="absolute right-4 top-4 text-gray-400 hover:text-white text-xl">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <h3 class="font-heading text-3xl font-extrabold text-white border-b border-zinc-800 pb-2">
-                YOUR GAME DAY <span class="text-brand-orange">ORDER</span>
-            </h3>
-
-            <!-- Cart Items Container -->
-            <div id="cartItemsList" class="space-y-3 min-h-[120px]">
-                <!-- Injected JS -->
-            </div>
-
-            <!-- Pricing Summary -->
-            <div class="border-t border-zinc-800 pt-3 space-y-1.5 text-sm">
-                <div class="flex justify-between text-gray-400">
-                    <span>Subtotal</span>
-                    <span id="cartSubtotal" class="text-white font-mono">$0.00</span>
-                </div>
-                <div class="flex justify-between text-gray-400">
-                    <span>FL Sales Tax (7%)</span>
-                    <span id="cartTax" class="text-white font-mono">$0.00</span>
-                </div>
-                <div class="flex justify-between text-lg font-heading font-bold text-white border-t border-zinc-800 pt-2">
-                    <span>ESTIMATED TOTAL</span>
-                    <span id="cartTotal" class="text-brand-orange font-mono">$0.00</span>
-                </div>
-            </div>
-
-            <a href="tel:+19419798657" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-extrabold text-lg py-3 skew-tag shadow-glow-orange block text-center"><span class="skew-tag-inner"><i class="fa-solid fa-phone mr-2"></i>CALL TO ORDER 941.979.8657</span></a>
-        </div>
-    </div>
-
-    <!-- PUSH ALERT BANNER OVERLAY SIMULATOR -->
-    <div id="simulatedPushBanner" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 max-w-md w-11/12 bg-zinc-900 border-2 border-brand-orange p-4 shadow-2xl transition-all transform -translate-y-32 opacity-0 pointer-events-none">
-        <div class="flex items-start gap-3">
-            <div class="bg-brand-orange text-black p-2 text-xl">
-                <i class="fa-solid fa-bell"></i>
-            </div>
-            <div class="space-y-1 flex-1">
-                <div class="flex items-center justify-between">
-                    <span class="text-[10px] font-heading text-brand-orange uppercase">Seven GRILL Sports Bar ALERT</span>
-                    <span class="text-[10px] text-gray-500">JUST NOW</span>
-                </div>
-                <div id="simHeadline" class="font-heading font-bold text-white text-sm">⚡ ALL-IN SATURDAY SPECIAL</div>
-                <div id="simBody" class="text-xs text-gray-300">10 HD Screens. Cold Pitchers. Wings.</div>
-            </div>
-            <button onclick="hideSimulatedPushAlert()" class="text-gray-500 hover:text-white"><i class="fa-solid fa-xmark"></i></button>
-        </div>
-    </div>
 
     <script>
         /* ==========================================================================
            STATE MANAGEMENT & DATA STORE
            ========================================================================== */
         
-        // Cart State
-        let cart = [];
-
-        // Menu data lives in data/menu.json (edited from the /manager page)
-        let menuCategories = ['ALL'];
+        // Menu data lives in data/menu.json; tabs group categories, any other category gets its own tab
+        const MENU_TABS = { HANDHELDS: ['BURGERS', 'HANDHELDS'], BAR: ['COCKTAILS', 'DRAFT', 'BOTTLE', 'CANS'] };
+        let menuTabs = [];
         let menuItems = [];
+        let activeTab = 'STARTERS';
 
         function loadMenuData() {
             return fetch('data/menu.json', { cache: 'no-cache' })
                 .then(r => { if (!r.ok) throw new Error('menu ' + r.status); return r.json(); })
-                .then(d => { menuCategories = ['ALL'].concat(d.categories || []); menuItems = d.items || []; })
+                .then(d => {
+                    menuItems = (d.items || []).filter(i => !i.hidden);
+                    const tabs = new Map();
+                    (d.categories || []).forEach(c => {
+                        const tab = Object.keys(MENU_TABS).find(t => MENU_TABS[t].includes(c)) || c;
+                        tabs.set(tab, (tabs.get(tab) || []).concat(c));
+                    });
+                    menuTabs = [...tabs];
+                    if (!tabs.has(activeTab) && menuTabs.length) activeTab = menuTabs[0][0];
+                })
                 .catch(err => { console.error('Could not load menu', err); });
         }
 
-        // Events List
+        const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+        const setText = (key, val) => { const el = document.querySelector(`[data-edit="${key}"]`); if (el && val) el.textContent = val; };
+        const et = (iso, opts) => new Date(iso).toLocaleString('en-US', { timeZone: 'America/New_York', ...opts }).toUpperCase();
+
+        // Editable text lives in data/site.json; the HTML wording is the fallback
+        function loadSiteData() {
+            return fetch('data/site.json', { cache: 'no-cache' })
+                .then(r => { if (!r.ok) throw new Error('site ' + r.status); return r.json(); })
+                .then(d => {
+                    Object.entries(d.text || {}).forEach(([k, v]) => setText(k, v));
+                    if (Array.isArray(d.events)) eventsList = d.events;
+                    renderTodaySpecial(d.specials || {}, d.happyHour);
+                    return fetch('data/games.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []);
+                })
+                .then(useGames)
+                .catch(err => { console.error('Could not load site text', err); });
+        }
+
+        // data/games.json is refreshed every 3 hours by .github/workflows/games.yml
+        function useGames(games) {
+            const cutoff = Date.now() - 5 * 3600e3;
+            const upcoming = (games || []).filter(g => Date.parse(g.date) > cutoff);
+            if (!upcoming.length) return;
+            const isFootball = g => ['NFL', 'NCAAF'].includes(g.league);
+            // Main box matches the football specials text
+            const next = upcoming.find(isFootball) || upcoming[0];
+            setText('mainEventWhen', `${et(next.date, { weekday: 'short', month: 'short', day: 'numeric' })} @ ${et(next.date, { hour: 'numeric', minute: '2-digit' })}`);
+            setText('mainEventTitle', next.title);
+            setText('mainEventSubtitle', next.league);
+            // Manager rows stay pinned on top; then up to 2 games a day, football picked first
+            const perDay = {};
+            const picked = [...upcoming].sort((a, b) => isFootball(b) - isFootball(a))
+                .filter(g => { const d = et(g.date, { month: 'numeric', day: 'numeric' }); perDay[d] = (perDay[d] || 0) + 1; return perDay[d] <= 2; })
+                .sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
+            eventsList = eventsList.concat(picked.map(g => ({
+                day: `${et(g.date, { weekday: 'short' })} ${et(g.date, { month: 'numeric', day: 'numeric' })}`,
+                title: g.short,
+                league: g.league,
+                time: et(g.date, { hour: 'numeric', minute: '2-digit' })
+            })));
+        }
+
+        // Events List (fallback when data/site.json can't load)
         let eventsList = [
             { day: 'SAT', title: 'COLLEGE FOOTBALL DAY', desc: '90¢ Wings & $14 Buckets', time: 'ALL DAY' },
-            { day: 'SUN', title: 'NFL SUNDAY TICKET', desc: 'Every game, every play broadcast live', time: '1:00 PM' }
+            { day: 'SUN', title: 'NFL SUNDAY TICKET', desc: '', time: '1:00 PM' }
         ];
-
-        let activeCategory = 'ALL';
 
         /* ==========================================================================
            INITIALIZATION & RENDERING
@@ -540,200 +422,90 @@
         window.onload = function() {
             initCanvasEmbers();
             loadMenuData().then(() => { renderCategoryTabs(); renderMenuItems(); });
-            renderEventsList();
+            loadSiteData().then(renderEventsList);
             startCountdownTimer();
         };
 
-        // Render Category Filter Buttons
+        // Today's special by weekday (Eastern time), happy hour line under it
+        function renderTodaySpecial(specials, happyHour) {
+            const day = new Date().toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long' });
+            const s = specials[day];
+            document.getElementById('todaySpecial').innerHTML = `
+                <div class="font-heading font-bold text-sm tracking-widest text-brand-orange">TODAY'S SPECIAL</div>
+                ${s ? `<div class="flex items-baseline justify-between gap-3">
+                    <span class="font-heading font-extrabold text-2xl text-white">${esc(s.title)}</span>
+                    <span class="font-heading font-extrabold text-2xl text-[#FFB800] whitespace-nowrap">${esc(s.price)}</span>
+                </div>
+                <p class="text-base text-gray-300 font-roboto">${esc(s.desc)}</p>` : ''}
+                ${happyHour ? `<p class="text-base text-gray-200 font-roboto">${esc(happyHour)}</p>` : ''}`;
+        }
+
         function renderCategoryTabs() {
-            const container = document.getElementById('categoryContainer');
-            container.innerHTML = menuCategories.map(cat => `
-                <button onclick="setCategory('${cat}')" class="px-4 py-1.5 text-xs font-heading font-bold skew-tag border ${activeCategory === cat ? 'bg-brand-orange text-black border-brand-orange' : 'bg-zinc-900 text-gray-300 border-zinc-800 hover:border-zinc-600'} transition-all">
-                    <span class="skew-tag-inner">${cat}</span>
+            document.getElementById('categoryContainer').innerHTML = menuTabs.map(([tab]) => `
+                <button type="button" role="tab" aria-selected="${tab === activeTab}" onclick="setCategory('${esc(tab)}')" class="shrink-0 min-h-[44px] px-4 text-sm font-heading font-bold skew-tag border ${tab === activeTab ? 'bg-brand-orange text-black border-brand-orange' : 'bg-zinc-900 text-gray-300 border-zinc-800 hover:border-zinc-600'} transition-all">
+                    <span class="skew-tag-inner">${esc(tab)}</span>
                 </button>
             `).join('');
         }
 
-        function setCategory(cat) {
-            activeCategory = cat;
+        function setCategory(tab) {
+            activeTab = tab;
+            document.getElementById('menuSearchInput').value = '';
             renderCategoryTabs();
             renderMenuItems();
         }
 
-        // Render Menu Items
+        // Text rows grouped by category; while searching, every tab is searched
         function renderMenuItems() {
             const grid = document.getElementById('menuGrid');
-            const searchVal = document.getElementById('menuSearchInput').value.toLowerCase();
-
-            let filtered = menuItems.filter(item => {
-                const matchesCat = activeCategory === 'ALL' || item.category === activeCategory;
-                const matchesSearch = item.name.toLowerCase().includes(searchVal) || item.description.toLowerCase().includes(searchVal);
-                return matchesCat && matchesSearch;
-            });
-
-            if (filtered.length === 0) {
-                grid.innerHTML = `<div class="col-span-full text-center py-12 text-gray-500 font-heading text-lg">NO MENU ITEMS FOUND MATCHING SELECTION</div>`;
-                return;
-            }
-
-            grid.innerHTML = filtered.map(item => `
-                <div class="glass-card p-4 space-y-3 relative group transition-all duration-300 hover:border-brand-orange/60">
-                    <div class="relative h-44 overflow-hidden bg-zinc-900 border border-zinc-800">
-                        <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='https://placehold.co/400x250/181818/FF6B00?text=SEVEN+GRILL'">
-                        ${item.popular ? `<span class="absolute top-2 left-2 bg-brand-orange text-black font-heading font-bold text-[10px] px-2 py-0.5 skew-tag"><span class="skew-tag-inner">POPULAR</span></span>` : ''}
-                        ${item.spicy ? `<span class="absolute top-2 right-2 bg-brand-red text-white text-[10px] px-2 py-0.5"><i class="fa-solid fa-pepper-hot"></i> SPICY</span>` : ''}
-                    </div>
-
-                    <div class="space-y-1">
-                        <div class="flex items-start justify-between gap-2">
-                            <h3 class="font-heading font-extrabold text-xl text-white tracking-wide leading-tight">
-                                ${item.name}
-                            </h3>
-                            <span class="font-heading font-extrabold text-xl text-brand-orange font-mono">
-                                $${item.price.toFixed(2)}
-                            </span>
-                        </div>
-                        <p class="text-xs text-gray-300 leading-relaxed font-roboto">${item.description}</p>
-                    </div>
-
-                    <div class="pt-2 flex items-center justify-between">
-                        <button onclick="addToCart('${item.id}')" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-black font-heading font-bold text-sm py-2 skew-tag transition-all shadow-glow-orange">
-                            <span class="skew-tag-inner"><i class="fa-solid fa-plus mr-1.5"></i>ADD TO ORDER</span>
-                        </button>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        // Filter Menu Engine Functions
-        function filterMenu() {
-            renderMenuItems();
-        }
-
-        function filterSpicyOnly() {
-            const btn = document.getElementById('spicyBtn');
-            btn.classList.toggle('bg-brand-red');
-            btn.classList.toggle('text-white');
-            
-            if(btn.classList.contains('bg-brand-red')) {
-                const filtered = menuItems.filter(i => i.spicy);
-                renderFilteredItems(filtered);
-            } else {
-                renderMenuItems();
-            }
-        }
-
-        function renderFilteredItems(items) {
-            const grid = document.getElementById('menuGrid');
-            grid.innerHTML = items.map(item => `
-                <div class="glass-card p-4 space-y-3">
-                    <h3 class="font-heading font-bold text-xl text-white">${item.name}</h3>
-                    <p class="text-xs text-gray-300">${item.description}</p>
-                    <div class="text-brand-orange font-mono font-bold">$${item.price.toFixed(2)}</div>
-                    <button onclick="addToCart('${item.id}')" class="w-full bg-brand-orange text-black font-heading font-bold py-1.5">ADD TO ORDER</button>
-                </div>
-            `).join('');
-        }
-
-        /* ==========================================================================
-           SHOPPING CART LOGIC
-           ========================================================================== */
-
-        function addToCart(itemId) {
-            const item = menuItems.find(i => i.id === itemId);
-            if (!item) return;
-
-            const existing = cart.find(c => c.id === itemId);
-            if (existing) {
-                existing.qty += 1;
-            } else {
-                cart.push({ ...item, qty: 1 });
-            }
-
-            updateCartUI();
-            
-            // Trigger audio blip if available
-            playBeepSound();
-        }
-
-        function updateCartUI() {
-            const cartCount = document.getElementById('cartCount');
-            const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
-            cartCount.innerText = totalQty;
-
-            renderCartModalList();
-        }
-
-        function renderCartModalList() {
-            const container = document.getElementById('cartItemsList');
-            if (cart.length === 0) {
-                container.innerHTML = `<div class="text-center py-8 text-gray-500 font-heading">YOUR GAME DAY ORDER IS EMPTY</div>`;
-                document.getElementById('cartSubtotal').innerText = '$0.00';
-                document.getElementById('cartTax').innerText = '$0.00';
-                document.getElementById('cartTotal').innerText = '$0.00';
-                return;
-            }
-
-            let subtotal = 0;
-            container.innerHTML = cart.map(item => {
-                const itemSub = item.price * item.qty;
-                subtotal += itemSub;
-                return `
-                    <div class="bg-zinc-900 p-3 border border-zinc-800 flex items-center justify-between">
-                        <div>
-                            <div class="font-heading font-bold text-white text-sm">${item.name}</div>
-                            <div class="text-xs text-brand-orange font-mono">$${item.price.toFixed(2)} x ${item.qty} = $${itemSub.toFixed(2)}</div>
-                        </div>
-                        <div class="flex items-center gap-2">
-                            <button onclick="changeQty('${item.id}', -1)" class="w-6 h-6 bg-zinc-800 text-white font-bold text-xs flex items-center justify-center">-</button>
-                            <span class="text-xs font-mono text-white">${item.qty}</span>
-                            <button onclick="changeQty('${item.id}', 1)" class="w-6 h-6 bg-zinc-800 text-white font-bold text-xs flex items-center justify-center">+</button>
-                        </div>
-                    </div>
-                `;
+            const q = document.getElementById('menuSearchInput').value.trim().toLowerCase();
+            const cats = q ? menuTabs.flatMap(([, c]) => c) : ((menuTabs.find(([t]) => t === activeTab) || [])[1] || []);
+            const html = cats.map(cat => {
+                const rows = menuItems.filter(i => i.category === cat && (!q || `${i.name} ${i.description}`.toLowerCase().includes(q)));
+                if (!rows.length) return '';
+                return `<div>
+                    <h3 class="font-heading font-extrabold text-xl text-brand-orange tracking-wide border-b border-zinc-800 pb-1 mb-2">${esc(cat)}</h3>
+                    <ul class="divide-y divide-zinc-800/70">${rows.map(item => `
+                        <li class="py-3 ${item.soldOut ? 'opacity-60' : ''}">
+                            <div class="flex items-baseline justify-between gap-3">
+                                <span class="font-heading font-bold text-lg text-white">${esc(item.name)}
+                                    ${item.popular ? `<span class="ml-1 align-middle bg-brand-orange text-black text-xs px-1.5 py-0.5">POPULAR</span>` : ''}
+                                    ${item.spicy ? `<span class="ml-1 align-middle bg-brand-red text-white text-xs px-1.5 py-0.5">SPICY</span>` : ''}
+                                    ${item.soldOut ? `<span class="ml-1 align-middle bg-zinc-700 text-white text-xs px-1.5 py-0.5">SOLD OUT</span>` : ''}
+                                </span>
+                                <span class="font-heading font-bold text-lg text-brand-orange whitespace-nowrap">$${Number(item.price).toFixed(2)}</span>
+                            </div>
+                            ${item.description ? `<p class="text-base md:text-sm text-gray-300 font-roboto leading-snug">${esc(item.description)}</p>` : ''}
+                        </li>`).join('')}
+                    </ul>
+                </div>`;
             }).join('');
-
-            const tax = subtotal * 0.07;
-            const total = subtotal + tax;
-
-            document.getElementById('cartSubtotal').innerText = `$${subtotal.toFixed(2)}`;
-            document.getElementById('cartTax').innerText = `$${tax.toFixed(2)}`;
-            document.getElementById('cartTotal').innerText = `$${total.toFixed(2)}`;
-        }
-
-        function changeQty(id, delta) {
-            const item = cart.find(c => c.id === id);
-            if (!item) return;
-            item.qty += delta;
-            if (item.qty <= 0) {
-                cart = cart.filter(c => c.id !== id);
-            }
-            updateCartUI();
-        }
-
-        function openCartModal() {
-            renderCartModalList();
-            document.getElementById('cartModal').classList.remove('hidden');
-        }
-
-        function closeCartModal() {
-            document.getElementById('cartModal').classList.add('hidden');
+            grid.innerHTML = html || `<div class="text-center py-12 text-gray-400 font-heading text-lg">NOTHING ON THE MENU MATCHES THAT</div>`;
         }
 
         /* ==========================================================================
-           TASK 2: EVENTS LOGIC
+           EVENTS LOGIC
            ========================================================================== */
+
+        // Plain color tags, no league logos (trademarks)
+        const LEAGUE_TAG = {
+            'NFL': 'bg-[#013369] text-white',
+            'NBA': 'bg-[#C9082A] text-white',
+            'NHL': 'bg-[#A2AAAD] text-black',
+            'MLB': 'bg-[#1D4ED8] text-white',
+            'NCAAF': 'bg-[#2E7D32] text-white'
+        };
 
         function renderEventsList() {
             const container = document.getElementById('eventsList');
             container.innerHTML = eventsList.map(ev => `
                 <div class="bg-black/80 border-l-2 border-brand-orange p-3 flex items-center justify-between text-xs">
                     <div>
-                        <span class="bg-brand-orange text-black font-heading font-bold px-1.5 py-0.5 text-[10px] mr-2">${ev.day}</span>
-                        <span class="font-heading font-bold text-white text-sm">${ev.title}</span>
-                        <div class="text-gray-400 font-roboto">${ev.desc}</div>
+                        <span class="bg-brand-orange text-black font-heading font-bold px-1.5 py-0.5 text-[10px] mr-2">${esc(ev.day)}</span>
+                        <span class="font-heading font-bold text-white text-sm">${esc(ev.title)}</span>
+                        ${ev.league ? `<span class="inline-block mt-1 px-1.5 py-0.5 text-xs font-heading font-bold tracking-wider ${LEAGUE_TAG[ev.league] || 'bg-zinc-700 text-white'}">${esc(ev.league)}</span>` : `<div class="text-gray-400 font-roboto">${esc(ev.desc)}</div>`}
                     </div>
-                    <div class="font-mono text-brand-orange font-bold">${ev.time}</div>
+                    <div class="font-mono text-brand-orange font-bold">${esc(ev.time)}</div>
                 </div>
             `).join('');
         }
@@ -753,142 +525,6 @@
                     countBox.innerText = `${String(days).padStart(2, '0')}d : ${String(hours).padStart(2, '0')}h : ${String(mins).padStart(2, '0')}m`;
                 }
             }, 1000);
-        }
-
-        /* ==========================================================================
-           TASK 3: PROMO ALERTS SYSTEM LOGIC
-           ========================================================================== */
-
-        const presetPromos = {
-            nfl: {
-                headline: "🏈 TOUCHDOWN DEALS AT KICKOFF!",
-                body: "10 HD Screens. 90¢ wings during every game + $14 buckets."
-            },
-            happyhour: {
-                headline: "🍺 HEAVY HITTER HAPPY HOUR (2-6PM)",
-                body: "$1 off drafts, $1 off wells, $3 off buckets, and $8 Bang Bang Shrimp. Port Charlotte's hardest working happy hour."
-            }
-        };
-
-        function loadPresetPromo() {
-            const type = document.getElementById('promoPresetSelect').value;
-            const preset = presetPromos[type];
-            if (preset) {
-                document.getElementById('alertHeadlineInput').value = preset.headline;
-                document.getElementById('alertBodyInput').value = preset.body;
-            }
-        }
-
-        function triggerSimulatedPushAlert() {
-            const headline = document.getElementById('alertHeadlineInput').value;
-            const body = document.getElementById('alertBodyInput').value;
-
-            document.getElementById('simHeadline').innerText = headline;
-            document.getElementById('simBody').innerText = body;
-
-            const banner = document.getElementById('simulatedPushBanner');
-            banner.classList.remove('-translate-y-32', 'opacity-0', 'pointer-events-none');
-            banner.classList.add('translate-y-0', 'opacity-100');
-
-            // Sound effect
-            playBeepSound();
-
-            setTimeout(() => {
-                hideSimulatedPushAlert();
-            }, 6000);
-        }
-
-        function hideSimulatedPushAlert() {
-            const banner = document.getElementById('simulatedPushBanner');
-            banner.classList.add('-translate-y-32', 'opacity-0', 'pointer-events-none');
-            banner.classList.remove('translate-y-0', 'opacity-100');
-        }
-
-        function copyPromoText(btn) {
-            const text = btn.parentElement.nextElementSibling.nextElementSibling.innerText;
-            navigator.clipboard ? navigator.clipboard.writeText(text) : document.execCommand('copy');
-            btn.innerText = 'COPIED!';
-            setTimeout(() => btn.innerText = 'COPY', 2000);
-        }
-
-        /* ==========================================================================
-           BBQ SIZZLE CANVAS & WEB AUDIO SYNTHESIZER
-           ========================================================================== */
-
-        let audioCtx = null;
-        let sizzleGainNode = null;
-        let isAudioPlaying = false;
-
-        function toggleSizzleAudio() {
-            const icon = document.getElementById('audioIcon');
-            const text = document.getElementById('audioText');
-
-            if (!isAudioPlaying) {
-                startSizzleSynthesizer();
-                isAudioPlaying = true;
-                icon.className = "fa-solid fa-volume-high text-brand-orange animate-pulse";
-                text.innerText = "GRILL SIZZLE [ON]";
-            } else {
-                stopSizzleSynthesizer();
-                isAudioPlaying = false;
-                icon.className = "fa-solid fa-volume-xmark text-brand-orange";
-                text.innerText = "GRILL SIZZLE [OFF]";
-            }
-        }
-
-        function startSizzleSynthesizer() {
-            if (!audioCtx) {
-                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-            }
-
-            // Create procedural sizzle using filtered pink noise and random pops
-            const bufferSize = audioCtx.sampleRate * 2;
-            const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
-            const output = noiseBuffer.getChannelData(0);
-
-            for (let i = 0; i < bufferSize; i++) {
-                output[i] = Math.random() * 2 - 1;
-            }
-
-            const whiteNoise = audioCtx.createBufferSource();
-            whiteNoise.buffer = noiseBuffer;
-            whiteNoise.loop = true;
-
-            // High pass filter for sizzle frequency
-            const sizzleFilter = audioCtx.createBiquadFilter();
-            sizzleFilter.type = 'highpass';
-            sizzleFilter.frequency.value = 2500;
-
-            sizzleGainNode = audioCtx.createGain();
-            sizzleGainNode.gain.value = 0.08; // subtle ambient sizzle
-
-            whiteNoise.connect(sizzleFilter);
-            sizzleFilter.connect(sizzleGainNode);
-            sizzleGainNode.connect(audioCtx.destination);
-
-            whiteNoise.start();
-        }
-
-        function stopSizzleSynthesizer() {
-            if (sizzleGainNode) {
-                sizzleGainNode.gain.setTargetAtTime(0, audioCtx.currentTime, 0.1);
-            }
-        }
-
-        function playBeepSound() {
-            try {
-                if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-                const osc = audioCtx.createOscillator();
-                const gain = audioCtx.createGain();
-                osc.type = 'sine';
-                osc.frequency.setValueAtTime(880, audioCtx.currentTime);
-                gain.gain.setValueAtTime(0.1, audioCtx.currentTime);
-                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.15);
-                osc.connect(gain);
-                gain.connect(audioCtx.destination);
-                osc.start();
-                osc.stop(audioCtx.currentTime + 0.15);
-            } catch(e){}
         }
 
         /* Canvas Particle Embers */

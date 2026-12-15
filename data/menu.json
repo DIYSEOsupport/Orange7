@@ -2,7 +2,6 @@
   "categories": [
     "STARTERS",
     "WINGS",
-    "NACHOS",
     "SALADS",
     "BURGERS",
     "HANDHELDS",
@@ -206,7 +205,7 @@
     },
     {
       "id": "nacho-1",
-      "category": "NACHOS",
+      "category": "STARTERS",
       "name": "NACHOS",
       "price": 16,
       "description": "Beef, chili, chicken or BBQ pork on tortilla chips or house chips. Topped with lettuce, tomatoes, onions, jalapeños and queso. Served with sour cream & salsa.",
@@ -507,9 +506,9 @@
     {
       "id": "side-1",
       "category": "SIDES",
-      "name": "REGULAR SIDE",
+      "name": "FRENCH FRIES",
       "price": 4,
-      "description": "French fries, house chips, coleslaw or broccoli.",
+      "description": "Regular side",
       "spicy": false,
       "popular": false,
       "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
@@ -517,9 +516,89 @@
     {
       "id": "side-2",
       "category": "SIDES",
-      "name": "PREMIUM SIDE",
+      "name": "HOUSE CHIPS",
+      "price": 4,
+      "description": "Regular side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-3",
+      "category": "SIDES",
+      "name": "COLESLAW",
+      "price": 4,
+      "description": "Regular side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-4",
+      "category": "SIDES",
+      "name": "BROCCOLI",
+      "price": 4,
+      "description": "Regular side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-5",
+      "category": "SIDES",
+      "name": "ONION STRINGS",
       "price": 6,
-      "description": "Onion strings, sweet potato fries, mac & cheese, mashed potatoes, house salad or Caesar salad.",
+      "description": "Premium side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-6",
+      "category": "SIDES",
+      "name": "SWEET POTATO FRIES",
+      "price": 6,
+      "description": "Premium side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-7",
+      "category": "SIDES",
+      "name": "MAC & CHEESE",
+      "price": 6,
+      "description": "Premium side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-8",
+      "category": "SIDES",
+      "name": "MASHED POTATOES",
+      "price": 6,
+      "description": "Premium side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-9",
+      "category": "SIDES",
+      "name": "HOUSE SALAD",
+      "price": 6,
+      "description": "Premium side",
+      "spicy": false,
+      "popular": false,
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+    },
+    {
+      "id": "side-10",
+      "category": "SIDES",
+      "name": "CAESAR SALAD",
+      "price": 6,
+      "description": "Premium side",
       "spicy": false,
       "popular": false,
       "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"

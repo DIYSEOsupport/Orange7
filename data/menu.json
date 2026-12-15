@@ -17,7 +17,7 @@
       "id": "app-1",
       "category": "STARTERS",
       "name": "CALAMARI",
-      "price": 14,
+      "price": 15,
       "description": "Drizzled in Thai chili, topped with peanuts.",
       "spicy": false,
       "popular": false,
@@ -27,7 +27,7 @@
       "id": "app-2",
       "category": "STARTERS",
       "name": "CHIPS & SALSA",
-      "price": 9,
+      "price": 8,
       "description": "+2 spinach dip, +2 queso.",
       "spicy": false,
       "popular": false,
@@ -41,7 +41,8 @@
       "description": "Served with marinara.",
       "spicy": false,
       "popular": false,
-      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON"
+      "image": "https://placehold.co/400x250/181818/FF6B00?text=PHOTO+COMING+SOON",
+      "soldOut": true
     },
     {
       "id": "app-4",

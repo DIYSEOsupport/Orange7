@@ -11,7 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/test_update_games.py && python3 tools/update_games.py        env:
+      - run: python3 tools/test_update_games.py && python3 tools/update_games.py
+        env:
           PYTHONPATH: tools
       - name: Commit if the games changed
         run: |

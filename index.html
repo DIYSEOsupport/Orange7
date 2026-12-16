@@ -156,8 +156,8 @@
     <header class="sticky top-0 z-50 bg-black/95 border-b border-brand-orange/40 shadow-lg backdrop-blur-md">
         <!-- Live Alert Ticker -->
         <div style="background:#000" class="font-bold text-base uppercase tracking-wider py-1.5 border-b-2 border-brand-orange overflow-hidden relative z-10 flex items-center">
-            <div class="bg-brand-orange text-black px-3 py-0.5 font-heading text-sm skew-tag ml-2 flex items-center gap-1.5 z-20 shrink-0">
-                <span class="w-2 h-2 rounded-full bg-brand-red animate-ping inline-block"></span>
+            <div class="bg-brand-gold text-black px-3 py-0.5 font-heading text-sm skew-tag ml-2 flex items-center gap-1.5 z-20 shrink-0">
+                <span class="w-2 h-2 rounded-full bg-black animate-ping inline-block"></span>
                 <span class="skew-tag-inner font-extrabold tracking-widest">LIVE BROADCAST</span>
             </div>
             <div class="ticker-wrap pl-4">
@@ -181,10 +181,11 @@
                 </div>
             </div>
 
-            <button type="button" id="themeBtn" onclick="toggleTheme()" class="shrink-0 w-11 h-11 ml-auto border border-zinc-700 text-brand-orange text-lg" aria-label="Switch to light mode"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
-            <address class="not-italic text-right text-[11px] sm:text-sm leading-tight text-white font-heading uppercase tracking-wide shrink-0">
-                <a href="https://www.google.com/maps/search/?api=1&amp;query=1100+El+Jobean+Rd+Unit+128+Port+Charlotte+FL+33948" target="_blank" rel="noopener" class="block py-2 min-h-[44px] underline underline-offset-2 hover:text-brand-orange ">1100 El Jobean Rd Unit 128<br>Port Charlotte, FL 33948</a>
-                <a href="tel:+19419798657" class="inline-flex items-center min-h-[44px] skew-tag bg-brand-orange text-black font-bold text-sm sm:text-base px-3 shadow-glow-orange"><span class="inline-block skew-tag-inner">941.979.8657</span></a>
+            <button type="button" id="themeBtn" onclick="toggleTheme()" class="relative before:content-[''] before:absolute before:-inset-1 shrink-0 w-9 h-9 ml-auto border border-zinc-800 text-brand-orange/50 text-base" aria-label="Switch to light mode"><i class="fa-solid fa-sun" aria-hidden="true"></i></button>
+            <address class="not-italic text-right text-[13px] sm:text-lg leading-tight text-white font-heading uppercase tracking-wide shrink-0">
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=1100+El+Jobean+Rd+Unit+128+Port+Charlotte+FL+33948" target="_blank" rel="noopener" class="block py-2 min-h-[44px] underline underline-offset-2 hover:text-brand-orange "><span class="block whitespace-nowrap">1100 El Jobean Rd Unit 128</span><span class="block whitespace-nowrap">Port Charlotte, FL 33948</span></a>
+                <a href="tel:+19419798657" class="inline-flex items-center min-h-[44px] skew-tag bg-brand-orange text-black font-bold text-base sm:text-xl px-3 shadow-glow-orange"><span class="inline-block skew-tag-inner">941.979.8657</span></a>
+                <span id="openNow" class="block text-[11px] sm:text-sm text-gray-300 normal-case tracking-normal mt-1"></span>
             </address>
         </div>
 
@@ -203,7 +204,7 @@
                 <button onclick="navigateTo('photos')" id="nav-photos" hidden class="nav-tab shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-zinc-800 text-gray-300 hover:text-white hover:bg-zinc-700">
                     <span class="skew-tag-inner"><i class="fa-solid fa-camera mr-1.5" aria-hidden="true"></i>PHOTOS</span>
                 </button>
-                <button type="button" id="topDealBtn" hidden onclick="navigateTo('menu')" class="max-sm:hidden shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-red text-white hover:bg-red-700 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-fire mr-2" aria-hidden="true"></i><span id="topDeal"></span></span></button>
+                <button type="button" id="topDealBtn" hidden onclick="navigateTo('menu')" class="max-sm:hidden shrink-0 whitespace-nowrap px-2 sm:px-4 py-2 sm:py-1.5 min-h-[44px] text-[13px] sm:text-sm font-heading font-bold skew-tag bg-brand-gold text-black hover:bg-yellow-500 ml-auto"><span class="skew-tag-inner"><i class="fa-solid fa-fire mr-2" aria-hidden="true"></i><span id="topDeal"></span></span></button>
             </div>
         </nav>
     </header>
@@ -248,7 +249,7 @@
             <div id="todaySpecial" class="empty:hidden border-l-4 border-brand-orange bg-zinc-900/80 p-4 space-y-2"></div>
 
             <!-- Category tabs -->
-            <div id="categoryContainer" role="tablist" aria-label="Menu sections" class="sticky top-0 z-20 bg-black/95 flex items-center gap-2 overflow-x-auto py-2 scrollbar-none"></div>
+            <div id="categoryContainer" style="-webkit-mask-image:linear-gradient(to right,#000 88%,transparent);mask-image:linear-gradient(to right,#000 88%,transparent)" role="tablist" aria-label="Menu sections" class="sticky top-0 z-20 bg-black/95 flex items-center gap-2 overflow-x-auto py-2 scrollbar-none"></div>
 
             <!-- Menu rows -->
             <div id="menuGrid" class="space-y-8"></div>
@@ -428,6 +429,7 @@
         // Today's special by weekday (Eastern time), happy hour line under it
         function renderTodaySpecial(specials, happyHour) {
             const day = new Date().toLocaleDateString('en-US', { timeZone: 'America/New_York', weekday: 'long' });
+            { const d = new Date().getDay(); document.getElementById('openNow').textContent = 'Open today 11 AM to ' + (d === 5 || d === 6 ? '10' : '9') + ' PM'; }
             if (happyHour) document.getElementById('happyText').textContent = happyHour;
             const s = specials[day];
             if (s) {
@@ -472,15 +474,42 @@
                 // same description on every item (wings): show it once above the list, flavors spaced out
                 const shared = rows.length > 1 && rows.every(i => i.description === rows[0].description) ? rows[0].description : '';
                 const [lead, flavors] = shared.split(/\s*Flavors:\s*/);
-                // same "Served with one side" sentence on every item (burgers, handhelds): show it once, same words
-                const SIDE = /\s*(Served with one side:.*)$/;
-                const sides = rows.length > 1 && rows.every(i => SIDE.test(i.description || '')) && new Set(rows.map(i => i.description.match(SIDE)[1])).size === 1 ? rows[0].description.match(SIDE)[1] : '';
-                const desc = i => sides ? i.description.replace(SIDE, '') : i.description;
+                // text that ends every item the same way (burgers, handhelds, salads) is cut from the items and shown once, same words
+                const texts = new Map(rows.map(i => [i, i.description || '']));
+                const cut = re => {
+                    const m = rows.map(i => texts.get(i).match(re));
+                    if (rows.length < 2 || m.some(x => !x) || new Set(m.map(x => x[1])).size !== 1) return '';
+                    rows.forEach(i => texts.set(i, texts.get(i).replace(re, '')));
+                    return m[0][1];
+                };
+                const sides = cut(/\s*(Served with one side:.*)$/);
+                const protein = cut(/\s*Add (.+?\+\$\d+)\.\s*$/);
+                // salads: every dressing in one box; a salad with its own dressing keeps it in its text
+                const dressings = [];
+                if (cat === 'SALADS') rows.forEach(i => {
+                    const t = texts.get(i), c = t.match(/your choice of dressing:\s*([^.]*)\./);
+                    if (c) { dressings.push(...c[1].split(/,\s*|\s+or\s+/)); texts.set(i, t.replace(/:\s*[^.]*\./, '.')); return; }
+                    const f = t.match(/(?:,\s*with|\s+tossed in)\s+([^,.]+?)\s*\.?\s*$/);
+                    if (f) dressings.push(f[1]);
+                });
+                const dressingList = dressings.filter((d, n) => dressings.findIndex(x => x.toLowerCase() === d.toLowerCase()) === n);
+                const chips = list => `<ul class="flex flex-wrap gap-2">${list.map(f => `<li class="px-2.5 py-1 border border-zinc-700 bg-zinc-900/60 text-sm text-gray-200">${esc(f)}</li>`).join('')}</ul>`;
+                const box = (title, list) => `<div class="mb-3 p-3 border border-zinc-700 bg-zinc-900/60 space-y-2 font-roboto">${title ? `<p class="font-heading font-bold text-sm tracking-widest text-brand-orange">${esc(title)}</p>` : ''}${chips(list)}</div>`;
+                const desc = i => texts.get(i);
+                // sides: regular and premium listed apart, each price once
+                if (rows.length > 1 && rows.every(i => /^(regular|premium) side$/i.test(i.description || ''))) {
+                    const by = {};
+                    rows.forEach(i => (by[i.description] = by[i.description] || []).push(i));
+                    if (Object.values(by).every(g => new Set(g.map(i => i.price)).size === 1)) return `<div>
+                    <h3 class="font-heading font-extrabold text-xl text-brand-orange tracking-wide border-b border-zinc-800 pb-1 mb-3">${esc(cat)}</h3>
+                    ${Object.entries(by).map(([k, g]) => `<div class="mb-4"><p class="font-heading font-bold text-lg text-white mb-2">${esc(k.replace(/ side$/i, ' sides').toUpperCase())} <span class="text-brand-orange">${Number(g[0].price)}</span></p>${chips(g.map(i => i.name + (i.soldOut ? ' (SOLD OUT)' : '')))}</div>`).join('')}
+                </div>`;
+                }
                 // no prices in the whole section (cocktails): cards, name over the ingredients
                 if (rows.every(i => i.price == null || i.price === '')) return `<div>
                     <h3 class="font-heading font-extrabold text-xl text-brand-orange tracking-wide border-b border-zinc-800 pb-1 mb-3">${esc(cat)}</h3>
                     <ul class="grid sm:grid-cols-2 gap-3">${rows.map(item => `
-                        <li class="p-4 border border-zinc-800 border-t-4 border-t-brand-orange bg-zinc-900/60 ${item.soldOut ? 'opacity-60' : ''}">
+                        <li class="p-4 border border-zinc-800 border-t-4 border-t-brand-orange bg-zinc-900/60 ${item.soldOut ? 'opacity-75' : ''}">
                             <p class="font-heading font-extrabold text-xl text-white tracking-wide">${esc(item.name)}${item.soldOut ? ` <span class="ml-1 align-middle bg-zinc-700 text-white text-xs px-1.5 py-0.5">SOLD OUT</span>` : ''}</p>
                             ${item.description ? `<p class="mt-1 text-base text-gray-300 font-roboto leading-snug">${esc(item.description)}</p>` : ''}
                         </li>`).join('')}
@@ -488,14 +517,12 @@
                 </div>`;
                 return `<div>
                     <h3 class="font-heading font-extrabold text-xl text-brand-orange tracking-wide border-b border-zinc-800 pb-1 mb-2">${esc(cat)}</h3>
-                    ${shared ? `<div class="mb-4 space-y-2 font-roboto">
-                        <p class="text-base text-gray-200">${esc(lead)}</p>
-                        ${flavors ? `<div class="p-3 border border-zinc-700 bg-zinc-900/60 space-y-2"><p class="font-heading font-bold text-sm tracking-widest text-brand-orange">FLAVORS</p>
-                        <ul class="flex flex-wrap gap-2">${flavors.replace(/\.$/, '').split(/,\s*/).map(f => `<li class="px-2.5 py-1 border border-zinc-700 bg-zinc-900/60 text-sm text-gray-200">${esc(f)}</li>`).join('')}</ul></div>` : ''}
-                    </div>` : ''}
+                    ${shared ? `${lead ? box('', lead.replace(/\.$/, '').split(/,\s*|\s+or\s+/)) : ''}${flavors ? box('FLAVORS', flavors.replace(/\.$/, '').split(/,\s*/)) : ''}` : ''}
                     ${sides ? `<p class="mb-3 text-base text-gray-200 font-roboto">${esc(sides)}</p>` : ''}
+                    ${protein ? box('ADD PROTEIN', protein.split(/,\s*|\s+or\s+/)) : ''}
+                    ${dressingList.length ? box('DRESSINGS', dressingList) : ''}
                     <ul class="lg:columns-2 lg:gap-x-6">${rows.map(item => `
-                        <li class="mb-3 p-3 border border-zinc-800 bg-zinc-900/60 break-inside-avoid ${item.popular ? 'flex gap-3 border-l-4 border-l-brand-orange' : ''} ${item.popular && pics++ % 2 ? 'flex-row-reverse' : ''} ${item.soldOut ? 'opacity-60' : ''}">
+                        <li class="mb-3 p-3 border border-zinc-800 bg-zinc-900/60 break-inside-avoid ${item.popular ? 'flex gap-3 border-l-4 border-l-brand-orange' : ''} ${item.popular && pics++ % 2 ? 'flex-row-reverse' : ''} ${item.soldOut ? 'opacity-75' : ''}">
                             ${!item.popular ? '' : photoOf(item)
                                 ? `<img src="${esc(photoOf(item))}" alt="" width="96" height="96" loading="lazy" class="w-24 h-24 object-cover shrink-0">`
                                 : ''}
@@ -503,7 +530,6 @@
                             <div class="flex items-baseline justify-between gap-3">
                                 <span class="font-heading font-bold text-lg text-white">${esc(item.name)}
                                     ${item.popular ? `<span class="ml-1 align-middle bg-brand-orange text-black text-xs px-1.5 py-0.5">POPULAR</span>` : ''}
-                                    ${item.spicy ? `<span class="ml-1 align-middle bg-brand-red text-white text-xs px-1.5 py-0.5">SPICY</span>` : ''}
                                     ${item.soldOut ? `<span class="ml-1 align-middle bg-zinc-700 text-white text-xs px-1.5 py-0.5">SOLD OUT</span>` : ''}
                                 </span>
                                 ${item.price != null && item.price !== '' ? `<span class="font-heading font-bold text-lg text-brand-orange whitespace-nowrap">${Number(item.price)}</span>` : ''}
@@ -550,7 +576,7 @@
             const weekly = eventsList.filter(e => String(e.day).slice(0, 3).toUpperCase() === name)
                 .map(e => ({ tag: 'EVENT', color: 'bg-brand-orange text-black', title: e.title, desc: e.desc, time: e.time }));
             const s = specialsByDay[d.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long' })];
-            const food = s ? [{ tag: 'FOOD', color: 'bg-brand-red text-white', title: s.title, desc: s.price, time: '' }] : [];
+            const food = s ? [{ tag: 'FOOD', color: 'bg-brand-gold text-black', title: s.title, desc: s.price, time: '' }] : [];
             const games = (gamesByDay[d.toISOString().slice(0, 10)] || [])
                 .map(g => ({ tag: g.league, icon: LEAGUE_ICON[g.league] || ['fa-trophy', 'text-brand-orange'], title: g.short, desc: '', time: et(g.date, { hour: 'numeric', minute: '2-digit' }) }));
             return [...weekly, ...food, ...games];

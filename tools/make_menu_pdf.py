@@ -20,7 +20,7 @@ body::after{content:"";position:fixed;inset:0;background:url("%s") repeat;-webki
 table.pg{width:100%%;border-collapse:collapse}table.pg td{padding:0}
 header{display:flex;align-items:center;gap:10px;border-bottom:2px solid #FF6B00;padding-bottom:4px;margin-bottom:8px}
 h1{font:700 15pt/1 Oswald,Arial,sans-serif;margin:0;flex:1}
-header div{font-size:8pt;text-align:right}
+header div{font-size:10pt;font-weight:700;line-height:1.2;text-align:right}
 h2{font:700 13pt Oswald,Arial,sans-serif;color:#A84300;border-bottom:1px solid #FF6B00;margin:10px 0 4px;break-after:avoid}
 main{columns:3;column-gap:20px}
 .item{break-inside:avoid;margin-bottom:4px}
@@ -38,7 +38,7 @@ a{color:inherit;text-decoration:none}
 def page(menu, site):
     # header repeats at the top of every printed page (table header rows repeat in Chrome)
     head = (f'<header><img class="logo" src="{LOGO}" alt=""><h1>Seven GRILL Sports Bar</h1>'
-            f'<div>1100 El Jobean Rd Unit 128, Port Charlotte, FL 33948<br><a href="tel:+19419798657">941.979.8657</a></div></header>')
+            f'<div>1100 El Jobean Rd Unit 128<br>Port Charlotte, FL 33948<br><a href="tel:+19419798657">941.979.8657</a></div></header>')
     sections = {False: [], True: []}
     drinks = ""  # bar categories with no prices (cocktails): a 2-column block across the top of the bar page
     for cat in menu["categories"]:
@@ -49,14 +49,45 @@ def page(menu, site):
             continue
         descs = {i.get("description") or "" for i in shown}
         note = descs.pop() if len(shown) > 1 and len(descs) == 1 else ""  # same text on every item (wings): print it once
-        SIDE = re.compile(r"\s*(Served with one side:.*)$")  # same sentence on every item (burgers, handhelds): print it once, same words
-        tails = {m.group(1) for i in shown if (m := SIDE.search(i.get("description") or ""))}
-        side = tails.pop() if len(shown) > 1 and len(tails) == 1 and all(SIDE.search(i.get("description") or "") for i in shown) else ""
+        texts = [i.get("description") or "" for i in shown]
+
+        def cut(rx):  # same ending on every item (burgers, handhelds, salads): take it off the items, print it once, same words
+            ms = [re.search(rx, t) for t in texts]
+            if len(shown) < 2 or not all(ms) or len({m.group(1) for m in ms}) != 1:
+                return ""
+            texts[:] = [re.sub(rx, "", t) for t in texts]
+            return ms[0].group(1)
+        side = cut(r"\s*(Served with one side:.*)$")
+        protein = cut(r"\s*Add (.+?\+\$\d+)\.\s*$")
+        dressings = []  # salads: every dressing in one line; a salad with its own dressing keeps it in its text
+        if cat == "SALADS":
+            for n, t in enumerate(texts):
+                c = re.search(r"your choice of dressing:\s*([^.]*)\.", t)
+                f = re.search(r"(?:,\s*with|\s+tossed in)\s+([^,.]+?)\s*\.?\s*$", t)
+                if c:
+                    dressings += re.split(r",\s*|\s+or\s+", c.group(1))
+                    texts[n] = re.sub(r":\s*[^.]*\.", ".", t)
+                elif f:
+                    dressings.append(f.group(1))
+        dressings = [d for n, d in enumerate(dressings) if [x.lower() for x in dressings].index(d.lower()) == n]
+        by = {}  # sides: regular and premium listed apart, each price once
+        if len(shown) > 1 and all(re.fullmatch(r"(regular|premium) side", t, re.I) for t in texts):
+            for i, t in zip(shown, texts):
+                by.setdefault(t, []).append(i)
+            if any(len({str(i.get("price")) for i in g}) != 1 for g in by.values()):
+                by = {}
+        if by:
+            body = "".join(f'<p class="note"><b>{escape(k.replace(" side", " sides").upper())} {"%g" % float(g[0]["price"])}</b>: '
+                           + escape(", ".join(i["name"] for i in g)) + "</p>" for k, g in by.items())
+            sections[cat in BAR].append(f"<h2>{escape(cat)}</h2>{body}")
+            continue
         rows = [f'<div class="item"><div class="row"><span>{escape(i["name"])}</span><span>{"" if i.get("price") in (None, "") else "%g" % float(i["price"])}</span></div>'
-                f'<div class="desc">{"" if note else escape(SIDE.sub("", i.get("description") or "") if side else i.get("description") or "")}</div></div>'
-                for i in shown]
+                f'<div class="desc">{"" if note else escape(t)}</div></div>'
+                for i, t in zip(shown, texts)]
         if rows:
-            sections[cat in BAR].append(f"<h2>{escape(cat)}</h2>" + (f'<p class="note">{escape(note)}</p>' if note else "") + (f'<p class="note">{escape(side)}</p>' if side else "") + "".join(rows))
+            extra = "".join(f'<p class="note">{escape(x)}</p>' for x in (
+                note, side, f"Add protein: {protein}." if protein else "", f"Dressings: {', '.join(dressings)}." if dressings else "") if x)
+            sections[cat in BAR].append(f"<h2>{escape(cat)}</h2>" + extra + "".join(rows))
     return (f'<!DOCTYPE html><meta charset="utf-8"><title>Seven GRILL Sports Bar Menu</title>'
             f'<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">'
             f'<style>{CSS}</style>'

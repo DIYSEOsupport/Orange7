@@ -418,5 +418,12 @@
   "date": "2027-01-16T03:30Z",
   "short": "ORL @ LAC",
   "title": "Orlando Magic at LA Clippers"
+ },
+ {
+  "id": "401893151",
+  "league": "NHL",
+  "date": "2027-01-16T20:30Z",
+  "short": "OTT @ TB",
+  "title": "Ottawa Senators at Tampa Bay Lightning"
  }
 ]

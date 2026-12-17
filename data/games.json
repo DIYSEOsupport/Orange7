@@ -1,19 +1,5 @@
 [
  {
-  "id": "401910121",
-  "league": "NBA",
-  "date": "2026-12-17T00:00Z",
-  "short": "CLE @ ORL",
-  "title": "Cleveland Cavaliers at Orlando Magic"
- },
- {
-  "id": "401910125",
-  "league": "NBA",
-  "date": "2026-12-17T01:00Z",
-  "short": "MIA @ MEM",
-  "title": "Miami Heat at Memphis Grizzlies"
- },
- {
   "id": "401892947",
   "league": "NHL",
   "date": "2026-12-18T00:00Z",

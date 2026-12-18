@@ -418,5 +418,12 @@
   "date": "2027-01-18T01:00Z",
   "short": "ORL @ DEN",
   "title": "Orlando Magic at Denver Nuggets"
+ },
+ {
+  "id": "401893169",
+  "league": "NHL",
+  "date": "2027-01-18T18:30Z",
+  "short": "TB @ BOS",
+  "title": "Tampa Bay Lightning at Boston Bruins"
  }
 ]

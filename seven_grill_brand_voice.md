@@ -79,5 +79,5 @@ Seven Grill is an independently owned sports bar and grill in Port Charlotte, FL
 ## Notes
 - Always mention: independently owned, not a chain
 - Always include location when space allows: 1100 El Jobean Rd, Port Charlotte
-- Phone: (239) 560-3435
+- Phone: 941.979.8657
 - The name "Seven Grill" — not "Seven's" or "Seven Sports Bar"

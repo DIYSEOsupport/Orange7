@@ -1,26 +1,5 @@
 [
  {
-  "id": "401910146",
-  "league": "NBA",
-  "date": "2026-12-20T00:00Z",
-  "short": "ORL @ ATL",
-  "title": "Orlando Magic at Atlanta Hawks"
- },
- {
-  "id": "401892964",
-  "league": "NHL",
-  "date": "2026-12-20T00:00Z",
-  "short": "TB @ TOR",
-  "title": "Tampa Bay Lightning at Toronto Maple Leafs"
- },
- {
-  "id": "401874298",
-  "league": "NCAAF",
-  "date": "2026-12-20T00:30Z",
-  "short": "TTU @ MIA",
-  "title": "Texas Tech Red Raiders at Miami Hurricanes"
- },
- {
   "id": "401873134",
   "league": "NFL",
   "date": "2026-12-20T18:00Z",
@@ -411,5 +390,19 @@
   "date": "2027-01-18T18:30Z",
   "short": "TB @ BOS",
   "title": "Tampa Bay Lightning at Boston Bruins"
+ },
+ {
+  "id": "401910368",
+  "league": "NBA",
+  "date": "2027-01-20T00:00Z",
+  "short": "GS @ ORL",
+  "title": "Golden State Warriors at Orlando Magic"
+ },
+ {
+  "id": "401910371",
+  "league": "NBA",
+  "date": "2027-01-20T00:30Z",
+  "short": "POR @ MIA",
+  "title": "Portland Trail Blazers at Miami Heat"
  }
 ]

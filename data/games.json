@@ -1,19 +1,5 @@
 [
  {
-  "id": "401873134",
-  "league": "NFL",
-  "date": "2026-12-20T18:00Z",
-  "short": "NO @ TB",
-  "title": "New Orleans Saints at Tampa Bay Buccaneers"
- },
- {
-  "id": "401873133",
-  "league": "NFL",
-  "date": "2026-12-20T18:00Z",
-  "short": "MIA @ GB",
-  "title": "Miami Dolphins at Green Bay Packers"
- },
- {
   "id": "401892971",
   "league": "NHL",
   "date": "2026-12-20T22:00Z",
@@ -331,7 +317,7 @@
  {
   "id": "401910325",
   "league": "NBA",
-  "date": "2027-01-13T03:00Z",
+  "date": "2027-01-13T04:00Z",
   "short": "ORL @ POR",
   "title": "Orlando Magic at Portland Trail Blazers"
  },

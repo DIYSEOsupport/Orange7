@@ -383,5 +383,12 @@
   "date": "2027-01-22T00:00Z",
   "short": "TB @ NJ",
   "title": "Tampa Bay Lightning at New Jersey Devils"
+ },
+ {
+  "id": "401910391",
+  "league": "NBA",
+  "date": "2027-01-23T00:00Z",
+  "short": "POR @ ORL",
+  "title": "Portland Trail Blazers at Orlando Magic"
  }
 ]

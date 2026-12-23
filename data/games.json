@@ -383,5 +383,12 @@
   "date": "2027-01-23T00:00Z",
   "short": "POR @ ORL",
   "title": "Portland Trail Blazers at Orlando Magic"
+ },
+ {
+  "id": "401893204",
+  "league": "NHL",
+  "date": "2027-01-23T17:30Z",
+  "short": "TB @ DET",
+  "title": "Tampa Bay Lightning at Detroit Red Wings"
  }
 ]

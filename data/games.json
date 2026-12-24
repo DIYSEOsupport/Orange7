@@ -390,5 +390,12 @@
   "date": "2027-01-23T17:30Z",
   "short": "TB @ DET",
   "title": "Tampa Bay Lightning at Detroit Red Wings"
+ },
+ {
+  "id": "401910403",
+  "league": "NBA",
+  "date": "2027-01-24T01:00Z",
+  "short": "ATL @ MIA",
+  "title": "Atlanta Hawks at Miami Heat"
  }
 ]

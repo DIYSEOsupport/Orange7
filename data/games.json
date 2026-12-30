@@ -348,5 +348,12 @@
   "date": "2027-01-30T01:30Z",
   "short": "ORL @ HOU",
   "title": "Orlando Magic at Houston Rockets"
+ },
+ {
+  "id": "401910451",
+  "league": "NBA",
+  "date": "2027-01-30T17:30Z",
+  "short": "PHI @ MIA",
+  "title": "Philadelphia 76ers at Miami Heat"
  }
 ]
